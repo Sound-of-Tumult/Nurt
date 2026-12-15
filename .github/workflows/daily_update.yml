@@ -1,0 +1,43 @@
+name: Zwiad Kuratora AI (6:00 i 18:00)
+
+on:
+  schedule:
+    - cron: "0 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+
+      - name: Skonfiguruj Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Zainstaluj biblioteki
+        run: pip install google-genai feedparser requests beautifulsoup4
+
+      - name: Uruchom zwiad i kurację treści
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          APP_URL: ${{ secrets.APP_URL }}
+        run: python curator.py
+
+      - name: Zapisz świeży strumień i wyuczony profil
+        run: |
+          git config user.name "Nurt AI Curator"
+          git config user.email "curator@users.noreply.github.com"
+          git add feed.json taste_profile.json feedback.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Aktualizacja strumienia Nurt (6:00 / 18:00)"
+            git pull --rebase origin main
+            git push origin main
+          fi
