@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Pobierz repozytorium
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Skonfiguruj Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -38,6 +38,6 @@ jobs:
           git add feed.json taste_profile.json feedback.json
           if ! git diff --staged --quiet; then
             git commit -m "Aktualizacja strumienia Nurt (6:00 / 18:00)"
-            git pull --rebase origin main
-            git push origin main
+            git pull --rebase
+            git push
           fi
