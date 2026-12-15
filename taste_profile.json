@@ -1,173 +1,173 @@
 {
-"language_policy": "Główne źródła: angielski (EN) i polski (PL), ale dopuszczaj także wyjątkowo wartościowe publikacje specjalistyczne po francusku (FR — np. INA GRM, akusmatyka) oraz niemiecku (DE — np. ZKM Karlsruhe, Ars Electronica, nowa muzyka), ponieważ aplikacja posiada wbudowany tłumacz na język polski. Wszystkie tytuły i 3-zdaniowe wyciągi w kartach generuj zawsze po polsku.",
-"horizon_expansion_rule": "Wymienieni artyści, naukowcy, pisarze i reżyserzy stanowią KOTWICE ESTETYCZNE, a nie zamkniętą listę. Około 50% wybieranych treści powinno dotyczyć bezpośrednio tych kotwic i obserwowanych tropów, a drugie 50% powinno POSZERZAĆ HORYZONTY użytkownika: odkrywaj mniej znanych lub nowych twórców, zjawiska, wystawy, książki i badania o pokrewnej wrażliwości, rygorze formalnym i głębi. Odrzucaj wyłącznie tematy z czarnej listy (polityka, pop, komercja).",
-"categories": {
-"art": {
-"label": "Sztuka",
-"description": "Sztuka współczesna XX i XXI wieku — kotwice i poszerzanie horyzontów wokół: 1) Światła, mgły, optyki i dematerializacji przestrzeni (James Turrell, Olafur Eliasson, Ann Veronica Janssens, Chiharu Shiota, Ernesto Neto, Color Field: Mark Rothko, Barnett Newman, Ad Reinhardt; zatarcie obrazu: Gerhard Richter, Luc Tuymans), 2) Sound artu, fizyki fali i architektury dźwięku (Ryoji Ikeda, Carsten Nicolai / Alva Noto, Janet Cardiff & George Bures Miller, Christina Kubisch, Bernhard Leitner, Iannis Xenakis, Nicolas Bernier, Ralf Baecker), 3) Narzędzi czasu rzeczywistego i sztuki generatywnej (TouchDesigner, GLSL shaders, projekcje immersyjne: Refik Anadol / teamLab, archeologia mediów i glitch: Rosa Menkman / Paul DeMarinis, modele głosowe AI: Holly Herndon & Mat Dryhurst, rezydencje Arts at CERN, ZKM Karlsruhe i Ars Electronica), 4) Bio-artu roślinnego i ekologii (fitosensory i bioelektryczność roślin: Mileece, Špela Petrič, Agnes Meyer-Brandis; autonomiczne biotopy: Pierre Huyghe; obliczenia grzybni i śluzowców: Jenna Sutela, Heather Barnett; hydrofony: Jana Winderen, Chris Watson; Material Ecology: Neri Oxman; Agnes Denes, Hans Haacke), 5) Surowej materii, minimalizmu, wideo-kontemplacji i rytuału ruchu (Arte Povera, japońskie Mono-ha, Land Art, Donald Judd, Agnes Martin, Anselm Kiefer, Andy Goldsworthy, Bill Viola, Apichatpong Weerasethakul, taniec Butoh, Anne Teresa De Keersmaeker, Meredith Monk, Laurie Anderson) oraz festiwali Unsound, Warszawska Jesień, Sanatorium Dźwięku i Międzynarodowy Festiwal Ambientalny.",
-"rss_feeds": [
-"https://www.creativeapplications.net/feed/",
-"https://ars.electronica.art/aeblog/en/feed/",
-"https://magazynszum.pl/feed/",
-"https://hyperallergic.com/feed/",
-"https://www.e-flux.com/rss/",
-"https://we-make-money-not-art.com/feed/",
-"https://www.dezeen.com/architecture/feed/",
-"https://www.youtube.com/feeds/videos.xml?channel_id=UC-ab83a_k9vX_H1A26-M1bQ"
-],
-"seed_queries": [
-"TouchDesigner audiovisual installation sound art exhibition Ryoji Ikeda Alva Noto Christina Kubisch Arts at CERN",
-"plant bioelectricity bio-art mycelium slime mold installation Olafur Eliasson Ann Veronica Janssens Pierre Huyghe"
-]
-},
-"music": {
-"label": "Muzyka",
-"description": "Muzyka współczesna i eksperymentalna (całkowity zakaz popu i komercyjnego mainstreamu): 1) Klasyka współczesna, spektralizm, włoska/niemiecka/japońska awangarda i redukcjonizm Wandelweiser (Fausto Romitelli, Salvatore Sciarrino, Roberto Fabbriciani, Luigi Nono, Klaus Huber, Helmut Lachenmann, Kaija Saariaho, Tristan Murail, Toshio Hosokawa, Dai Fujikura, Anders Hillborg, Johannes Schöllhorn, Osvaldo Coluccino, George Crumb, Giacinto Scelsi, Alberto Posadas, Gérard Pesson, David Felder, Faradj Karajev, Antoine Beuger, Artur Zagajewski, Paweł Mykietyn; Wergo, Mode, hat[now]ART, Kairos, New World Records), 2) Akusmatyka kanadyjsko-francuska, elektroakustyka i soundscape (empreintes DIGITALes, INA GRM, Ambiances Magnétiques: Gilles Gobeil, Robert Normandeau, Martin Bédard, David Berezan, Andrew Lewis, Horacio Vaggione, Beatriz Ferreyra, Denis Dufour, Christine Groult, Barry Truax, Bérangère Maximin, Michel Redolfi, Annea Lockwood, Bernie Krause, Valerio Tricoli, Bernhard Günter, Richard Chartier, Pinkcourtesyphone), 3) Kameralna elektronika, ambient, glitch, IDM i ciemny sub-bas (Jóhann Jóhannsson, Alva Noto, Ryuichi Sakamoto, Masakatsu Takagi, Ben Lukas Boysen / Hecq, Ben Frost, Tim Hecker, Fennesz, Kara-Lis Coverdale, Yair Elazar Glotman, Johannes Motschmann, William Ryan Fritch, Poppy Ackroyd, Kaitlyn Aurelia Smith, Eartheater, Oneohtrix Point Never, The Black Dog, Plaid, Autechre, Aphex Twin, Cristian Vogel, Rival Consoles, Mark Pritchard, The Bug / King Midas Sound, Burial, DJ Krush, Tricky, Goldie, Raime, Emptyset, Roly Porter; Raster-Noton, Editions Mego / eMego, Touch, Room40, 12k, LINE, Subtext, Basic Channel, ~scape, Mille Plateaux, Crónica, Warp, Kranky, Miasmah, Shelter Press, Die Schachtel, Sonic Pieces, Dronarivm, Hibernate, eilean rec., taâlem, Elevator Bath, A Phantom Code, The Spheres, [adult swim]), 4) Post-klasyczny art-song i awangarda wokalna (Meredith Monk, Laurie Anderson, Sufjan Stevens, My Brightest Diamond, DM Stith, Helado Negro / Ombre, Son Lux, Nico Muhly, Sarah Kirkland Snider, Caleb Burhans, David Lang, Christopher Cerrone, Bryce Dessner, Julianna Barwick, Jon Gibson, Björk, Radiohead / Thom Yorke; New Amsterdam, Bedroom Community, Constellation), 5) Brytyjski ezoteryczny underground (Coil, Cyclobe, Current 93, X-TG, Myrninerest, Gazelle Twin, Scott Walker; Threshold House, Durtro, Coptic Cat), 6) Awangardowa lira korbowa, rzadkie instrumenty, muzyka dawna i free/nu-jazz (Valentin Clastrier, Matthias Loibner, Zeena Parkins, Matthias Ziegler, Stephan Micus, Fritz Hauser, Colin Stetson, Jordi Savall, Graindelavoix, Melanie De Biasio, Piotr Kurek, Wacław Zimpel, Sławek Jaskułke, Mark Dresser, Eve Risser, Susana Santos Silva, Peter Brötzmann, John Zorn, Matana Roberts, Fire!, Godspeed You! Black Emperor, Swans, Portishead, billy woods; ECM New Series, Clean Feed, Bocian Records, Siren Records, Ndagga).",
-"rss_feeds": [
-"https://acloserlisten.com/feed/",
-"https://headphonecommute.com/feed/",
-"https://www.fluid-radio.co.uk/feed/",
-"https://igloomag.com/feed",
-"https://thequietus.com/feed",
-"https://daily.bandcamp.com/feed",
-"https://cdm.link/feed/",
-"https://www.freejazzblog.org/feeds/posts/default?alt=rss",
-"https://icareifyoulisten.com/feed/",
-"https://5against4.com/feed/",
-"https://glissando.pl/feed/",
-"https://touch33.net/feed",
-"https://room40.org/feed/"
-],
-"seed_queries": [
-""empreintes DIGITALes" OR "INA GRM" OR "Editions Mego" OR "Room40" OR "Subtext" OR "12k" OR "New Amsterdam" acousmatic electroacoustic review",
-""Fausto Romitelli" OR "Salvatore Sciarrino" OR "Toshio Hosokawa" OR "Dai Fujikura" OR "Piotr Kurek" OR "Wacław Zimpel" OR "Kara-Lis Coverdale" new release premiere"
-]
-},
-"literature": {
-"label": "Literatura i Poezja",
-"description": "Współczesna i XX-wieczna literatura artystyczna, poezja oraz esej (bez literatury komercyjnej) — kotwice i poszerzanie horyzontów wokół: 1) Humanistyki roślinnej, mykologicznej, bioakustycznej i Umweltu (Stefano Mancuso, Paco Calvo, Monica Gagliano, filozofia roślin Michaela Mardera i Emanuele Coccii, Merlin Sheldrake, Anna Tsing, Robin Wall Kimmerer, Urszula Zajączkowska, Richard Powers, Robert Macfarlane, Nan Shepherd, Ed Yong, Peter Godfrey-Smith, David George Haskell), 2) Prozy rytmicznej, kombinatorycznej, kontemplacyjnej i panpsychicznej (Jon Fosse, Jorge Luis Borges, Italo Calvino / grupa OuLiPo, Julio Cortázar, Kōbō Abe, Yasunari Kawabata, Jun'ichirō Tanizaki, William Faulkner, Cormac McCarthy, James Joyce, Virginia Woolf, Bruno Schulz, Stanisław Lem), 3) Poezji światowej i polskiej (Paul Celan, Tomas Tranströmer, Anne Carson, poezja systemowa i ciąg Fibonacciego u Inger Christensen, Louise Glück, Jorie Graham, Ocean Vuong; polska ekopoetyka i liryka: Urszula Zajączkowska, Małgorzata Lebda, Konrad Góra, Ilona Witkowska, Radosław Jurczak, Julia Fiedorczuk, Tomasz Różycki, Klara Nowakowska, Tadeusz Dąbrowski, Ryszard Krynicki, Adam Zagajewski), 4) Spekulacji filozoficznej i weird fiction (Ted Chiang, Bracia Strugaccy, Andriej Płatonow, Thomas Ligotti, Robert Aickman, kanon literacki Davida Tibeta: Arthur Machen, Algernon Blackwood, Lautréamont, M.R. James), 5) Eseistyki o głębokim słuchaniu, obrazie i filozofii kłącza (Pauline Oliveros, R. Murray Schafer, David Toop, Salomé Voegelin, Gilles Deleuze i Félix Guattari, Roland Barthes, Susan Sontag, John Berger, dzienniki i notatniki kompozytorów/artystów, poematy graficzne: Shaun Tan, Richard McGuire, Chris Ware, Moebius), 6) Niszowych oficyn, nagród (International Booker, Nagroda Literacka Gdynia) i pism (ArtRage, Pauza, Tajfuny, Książkowe Klimaty, Karakter, Czarne, Ossolineum, PIW, Biuro Literackie, WBPiCAK, Convivo, Stronie, papierwdole, Mały Format, Wizje, Dwutygodnik, Czas Kultury, Asymptote, The Paris Review, Granta, LitHub, The White Review, Cabinet Magazine).",
-"rss_feeds": [
-"https://malyformat.com/feed/",
-"https://magazynwizje.pl/feed/",
-"https://dwutygodnik.com/rss.xml",
-"https://lithub.com/feed/",
-"https://www.asymptotejournal.com/blog/feed/",
-"https://granta.com/feed/"
-],
-"seed_queries": [
-"ecopoetics plant philosophy literary essay experimental fiction translation review Asymptote Granta Cabinet",
-"poezja współczesna ekopoetyka nowy tomik esej literacki ArtRage Pauza Tajfuny Biuro Literackie WBPiCAK recenzja"
-]
-},
-"science": {
-"label": "Nauka",
-"description": "Trzy spójne filary naukowe (w tym świeże publikacje z Nature, Science, Physical Review Letters, New Phytologist, Trends in Plant Science oraz odkrycia polskich zespołów fizyki kwantowej, astrofizyki i biologii roślin): 1) Inteligencja i neurobiologia roślin, mykologia i fitochemia: sygnalizacja bioelektryczna i fale wapniowe, fitoakustyka / ultradźwięki roślin (Lilach Hadany), uczenie się, habituacja i pamięć epigenetyczna (Monica Gagliano), wierzchołek korzenia jako sieć decyzyjna (Stefano Mancuso, František Baluška), kognitywistyka ruchu roślin (Paco Calvo / MINT Lab), komunikacja zapachowa VOC, wzrok i propriocepcja roślin (Boquila trifoliolata), debaty metodologiczne o świadomości bezmózgowej, biorobotyka (Plantoidy — Barbara Mazzolai), sieci mikoryzowe (Suzanne Simard, Toby Kiers), elektrofizjologia i biokomputery z grzybni (Andrew Adamatzky), śluzowce (Physarum polycephalum), bioluminescencja, fotomorfogeneza i zegary okołodobowe roślin, sztuczna fotosynteza, fitochemia metabolitów wtórnych oraz porowate kryształy MOF. 2) Fundamenty mechaniki kwantowej, czasu i kosmologii: splątanie i nielokalność Bella, interpretacje QM (RQM Carlo Rovellego, Everett, Bohm, QBism), fluktuacje próżni kwantowej i efekt Casimira, chaos kwantowy i blizny kwantowe (quantum scars), retrokauzalność i kwantowe pętle przyczynowe (indefinite causal order), twistory Rogera Penrose'a i amplituhedron (geometria poza czasoprzestrzenią), natura czasu (Julian Barbour), teoria konstruktora (David Deutsch, Chiara Marletto), gwiazdy neutronowe, magnetary i materia ekstremalna, astrobiologia i biosygnatury egzoplanet oraz eschatologia kosmiczna (rozpad fałszywej próżni). 3) Fizyka fali, formy i poznania: kryształy czasu i kwazikryształy, miękka materia aktywna i ciekłe kryształy, akustyka nieliniowa, cymatyka, lewitacja akustyczna i sonoluminescencja, biologia kwantowa (koherencja w fotosyntezie, kryptochromy), morfogeneza matematyczna (wzory Turinga, filotaksja Fibonacciego), teorie świadomości (IIT, Orch-OR), teoria chaosu i fraktale, ekologia akustyczna ekosystemów (Bernie Krause), inteligencja rozproszona (ośmiornice, roje) oraz psychoakustyka i neuronauka barwy dźwięku.",
-"rss_feeds": [
-"https://api.quantamagazine.org/feed/",
-"https://physicsworld.com/feed/",
-"https://phys.org/rss-feed/physics-news/quantum-physics/",
-"https://phys.org/rss-feed/biology-news/plants-animals/",
-"https://www.botany.one/feed/",
-"https://nph.onlinelibrary.wiley.com/feed/14698137/most-recent",
-"https://www.cell.com/trends/plant-science/current.rss",
-"https://nautil.us/feed/",
-"https://www.youtube.com/feeds/videos.xml?channel_id=UC7_gcs09iThXybpVgjHZ_7g",
-"https://www.youtube.com/feeds/videos.xml?channel_id=UC1yNl2E66ZzKApQdRuTQ4tw"
-],
-"seed_queries": [
-""plant intelligence" OR "plant cognition" OR "plant bioacoustics" OR "plant bioelectricity" OR "mycorrhizal" OR "Physarum" New Phytologist Trends in Plant Science",
-"quantum entanglement causal order quantum scars vacuum fluctuations constructor theory time crystals cymatics quantum biology Physical Review Letters"
-]
-},
-"film": {
-"label": "Film",
-"description": "Światowe kino autorskie, eksperymentalne i dokument kreacyjny spoza komercyjnego Hollywood — kotwice i poszerzanie horyzontów wokół: 1) Kina jako partytury elektroakustycznej i radykalnego sound designu (Jóhann Jóhannsson — Last and First Men; kompozytorzy: Mica Levi, Hildur Guðnadóttir, Colin Stetson, Bobby Krlic, Kreng, Ben Frost, Tim Hecker, Oneohtrix Point Never, Jonny Greenwood, Thom Yorke, Cliff Martinez, Toru Takemitsu, Eduard Artiemjew, Eugeniusz Rudnik i Studio Eksperymentalne PR; akustyka przestrzeni: Memoria, Strefa interesów, Berberian Sound Studio, Sound of Metal; dokumenty o pionierach syntezy: Éliane Radigue, Sisters with Transistors, Ryuichi Sakamoto; opera współczesna na ekranie: Kaija Saariaho, Meredith Monk), 2) Slow cinema, azjatyckiego art-house'u i kina metafizycznego (Apichatpong Weerasethakul, Tsai Ming-liang, Béla Tarr, Ryusuke Hamaguchi, Hou Hsiao-hsien, Edward Yang, Wong Kar-wai, Kiyoshi Kurosawa, Yasujirō Ozu, Kenji Mizoguchi; mistrzowie modernizmu: Andriej Tarkowski, Ingmar Bergman, Carl Theodor Dreyer, Robert Bresson, Michelangelo Antonioni, Siergiej Paradżanow, Werner Herzog, Wim Wenders, Wojciech Jerzy Has, Andrzej Żuławski; Europa i indie: Lars von Trier, Aki Kaurismäki, Joachim Trier, Ruben Östlund, Jim Jarmusch, Paul Thomas Anderson, Charlie Kaufman), 3) Materialności taśmy, poetyckiego eseju, oniryzmu i animacji autorskiej (Jonas Mekas, Stan Brakhage, Maya Deren, Kenneth Anger, Peter Greenaway, esej Chrisa Markera, Koyaanisqatsi / Samsara, dokumenty Herzoga i Oppenheimera, polska szkoła dokumentu kreacyjnego: Wojciech Wiszniewski i Bogdan Dziworski, David Lynch, Jonathan Glazer, Guy Maddin, folk-horror artystyczny: Robert Eggers i Ben Wheatley, animacja materii: Bracia Quay, Jan Švankmajer, Jurij Norsztejn, Piotr Dumała, filozoficzne anime: Satoshi Kon i Mamoru Oshii, kino z perspektywy roślin/grzybów/zwierząt oraz wideo-eseje o formie i akustyce filmowej).",
-"rss_feeds": [
-"https://mubi.com/notebook/posts.rss",
-"https://www.sensesofcinema.com/feed/",
-"https://expcinema.org/site/en/rss.xml",
-"https://cineuropa.org/en/rss/",
-"https://pelnasala.pl/feed/"
-],
-"seed_queries": [
-"slow cinema arthouse sound design electroacoustic film score Apichatpong Tsai Ming-liang Bela Tarr Jonathan Glazer Mica Levi",
-"experimental cinema poetic documentary stop-motion animation Brothers Quay Chris Marker Jonas Mekas MUBI Notebook Senses of Cinema"
-]
-}
-},
-"manual_watchlists": {
-"art": [
-"TouchDesigner / GLSL Shaders",
-"Ryoji Ikeda / Alva Noto / Christina Kubisch",
-"Olafur Eliasson / James Turrell / Ann Veronica Janssens",
-"Fitosensory, grzybnie i bio-art roślinny",
-"Pierre Huyghe / Jana Winderen / Neri Oxman",
-"Arts at CERN / Ars Electronica / Sanatorium Dźwięku"
-],
-"music": [
-"empreintes DIGITALes (Gobeil, Normandeau, Bédard, Berezan)",
-"Fausto Romitelli / Salvatore Sciarrino / Roberto Fabbriciani",
-"Klaus Huber / Lachenmann / Hosokawa / Dai Fujikura",
-"Valentin Clastrier / Matthias Loibner (awangardowa lira korbowa)",
-"Coil / Cyclobe / Current 93 / Gazelle Twin",
-"My Brightest Diamond / DM Stith / Helado Negro / Nico Muhly",
-"Ben Lukas Boysen / Ben Frost / Kara-Lis Coverdale",
-"Piotr Kurek / Wacław Zimpel / Sławek Jaskułke"
-],
-"literature": [
-"Humanistyka roślinna i mykologiczna (Mancuso, Calvo, Gagliano, Marder, Coccia, Sheldrake)",
-"Ekopoetyka i poezja współczesna (Zajączkowska, Lebda, Celan, Tranströmer, Carson, Inger Christensen)",
-"Eseistyka o dźwięku i słuchaniu (Oliveros, Schafer, Toop, Voegelin)",
-"Borges / Calvino / Jon Fosse / Bruno Schulz / Ted Chiang / Ligotti",
-"ArtRage / Pauza / Tajfuny / Biuro Literackie / Asymptote / Cabinet"
-],
-"science": [
-"Inteligencja, bioelektryczność i fitoakustyka roślin (Mancuso, Gagliano, Calvo, Hadany)",
-"Elektrofizjologia grzybni i śluzowce (Adamatzky, Physarum, sieci mikoryzowe)",
-"Fundamenty mechaniki kwantowej (splątanie, próżnia Casimira, blizny kwantowe, retrokauzalność)",
-"Natura czasu, twistory Penrose'a, amplituhedron i teoria konstruktora",
-"Cymatyka, akustyka nieliniowa, sonoluminescencja, kryształy czasu i biologia kwantowa",
-"Morfogeneza Turinga, filotaksja Fibonacciego i psychoakustyka barwy dźwięku"
-],
-"film": [
-"Radykalny sound design i elektroakustyka w kinie (Mica Levi, Guðnadóttir, Kreng, Ben Frost)",
-"Apichatpong Weerasethakul / Tsai Ming-liang / Béla Tarr / Ryusuke Hamaguchi",
-"Tarkowski / Bresson / Paradżanow / Has / Kiyoshi Kurosawa",
-"Jonas Mekas / Stan Brakhage / Chris Marker / Jonathan Glazer / David Lynch",
-"Bracia Quay / Jan Švankmajer / Piotr Dumała / Satoshi Kon / Mamoru Oshii"
-]
-},
-"learned_preferences": {
-"positive_signals": [
-"[all] Poszerzaj horyzonty: obok znanych kotwic podsuwaj nieznanych jeszcze twórców, badaczy i zjawiska o pokrewnej głębi formalnej, akustycznej, kontemplacyjnej i biologicznej",
-"[science] Pełne spektrum inteligencji roślin, fitoakustyki, bioelektryczności grzybni, biologii kwantowej, cymatyki, morfogenezy Turinga oraz ontologicznych fundamentów fizyki kwantowej i czasu",
-"[literature] Ekopoetyka, filozofia roślinna (Coccia, Marder), esej o głębokim słuchaniu (Oliveros, Toop), kombinatoryka (Borges, Calvino, Christensen) i mroczna metafizyka (Schulz, Ligotti)",
-"[film] Filmy, w których architektura dźwięku, elektroakustyka, taśma 16/35 mm, animacja materii lub kontemplacja czasu grają pierwszoplanową rolę",
-"[art] Zjawiska falowe, światło, mgła, dźwięk wielokanałowy, TouchDesigner, żywe biotopy roślinno-grzybowe oraz surowa materia (Mono-ha, Arte Povera)"
-],
-"deep_dive_topics": [
-"[science] Świeże prace z New Phytologist, Trends in Plant Science, Nature, Science i Physical Review Letters dotyczące poznania roślin, bioakustyki, kwantowych pętli przyczynowych, próżni i akustyki nieliniowej",
-"[music] Akusmatyka (empreintes DIGITALes, INA GRM), spektralizm i awangarda kompozytorska, niszowe labele eksperymentalne oraz polska scena poszukująca",
-"[art] Instalacje łączące fizykę fali, światło, TouchDesignera oraz sygnały biologiczne roślin i grzybów"
-],
-"negative_signals": [
-"bieżąca polityka partyjna, wojny kulturowe i publicystyka społeczno-polityczna",
-"muzyka pop, listy przebojów, komercyjny mainstream i plotki o celebrytach",
-"hollywoodzkie blockbustery, franczyzy superbohaterskie, komercyjne seriale i wyniki box-office",
-"komercyjne kryminały, romanse, poradniki i powierzchowny marketing technologiczny korporacji AI",
-"puste strony główne portali bez konkretnego artykułu lub eseju"
-]
-},
-"discovered_feeds": [],
-"domain_strikes": {},
-"blocked_domains": [
-"tmz.com",
-"people.com",
-"billboard.com",
-"rollingstone.com",
-"buzzfeed.com",
-"pudelek.pl",
-"screenrant.com",
-"collider.com"
-]
+  "language_policy": "Główne źródła: angielski (EN) i polski (PL), ale dopuszczaj także wyjątkowo wartościowe publikacje specjalistyczne po francusku (FR — np. INA GRM, akusmatyka) oraz niemiecku (DE — np. ZKM Karlsruhe, Ars Electronica, nowa muzyka), ponieważ aplikacja posiada wbudowany tłumacz na język polski. Wszystkie tytuły i 3-zdaniowe wyciągi w kartach generuj zawsze po polsku.",
+  "horizon_expansion_rule": "Wymienieni artyści, naukowcy, pisarze i reżyserzy stanowią KOTWICE ESTETYCZNE, a nie zamkniętą listę. Około 50% wybieranych treści powinno dotyczyć bezpośrednio tych kotwic i obserwowanych tropów, a drugie 50% powinno POSZERZAĆ HORYZONTY użytkownika: odkrywaj mniej znanych lub nowych twórców, zjawiska, wystawy, książki i badania o pokrewnej wrażliwości, rygorze formalnym i głębi. Odrzucaj wyłącznie tematy z czarnej listy (polityka, pop, komercja).",
+  "categories": {
+    "art": {
+      "label": "Sztuka",
+      "description": "Sztuka współczesna XX i XXI wieku — kotwice i poszerzanie horyzontów wokół: 1) Światła, mgły, optyki i dematerializacji przestrzeni (James Turrell, Olafur Eliasson, Ann Veronica Janssens, Chiharu Shiota, Ernesto Neto, Color Field: Mark Rothko, Barnett Newman, Ad Reinhardt; zatarcie obrazu: Gerhard Richter, Luc Tuymans), 2) Sound artu, fizyki fali i architektury dźwięku (Ryoji Ikeda, Carsten Nicolai / Alva Noto, Janet Cardiff & George Bures Miller, Christina Kubisch, Bernhard Leitner, Iannis Xenakis, Nicolas Bernier, Ralf Baecker), 3) Narzędzi czasu rzeczywistego i sztuki generatywnej (TouchDesigner, GLSL shaders, projekcje immersyjne: Refik Anadol / teamLab, archeologia mediów i glitch: Rosa Menkman / Paul DeMarinis, modele głosowe AI: Holly Herndon & Mat Dryhurst, rezydencje Arts at CERN, ZKM Karlsruhe i Ars Electronica), 4) Bio-artu roślinnego i ekologii (fitosensory i bioelektryczność roślin: Mileece, Špela Petrič, Agnes Meyer-Brandis; autonomiczne biotopy: Pierre Huyghe; obliczenia grzybni i śluzowców: Jenna Sutela, Heather Barnett; hydrofony: Jana Winderen, Chris Watson; Material Ecology: Neri Oxman; Agnes Denes, Hans Haacke), 5) Surowej materii, minimalizmu, wideo-kontemplacji i rytuału ruchu (Arte Povera, japońskie Mono-ha, Land Art, Donald Judd, Agnes Martin, Anselm Kiefer, Andy Goldsworthy, Bill Viola, Apichatpong Weerasethakul, taniec Butoh, Anne Teresa De Keersmaeker, Meredith Monk, Laurie Anderson) oraz festiwali Unsound, Warszawska Jesień, Sanatorium Dźwięku i Międzynarodowy Festiwal Ambientalny.",
+      "rss_feeds": [
+        "https://www.creativeapplications.net/feed/",
+        "https://ars.electronica.art/aeblog/en/feed/",
+        "https://magazynszum.pl/feed/",
+        "https://hyperallergic.com/feed/",
+        "https://www.e-flux.com/rss/",
+        "https://we-make-money-not-art.com/feed/",
+        "https://www.dezeen.com/architecture/feed/",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UC-ab83a_k9vX_H1A26-M1bQ"
+      ],
+      "seed_queries": [
+        "TouchDesigner audiovisual installation sound art exhibition Ryoji Ikeda Alva Noto Christina Kubisch Arts at CERN",
+        "plant bioelectricity bio-art mycelium slime mold installation Olafur Eliasson Ann Veronica Janssens Pierre Huyghe"
+      ]
+    },
+    "music": {
+      "label": "Muzyka",
+      "description": "Muzyka współczesna i eksperymentalna (całkowity zakaz popu i komercyjnego mainstreamu): 1) Klasyka współczesna, spektralizm, włoska/niemiecka/japońska awangarda i redukcjonizm Wandelweiser (Fausto Romitelli, Salvatore Sciarrino, Roberto Fabbriciani, Luigi Nono, Klaus Huber, Helmut Lachenmann, Kaija Saariaho, Tristan Murail, Toshio Hosokawa, Dai Fujikura, Anders Hillborg, Johannes Schöllhorn, Osvaldo Coluccino, George Crumb, Giacinto Scelsi, Alberto Posadas, Gérard Pesson, David Felder, Faradj Karajev, Antoine Beuger, Artur Zagajewski, Paweł Mykietyn; Wergo, Mode, hat[now]ART, Kairos, New World Records), 2) Akusmatyka kanadyjsko-francuska, elektroakustyka i soundscape (empreintes DIGITALes, INA GRM, Ambiances Magnétiques: Gilles Gobeil, Robert Normandeau, Martin Bédard, David Berezan, Andrew Lewis, Horacio Vaggione, Beatriz Ferreyra, Denis Dufour, Christine Groult, Barry Truax, Bérangère Maximin, Michel Redolfi, Annea Lockwood, Bernie Krause, Valerio Tricoli, Bernhard Günter, Richard Chartier, Pinkcourtesyphone), 3) Kameralna elektronika, ambient, glitch, IDM i ciemny sub-bas (Jóhann Jóhannsson, Alva Noto, Ryuichi Sakamoto, Masakatsu Takagi, Ben Lukas Boysen / Hecq, Ben Frost, Tim Hecker, Fennesz, Kara-Lis Coverdale, Yair Elazar Glotman, Johannes Motschmann, William Ryan Fritch, Poppy Ackroyd, Kaitlyn Aurelia Smith, Eartheater, Oneohtrix Point Never, The Black Dog, Plaid, Autechre, Aphex Twin, Cristian Vogel, Rival Consoles, Mark Pritchard, The Bug / King Midas Sound, Burial, DJ Krush, Tricky, Goldie, Raime, Emptyset, Roly Porter; Raster-Noton, Editions Mego / eMego, Touch, Room40, 12k, LINE, Subtext, Basic Channel, ~scape, Mille Plateaux, Crónica, Warp, Kranky, Miasmah, Shelter Press, Die Schachtel, Sonic Pieces, Dronarivm, Hibernate, eilean rec., taâlem, Elevator Bath, A Phantom Code, The Spheres, adult swim), 4) Post-klasyczny art-song i awangarda wokalna (Meredith Monk, Laurie Anderson, Sufjan Stevens, My Brightest Diamond, DM Stith, Helado Negro / Ombre, Son Lux, Nico Muhly, Sarah Kirkland Snider, Caleb Burhans, David Lang, Christopher Cerrone, Bryce Dessner, Julianna Barwick, Jon Gibson, Björk, Radiohead / Thom Yorke; New Amsterdam, Bedroom Community, Constellation), 5) Brytyjski ezoteryczny underground (Coil, Cyclobe, Current 93, X-TG, Myrninerest, Gazelle Twin, Scott Walker; Threshold House, Durtro, Coptic Cat), 6) Awangardowa lira korbowa, rzadkie instrumenty, muzyka dawna i free/nu-jazz (Valentin Clastrier, Matthias Loibner, Zeena Parkins, Matthias Ziegler, Stephan Micus, Fritz Hauser, Colin Stetson, Jordi Savall, Graindelavoix, Melanie De Biasio, Piotr Kurek, Wacław Zimpel, Sławek Jaskułke, Mark Dresser, Eve Risser, Susana Santos Silva, Peter Brötzmann, John Zorn, Matana Roberts, Fire!, Godspeed You! Black Emperor, Swans, Portishead, billy woods; ECM New Series, Clean Feed, Bocian Records, Siren Records, Ndagga).",
+      "rss_feeds": [
+        "https://acloserlisten.com/feed/",
+        "https://headphonecommute.com/feed/",
+        "https://www.fluid-radio.co.uk/feed/",
+        "https://igloomag.com/feed",
+        "https://thequietus.com/feed",
+        "https://daily.bandcamp.com/feed",
+        "https://cdm.link/feed/",
+        "https://www.freejazzblog.org/feeds/posts/default?alt=rss",
+        "https://icareifyoulisten.com/feed/",
+        "https://5against4.com/feed/",
+        "https://glissando.pl/feed/",
+        "https://touch33.net/feed",
+        "https://room40.org/feed/"
+      ],
+      "seed_queries": [
+        "empreintes DIGITALes OR INA GRM OR Editions Mego OR Room40 OR Subtext OR 12k OR New Amsterdam acousmatic electroacoustic review",
+        "Fausto Romitelli OR Salvatore Sciarrino OR Toshio Hosokawa OR Dai Fujikura OR Piotr Kurek OR Wacław Zimpel OR Kara-Lis Coverdale new release premiere"
+      ]
+    },
+    "literature": {
+      "label": "Literatura i Poezja",
+      "description": "Współczesna i XX-wieczna literatura artystyczna, poezja oraz esej (bez literatury komercyjnej) — kotwice i poszerzanie horyzontów wokół: 1) Humanistyki roślinnej, mykologicznej, bioakustycznej i Umweltu (Stefano Mancuso, Paco Calvo, Monica Gagliano, filozofia roślin Michaela Mardera i Emanuele Coccii, Merlin Sheldrake, Anna Tsing, Robin Wall Kimmerer, Urszula Zajączkowska, Richard Powers, Robert Macfarlane, Nan Shepherd, Ed Yong, Peter Godfrey-Smith, David George Haskell), 2) Prozy rytmicznej, kombinatorycznej, kontemplacyjnej i panpsychicznej (Jon Fosse, Jorge Luis Borges, Italo Calvino / grupa OuLiPo, Julio Cortázar, Kōbō Abe, Yasunari Kawabata, Jun'ichirō Tanizaki, William Faulkner, Cormac McCarthy, James Joyce, Virginia Woolf, Bruno Schulz, Stanisław Lem), 3) Poezji światowej i polskiej (Paul Celan, Tomas Tranströmer, Anne Carson, poezja systemowa i ciąg Fibonacciego u Inger Christensen, Louise Glück, Jorie Graham, Ocean Vuong; polska ekopoetyka i liryka: Urszula Zajączkowska, Małgorzata Lebda, Konrad Góra, Ilona Witkowska, Radosław Jurczak, Julia Fiedorczuk, Tomasz Różycki, Klara Nowakowska, Tadeusz Dąbrowski, Ryszard Krynicki, Adam Zagajewski), 4) Spekulacji filozoficznej i weird fiction (Ted Chiang, Bracia Strugaccy, Andriej Płatonow, Thomas Ligotti, Robert Aickman, kanon literacki Davida Tibeta: Arthur Machen, Algernon Blackwood, Lautréamont, M.R. James), 5) Eseistyki o głębokim słuchaniu, obrazie i filozofii kłącza (Pauline Oliveros, R. Murray Schafer, David Toop, Salomé Voegelin, Gilles Deleuze i Félix Guattari, Roland Barthes, Susan Sontag, John Berger, dzienniki i notatniki kompozytorów/artystów, poematy graficzne: Shaun Tan, Richard McGuire, Chris Ware, Moebius), 6) Niszowych oficyn, nagród (International Booker, Nagroda Literacka Gdynia) i pism (ArtRage, Pauza, Tajfuny, Książkowe Klimaty, Karakter, Czarne, Ossolineum, PIW, Biuro Literackie, WBPiCAK, Convivo, Stronie, papierwdole, Mały Format, Wizje, Dwutygodnik, Czas Kultury, Asymptote, The Paris Review, Granta, LitHub, The White Review, Cabinet Magazine).",
+      "rss_feeds": [
+        "https://malyformat.com/feed/",
+        "https://magazynwizje.pl/feed/",
+        "https://dwutygodnik.com/rss.xml",
+        "https://lithub.com/feed/",
+        "https://www.asymptotejournal.com/blog/feed/",
+        "https://granta.com/feed/"
+      ],
+      "seed_queries": [
+        "ecopoetics plant philosophy literary essay experimental fiction translation review Asymptote Granta Cabinet",
+        "poezja współczesna ekopoetyka nowy tomik esej literacki ArtRage Pauza Tajfuny Biuro Literackie WBPiCAK recenzja"
+      ]
+    },
+    "science": {
+      "label": "Nauka",
+      "description": "Trzy spójne filary naukowe (w tym świeże publikacje z Nature, Science, Physical Review Letters, New Phytologist, Trends in Plant Science oraz odkrycia polskich zespołów fizyki kwantowej, astrofizyki i biologii roślin): 1) Inteligencja i neurobiologia roślin, mykologia i fitochemia: sygnalizacja bioelektryczna i fale wapniowe, fitoakustyka / ultradźwięki roślin (Lilach Hadany), uczenie się, habituacja i pamięć epigenetyczna (Monica Gagliano), wierzchołek korzenia jako sieć decyzyjna (Stefano Mancuso, František Baluška), kognitywistyka ruchu roślin (Paco Calvo / MINT Lab), komunikacja zapachowa VOC, wzrok i propriocepcja roślin (Boquila trifoliolata), debaty metodologiczne o świadomości bezmózgowej, biorobotyka (Plantoidy — Barbara Mazzolai), sieci mikoryzowe (Suzanne Simard, Toby Kiers), elektrofizjologia i biokomputery z grzybni (Andrew Adamatzky), śluzowce (Physarum polycephalum), bioluminescencja, fotomorfogeneza i zegary okołodobowe roślin, sztuczna fotosynteza, fitochemia metabolitów wtórnych oraz porowate kryształy MOF. 2) Fundamenty mechaniki kwantowej, czasu i kosmologii: splątanie i nielokalność Bella, interpretacje QM (RQM Carlo Rovellego, Everett, Bohm, QBism), fluktuacje próżni kwantowej i efekt Casimira, chaos kwantowy i blizny kwantowe (quantum scars), retrokauzalność i kwantowe pętle przyczynowe (indefinite causal order), twistory Rogera Penrose'a i amplituhedron (geometria poza czasoprzestrzenią), natura czasu (Julian Barbour), teoria konstruktora (David Deutsch, Chiara Marletto), gwiazdy neutronowe, magnetary i materia ekstremalna, astrobiologia i biosygnatury egzoplanet oraz eschatologia kosmiczna (rozpad fałszywej próżni). 3) Fizyka fali, formy i poznania: kryształy czasu i kwazikryształy, miękka materia aktywna i ciekłe kryształy, akustyka nieliniowa, cymatyka, lewitacja akustyczna i sonoluminescencja, biologia kwantowa (koherencja w fotosyntezie, kryptochromy), morfogeneza matematyczna (wzory Turinga, filotaksja Fibonacciego), teorie świadomości (IIT, Orch-OR), teoria chaosu i fraktale, ekologia akustyczna ekosystemów (Bernie Krause), inteligencja rozproszona (ośmiornice, roje) oraz psychoakustyka i neuronauka barwy dźwięku.",
+      "rss_feeds": [
+        "https://api.quantamagazine.org/feed/",
+        "https://physicsworld.com/feed/",
+        "https://phys.org/rss-feed/physics-news/quantum-physics/",
+        "https://phys.org/rss-feed/biology-news/plants-animals/",
+        "https://www.botany.one/feed/",
+        "https://nph.onlinelibrary.wiley.com/feed/14698137/most-recent",
+        "https://www.cell.com/trends/plant-science/current.rss",
+        "https://nautil.us/feed/",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UC7_gcs09iThXybpVgjHZ_7g",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UC1yNl2E66ZzKApQdRuTQ4tw"
+      ],
+      "seed_queries": [
+        "plant intelligence OR plant cognition OR plant bioacoustics OR plant bioelectricity OR mycorrhizal OR Physarum New Phytologist Trends in Plant Science",
+        "quantum entanglement causal order quantum scars vacuum fluctuations constructor theory time crystals cymatics quantum biology Physical Review Letters"
+      ]
+    },
+    "film": {
+      "label": "Film",
+      "description": "Światowe kino autorskie, eksperymentalne i dokument kreacyjny spoza komercyjnego Hollywood — kotwice i poszerzanie horyzontów wokół: 1) Kina jako partytury elektroakustycznej i radykalnego sound designu (Jóhann Jóhannsson — Last and First Men; kompozytorzy: Mica Levi, Hildur Guðnadóttir, Colin Stetson, Bobby Krlic, Kreng, Ben Frost, Tim Hecker, Oneohtrix Point Never, Jonny Greenwood, Thom Yorke, Cliff Martinez, Toru Takemitsu, Eduard Artiemjew, Eugeniusz Rudnik i Studio Eksperymentalne PR; akustyka przestrzeni: Memoria, Strefa interesów, Berberian Sound Studio, Sound of Metal; dokumenty o pionierach syntezy: Éliane Radigue, Sisters with Transistors, Ryuichi Sakamoto; opera współczesna na ekranie: Kaija Saariaho, Meredith Monk), 2) Slow cinema, azjatyckiego art-house'u i kina metafizycznego (Apichatpong Weerasethakul, Tsai Ming-liang, Béla Tarr, Ryusuke Hamaguchi, Hou Hsiao-hsien, Edward Yang, Wong Kar-wai, Kiyoshi Kurosawa, Yasujirō Ozu, Kenji Mizoguchi; mistrzowie modernizmu: Andriej Tarkowski, Ingmar Bergman, Carl Theodor Dreyer, Robert Bresson, Michelangelo Antonioni, Siergiej Paradżanow, Werner Herzog, Wim Wenders, Wojciech Jerzy Has, Andrzej Żuławski; Europa i indie: Lars von Trier, Aki Kaurismäki, Joachim Trier, Ruben Östlund, Jim Jarmusch, Paul Thomas Anderson, Charlie Kaufman), 3) Materialności taśmy, poetyckiego eseju, oniryzmu i animacji autorskiej (Jonas Mekas, Stan Brakhage, Maya Deren, Kenneth Anger, Peter Greenaway, esej Chrisa Markera, Koyaanisqatsi / Samsara, dokumenty Herzoga i Oppenheimera, polska szkoła dokumentu kreacyjnego: Wojciech Wiszniewski i Bogdan Dziworski, David Lynch, Jonathan Glazer, Guy Maddin, folk-horror artystyczny: Robert Eggers i Ben Wheatley, animacja materii: Bracia Quay, Jan Švankmajer, Jurij Norsztejn, Piotr Dumała, filozoficzne anime: Satoshi Kon i Mamoru Oshii, kino z perspektywy roślin/grzybów/zwierząt oraz wideo-eseje o formie i akustyce filmowej).",
+      "rss_feeds": [
+        "https://mubi.com/notebook/posts.rss",
+        "https://www.sensesofcinema.com/feed/",
+        "https://expcinema.org/site/en/rss.xml",
+        "https://cineuropa.org/en/rss/",
+        "https://pelnasala.pl/feed/"
+      ],
+      "seed_queries": [
+        "slow cinema arthouse sound design electroacoustic film score Apichatpong Tsai Ming-liang Bela Tarr Jonathan Glazer Mica Levi",
+        "experimental cinema poetic documentary stop-motion animation Brothers Quay Chris Marker Jonas Mekas MUBI Notebook Senses of Cinema"
+      ]
+    }
+  },
+  "manual_watchlists": {
+    "art": [
+      "TouchDesigner / GLSL Shaders",
+      "Ryoji Ikeda / Alva Noto / Christina Kubisch",
+      "Olafur Eliasson / James Turrell / Ann Veronica Janssens",
+      "Fitosensory, grzybnie i bio-art roślinny",
+      "Pierre Huyghe / Jana Winderen / Neri Oxman",
+      "Arts at CERN / Ars Electronica / Sanatorium Dźwięku"
+    ],
+    "music": [
+      "empreintes DIGITALes (Gobeil, Normandeau, Bédard, Berezan)",
+      "Fausto Romitelli / Salvatore Sciarrino / Roberto Fabbriciani",
+      "Klaus Huber / Lachenmann / Hosokawa / Dai Fujikura",
+      "Valentin Clastrier / Matthias Loibner (awangardowa lira korbowa)",
+      "Coil / Cyclobe / Current 93 / Gazelle Twin",
+      "My Brightest Diamond / DM Stith / Helado Negro / Nico Muhly",
+      "Ben Lukas Boysen / Ben Frost / Kara-Lis Coverdale",
+      "Piotr Kurek / Wacław Zimpel / Sławek Jaskułke"
+    ],
+    "literature": [
+      "Humanistyka roślinna i mykologiczna (Mancuso, Calvo, Gagliano, Marder, Coccia, Sheldrake)",
+      "Ekopoetyka i poezja współczesna (Zajączkowska, Lebda, Celan, Tranströmer, Carson, Inger Christensen)",
+      "Eseistyka o dźwięku i słuchaniu (Oliveros, Schafer, Toop, Voegelin)",
+      "Borges / Calvino / Jon Fosse / Bruno Schulz / Ted Chiang / Ligotti",
+      "ArtRage / Pauza / Tajfuny / Biuro Literackie / Asymptote / Cabinet"
+    ],
+    "science": [
+      "Inteligencja, bioelektryczność i fitoakustyka roślin (Mancuso, Gagliano, Calvo, Hadany)",
+      "Elektrofizjologia grzybni i śluzowce (Adamatzky, Physarum, sieci mikoryzowe)",
+      "Fundamenty mechaniki kwantowej (splątanie, próżnia Casimira, blizny kwantowe, retrokauzalność)",
+      "Natura czasu, twistory Penrose'a, amplituhedron i teoria konstruktora",
+      "Cymatyka, akustyka nieliniowa, sonoluminescencja, kryształy czasu i biologia kwantowa",
+      "Morfogeneza Turinga, filotaksja Fibonacciego i psychoakustyka barwy dźwięku"
+    ],
+    "film": [
+      "Radykalny sound design i elektroakustyka w kinie (Mica Levi, Guðnadóttir, Kreng, Ben Frost)",
+      "Apichatpong Weerasethakul / Tsai Ming-liang / Béla Tarr / Ryusuke Hamaguchi",
+      "Tarkowski / Bresson / Paradżanow / Has / Kiyoshi Kurosawa",
+      "Jonas Mekas / Stan Brakhage / Chris Marker / Jonathan Glazer / David Lynch",
+      "Bracia Quay / Jan Švankmajer / Piotr Dumała / Satoshi Kon / Mamoru Oshii"
+    ]
+  },
+  "learned_preferences": {
+    "positive_signals": [
+      "[all] Poszerzaj horyzonty: obok znanych kotwic podsuwaj nieznanych jeszcze twórców, badaczy i zjawiska o pokrewnej głębi formalnej, akustycznej, kontemplacyjnej i biologicznej",
+      "[science] Pełne spektrum inteligencji roślin, fitoakustyki, bioelektryczności grzybni, biologii kwantowej, cymatyki, morfogenezy Turinga oraz ontologicznych fundamentów fizyki kwantowej i czasu",
+      "[literature] Ekopoetyka, filozofia roślinna (Coccia, Marder), esej o głębokim słuchaniu (Oliveros, Toop), kombinatoryka (Borges, Calvino, Christensen) i mroczna metafizyka (Schulz, Ligotti)",
+      "[film] Filmy, w których architektura dźwięku, elektroakustyka, taśma 16/35 mm, animacja materii lub kontemplacja czasu grają pierwszoplanową rolę",
+      "[art] Zjawiska falowe, światło, mgła, dźwięk wielokanałowy, TouchDesigner, żywe biotopy roślinno-grzybowe oraz surowa materia (Mono-ha, Arte Povera)"
+    ],
+    "deep_dive_topics": [
+      "[science] Świeże prace z New Phytologist, Trends in Plant Science, Nature, Science i Physical Review Letters dotyczące poznania roślin, bioakustyki, kwantowych pętli przyczynowych, próżni i akustyki nieliniowej",
+      "[music] Akusmatyka (empreintes DIGITALes, INA GRM), spektralizm i awangarda kompozytorska, niszowe labele eksperymentalne oraz polska scena poszukująca",
+      "[art] Instalacje łączące fizykę fali, światło, TouchDesignera oraz sygnały biologiczne roślin i grzybów"
+    ],
+    "negative_signals": [
+      "bieżąca polityka partyjna, wojny kulturowe i publicystyka społeczno-polityczna",
+      "muzyka pop, listy przebojów, komercyjny mainstream i plotki o celebrytach",
+      "hollywoodzkie blockbustery, franczyzy superbohaterskie, komercyjne seriale i wyniki box-office",
+      "komercyjne kryminały, romanse, poradniki i powierzchowny marketing technologiczny korporacji AI",
+      "puste strony główne portali bez konkretnego artykułu lub eseju"
+    ]
+  },
+  "discovered_feeds": [],
+  "domain_strikes": {},
+  "blocked_domains": [
+    "tmz.com",
+    "people.com",
+    "billboard.com",
+    "rollingstone.com",
+    "buzzfeed.com",
+    "pudelek.pl",
+    "screenrant.com",
+    "collider.com"
+  ]
 }
