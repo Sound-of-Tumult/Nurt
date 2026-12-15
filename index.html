@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0d0f12" />
+  <title>Nurt — Osobisty Kurator</title>
+  <link rel="manifest" href="manifest.json" />
+  <style>
+    :root {
+      --bg: #0d0f12;
+      --card: #161a20;
+      --card-border: #252b36;
+      --text: #eceff4;
+      --muted: #8f99a8;
+      --accent: #d4a373;
+      --lvl1: #e06c75;
+      --lvl2: #61afef;
+      --lvl3: #98c379;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+      padding-bottom: 80px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(13, 15, 18, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--card-border);
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px 6px;
+      gap: 8px;
+    }
+    .brand { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.6px; }
+    .meta-status { font-size: 0.72rem; color: var(--muted); }
+    .top-actions { display: flex; gap: 6px; align-items: center; }
+    .icon-btn {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .icon-btn.accent-outline {
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tabs {
+      display: flex;
+      overflow-x: auto;
+      gap: 6px;
+      padding: 8px 14px 10px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex: 0 0 auto;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 20px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--text);
+      color: var(--bg);
+    }
+    .subtags {
+      display: flex;
+      overflow-x: auto;
+      gap: 6px;
+      padding: 0 14px 10px;
+      scrollbar-width: none;
+    }
+    .subtags::-webkit-scrollbar { display: none; }
+    .pill {
+      flex: 0 0 auto;
+      font-size: 0.74rem;
+      padding: 4px 10px;
+      border-radius: 14px;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .pill.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 14px 14px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 16px;
+      transition: opacity 0.25s ease;
+    }
+    .card.dimmed { opacity: 0.36; }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+    .badges { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .cat-badge {
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 0.68rem;
+      letter-spacing: 0.6px;
+      color: var(--accent);
+    }
+    .origin-badge {
+      background: #1f2633;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.68rem;
+      color: #a9b7c6;
+    }
+    .card h2 {
+      font-size: 1.07rem;
+      line-height: 1.38;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .summary {
+      font-size: 0.91rem;
+      color: #c9d1d9;
+      margin-bottom: 12px;
+    }
+    .card-banner {
+      width: 100%;
+      height: 92px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border: 1px solid var(--card-border);
+      display: block;
+      cursor: pointer;
+    }
+    .yt-box {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+    .yt-box iframe {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%; border: 0;
+    }
+    .card-tools {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .tool-btn {
+      background: #1c222b;
+      border: 1px solid var(--card-border);
+      color: #c9d1d9;
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .tag {
+      font-size: 0.72rem;
+      color: var(--muted);
+      background: #111419;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .actions-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--card-border);
+      padding-top: 11px;
+      gap: 6px;
+    }
+    .rating-group { display: flex; gap: 6px; flex: 1; }
+    .rate-btn {
+      flex: 1;
+      background: #111419;
+      border: 1px solid var(--card-border);
+      color: var(--muted);
+      padding: 7px 5px;
+      border-radius: 8px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+    }
+    .rate-btn.active-1 { border-color: var(--lvl1); color: var(--lvl1); background: rgba(224,108,117,0.12); }
+    .rate-btn.active-2 { border-color: var(--lvl2); color: var(--lvl2); background: rgba(97,175,239,0.12); }
+    .rate-btn.active-3 { border-color: var(--lvl3); color: var(--lvl3); background: rgba(152,195,121,0.14); }
+    .save-btn {
+      background: transparent;
+      border: 1px solid var(--card-border);
+      color: var(--muted);
+      padding: 7px 10px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .save-btn.saved { color: var(--accent); border-color: var(--accent); }
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.82);
+      z-index: 50;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+    .modal.open { display: flex; }
+    .modal-box {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 18px;
+      width: 100%;
+      max-width: 480px;
+    }
+    .reader-box {
+      max-width: 660px;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .reader-source-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      margin-top: 10px;
+      background: #111419;
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .external-source-btn {
+      background: var(--accent);
+      color: #0d0f12;
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-decoration: none;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .reader-content {
+      overflow-y: auto;
+      font-size: 0.96rem;
+      line-height: 1.68;
+      color: #dce3ec;
+      padding-right: 4px;
+      margin-top: 12px;
+      white-space: pre-wrap;
+    }
+    .reader-hero-img {
+      width: 100%;
+      height: auto;
+      max-height: 58vh;
+      object-fit: contain;
+      border-radius: 10px;
+      margin: 6px 0 14px;
+      background: #090b0d;
+      border: 1px solid var(--card-border);
+      display: block;
+    }
+    .modal-box h3 { margin-bottom: 8px; font-size: 1.03rem; }
+    .modal-box label { display: block; font-size: 0.78rem; color: var(--muted); margin: 10px 0 4px; }
+    .modal-box input, .modal-box select {
+      width: 100%;
+      padding: 9px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--card-border);
+      background: #0d0f12;
+      color: var(--text);
+      font-size: 0.86rem;
+    }
+    .watchlist-box {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      max-height: 140px;
+      overflow-y: auto;
+    }
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #0d0f12;
+      border: none;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 16px;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div>
+        <div class="brand">NURT</div>
+        <div class="meta-status" id="statusText">Ładowanie strumienia...</div>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn accent-outline" id="addTopicBtn">+ Trop</button>
+        <button class="icon-btn" id="syncBtn">Synchronizuj</button>
+        <button class="icon-btn" id="settingsBtn">⚙️</button>
+      </div>
+    </div>
+    <div class="tabs" id="tabsBar"></div>
+    <div class="subtags" id="subtagsBar"></div>
+  </header>
+
+  <main id="feedContainer"></main>
+
+  <!-- Okno otwartego artykułu / Czytnika PL z obrazkiem i linkiem do domyślnej przeglądarki -->
+  <div class="modal" id="readerModal">
+    <div class="modal-box reader-box">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
+        <h3 id="readerTitle" style="margin:0; font-size:1.02rem; line-height:1.35;">Tytuł artykułu</h3>
+        <button class="icon-btn" id="closeReaderBtn">Zamknij ✕</button>
+      </div>
+      <div class="reader-source-bar">
+        <span id="readerDomain">źródło</span>
+        <a id="readerExternalLink" class="external-source-btn" href="#" target="_blank" rel="noopener external">
+          ↗ Otwórz źródło w przeglądarce
+        </a>
+      </div>
+      <div class="reader-content">
+        <img id="readerHeroImg" class="reader-hero-img" src="" alt="" style="display:none;" onerror="this.style.display='none'" />
+        <div id="readerBody">Pobieranie artykułu...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Okno "+ Trop" -->
+  <div class="modal" id="topicModal">
+    <div class="modal-box">
+      <h3>Dodaj nowy kierunek poszukiwań (+ Trop)</h3>
+      <p style="font-size:0.78rem; color:var(--muted);">
+        Dopisani artyści, wydarzenia, narzędzia lub zagadnienia trafiają do profilu AI na zwiad o 06:00 i 18:00.
+      </p>
+      <label>Dziedzina</label>
+      <select id="topicCatSelect">
+        <option value="art">Sztuka i narzędzia cyfrowe</option>
+        <option value="music">Muzyka i wydawnictwa</option>
+        <option value="literature">Literatura i Poezja</option>
+        <option value="science">Nauka (Fizyka / Inteligencja roślin)</option>
+        <option value="film">Film autorski i eksperymentalny</option>
+      </select>
+      <label>Artysta, wydarzenie, narzędzie lub temat (po przecinku)</label>
+      <input type="text" id="topicInput" placeholder="np. Zimoun, Benjamín Labatut, Semiconductor..." />
+      <div class="watchlist-box" id="currentTopicsList"></div>
+      <div class="modal-actions">
+        <button class="btn-primary" id="saveTopicBtn">Dodaj do zwiadu</button>
+        <button class="icon-btn" id="closeTopicModalBtn">Zamknij</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Okno ustawień -->
+  <div class="modal" id="settingsModal">
+    <div class="modal-box">
+      <h3>Konfiguracja połączenia</h3>
+      <p style="font-size:0.78rem; color:var(--muted);">
+        Wpisz dane raz, aby zapisywać oceny 1–3, dopisywać tropy oraz tłumaczyć całe artykuły w Czytniku AI.
+      </p>
+      <label>Właściciel i nazwa repozytorium (np. jan-kowalski/nurt)</label>
+      <input type="text" id="ghRepoInput" placeholder="twoj-login/nurt" />
+      <label>GitHub Fine-Grained Token (Contents + Actions: Read & Write)</label>
+      <input type="password" id="ghTokenInput" placeholder="github_pat_..." />
+      <label>Klucz Gemini API (opcjonalnie — do tłumaczenia całych tekstów w Czytniku)</label>
+      <input type="password" id="geminiKeyInput" placeholder="AIzaSy..." />
+      <div class="modal-actions">
+        <button class="btn-primary" id="saveSettingsBtn">Zapisz</button>
+        <button class="icon-btn" id="triggerRunBtn">Wymuś zwiad teraz</button>
+        <button class="icon-btn" id="closeModalBtn">Zamknij</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CATEGORIES = [
+      { key: "all", label: "Wszystkie" },
+      { key: "art", label: "Sztuka" },
+      { key: "music", label: "Muzyka" },
+      { key: "literature", label: "Literatura i Poezja" },
+      { key: "science", label: "Nauka" },
+      { key: "film", label: "Film" },
+      { key: "saved", label: "Zapisane ★" }
+    ];
+
+    const CAT_NAMES = {
+      art: "Sztuka",
+      music: "Muzyka",
+      literature: "Literatura i Poezja",
+      science: "Nauka",
+      film: "Film"
+    };
+
+    const ORIGIN_LABELS = {
+      web_discovery: "🌍 Zwiad sieciowy",
+      rss_discovered: "✨ Odkryte źródło",
+      rss_core: "Baza rdzeniowa",
+      youtube: "▶ Wideo / Wykład"
+    };
+
+    let articles = [];
+    let activeCategory = "all";
+    let activeTag = null;
+    let ratings = JSON.parse(localStorage.getItem("nurt_ratings") || "{}");
+    let savedIds = new Set(JSON.parse(localStorage.getItem("nurt_saved") || "[]"));
+    let dirtySync = false;
+    let cachedProfileSha = null;
+    let cachedProfileData = null;
+
+    function toBase64Utf8(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      bytes.forEach(b => bin += String.fromCharCode(b));
+      return btoa(bin);
+    }
+
+    function fromBase64Utf8(b64) {
+      const bin = atob(b64.replace(/\n/g, ""));
+      const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    }
+
+    function extractYouTubeId(url) {
+      const m = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+      return m ? m[1] : null;
+    }
+
+    async function loadFeed() {
+      try {
+        const res = await fetch(`./feed.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("Brak pliku feed.json");
+        const data = await res.json();
+        articles = data.articles || [];
+        const disc = data.discovered_sources_count || 0;
+        document.getElementById("statusText").textContent =
+          `${data.updated_at || "dziś"} · Odkryte strony: ${disc}`;
+      } catch (e) {
+        document.getElementById("statusText").textContent =
+          "Oczekiwanie na pierwszy zwiad GitHub Actions...";
+      }
+      renderTabs();
+      renderSubtags();
+      renderArticles();
+    }
+
+    function renderTabs() {
+      const bar = document.getElementById("tabsBar");
+      bar.innerHTML = "";
+      CATEGORIES.forEach(cat => {
+        const btn = document.createElement("button");
+        btn.className = "tab" + (activeCategory === cat.key ? " active" : "");
+        btn.textContent = cat.label;
+        btn.onclick = () => {
+          activeCategory = cat.key;
+          activeTag = null;
+          renderTabs();
+          renderSubtags();
+          renderArticles();
+        };
+        bar.appendChild(btn);
+      });
+    }
+
+    function getFilteredByCategory() {
+      if (activeCategory === "all") return articles;
+      if (activeCategory === "saved") return articles.filter(a => savedIds.has(a.id));
+      return articles.filter(a => a.category === activeCategory);
+    }
+
+    function renderSubtags() {
+      const bar = document.getElementById("subtagsBar");
+      bar.innerHTML = "";
+      const subset = getFilteredByCategory();
+      const counts = {};
+      subset.forEach(a => (a.tags || []).forEach(t => counts[t] = (counts[t] || 0) + 1));
+      const topTags = Object.keys(counts).sort((a, b) => counts[b] - counts[a]).slice(0, 14);
+
+      topTags.forEach(tag => {
+        const pill = document.createElement("button");
+        pill.className = "pill" + (activeTag === tag ? " active" : "");
+        pill.textContent = `#${tag}`;
+        pill.onclick = () => {
+          activeTag = activeTag === tag ? null : tag;
+          renderSubtags();
+          renderArticles();
+        };
+        bar.appendChild(pill);
+      });
+    }
+
+    function setRating(article, score) {
+      if (ratings[article.id]?.score === score) {
+        delete ratings[article.id];
+      } else {
+        ratings[article.id] = {
+          id: article.id,
+          url: article.url,
+          title: article.title,
+          category: article.category,
+          tags: article.tags || [],
+          score: score,
+          rated_at: new Date().toISOString()
+        };
+      }
+      localStorage.setItem("nurt_ratings", JSON.stringify(ratings));
+      dirtySync = true;
+      document.getElementById("syncBtn").textContent = "Synchronizuj ●";
+      renderArticles();
+    }
+
+    function toggleSave(id) {
+      if (savedIds.has(id)) savedIds.delete(id);
+      else savedIds.add(id);
+      localStorage.setItem("nurt_saved", JSON.stringify([...savedIds]));
+      renderArticles();
+    }
+
+    async function openArticleReader(art) {
+      const modal = document.getElementById("readerModal");
+      const titleEl = document.getElementById("readerTitle");
+      const domainEl = document.getElementById("readerDomain");
+      const extLink = document.getElementById("readerExternalLink");
+      const heroImg = document.getElementById("readerHeroImg");
+      const bodyEl = document.getElementById("readerBody");
+
+      titleEl.textContent = art.title;
+      domainEl.textContent = `Źródło: ${art.source}`;
+      extLink.href = art.url;
+
+      if (art.image) {
+        heroImg.src = art.image;
+        heroImg.style.display = "block";
+      } else {
+        heroImg.style.display = "none";
+      }
+
+      const geminiKey = localStorage.getItem("nurt_gemini_key") || "";
+      const isPolish = (art.lang || "").toUpperCase() === "PL" || art.source.endsWith(".pl");
+      const gTransUrl = `https://translate.google.com/translate?sl=auto&tl=pl&u=${encodeURIComponent(art.url)}`;
+
+      bodyEl.textContent = `${art.summary}\n\n— Pobieranie pełnej treści artykułu...`;
+      modal.classList.add("open");
+
+      try {
+        const rawRes = await fetch(`https://r.jina.ai/${art.url}`, { headers: { "Accept": "text/plain" } });
+        if (!rawRes.ok) throw new Error("Blokada czytnika");
+        const rawText = (await rawRes.text()).slice(0, 18000);
+
+        if (isPolish || !geminiKey) {
+          bodyEl.textContent = rawText;
+          return;
+        }
+
+        bodyEl.textContent = `${art.summary}\n\n— Tłumaczenie tekstu na język polski przez AI...`;
+        const geminiRes = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${geminiKey}`,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              contents: [{
+                parts: [{
+                  text: `Przetłumacz poniższy artykuł wiernie i płynnie na język polski. Zachowaj terminologię specjalistyczną oraz podział na akapity, pomiń menu strony:\n\n${rawText}`
+                }]
+              }]
+            })
+          }
+        );
+        if (!geminiRes.ok) throw new Error("Błąd API Gemini");
+        const data = await geminiRes.json();
+        bodyEl.textContent = data.candidates?.[0]?.content?.parts?.[0]?.text || rawText;
+      } catch (err) {
+        bodyEl.innerHTML = `${art.summary}<br><br>
+          <a class="external-source-btn" href="${isPolish ? art.url : gTransUrl}" target="_blank" rel="noopener external">
+            ${isPolish ? "↗ Otwórz pełny artykuł w przeglądarce" : "🌐 Otwórz pełny artykuł przez Tłumacza Google"}
+          </a>`;
+      }
+    }
+
+    function renderArticles() {
+      const container = document.getElementById("feedContainer");
+      let list = getFilteredByCategory();
+      if (activeTag) list = list.filter(a => (a.tags || []).includes(activeTag));
+
+      if (!list.length) {
+        container.innerHTML = `<div class="empty">Brak artykułów w tym widoku. Uruchom pierwszy zwiad w GitHub Actions lub zmień filtr.</div>`;
+        return;
+      }
+
+      container.innerHTML = "";
+      list.forEach(art => {
+        const currentScore = ratings[art.id]?.score || 0;
+        const card = document.createElement("article");
+        card.className = "card" + (currentScore === 1 ? " dimmed" : "");
+
+        const ytId = extractYouTubeId(art.url);
+        const ytEmbed = ytId
+          ? `<div class="yt-box"><iframe src="https://www.youtube-nocookie.com/embed/${ytId}" allowfullscreen loading="lazy"></iframe></div>`
+          : "";
+
+        const bannerHtml = (!ytId && art.image)
+          ? `<img class="card-banner" src="${art.image}" alt="" loading="lazy" onerror="this.style.display='none'" />`
+          : "";
+
+        const isPolish = (art.lang || "").toUpperCase() === "PL" || art.source.endsWith(".pl");
+        const gTransUrl = `https://translate.google.com/translate?sl=auto&tl=pl&u=${encodeURIComponent(art.url)}`;
+
+        const toolsHtml = isPolish
+          ? `<div class="card-tools">
+               <button class="tool-btn open-reader-btn" type="button">📖 Czytaj artykuł</button>
+               <a class="tool-btn" href="${art.url}" target="_blank" rel="noopener external" style="color:var(--muted);">↗ Przeglądarka</a>
+             </div>`
+          : `<div class="card-tools">
+               <button class="tool-btn open-reader-btn" type="button">📖 Czytnik PL</button>
+               <a class="tool-btn" href="${gTransUrl}" target="_blank" rel="noopener external">🌐 Przetłumacz stronę</a>
+               <a class="tool-btn" href="${art.url}" target="_blank" rel="noopener external" style="color:var(--muted);">↗ Oryginał (${art.lang || "EN"})</a>
+             </div>`;
+
+        const tagsHtml = (art.tags || []).map(t => `<span class="tag">#${t}</span>`).join("");
+        const isSaved = savedIds.has(art.id);
+
+        card.innerHTML = `
+          <div class="card-header">
+            <div class="badges">
+              <span class="cat-badge">${CAT_NAMES[art.category] || art.category}</span>
+              <span class="origin-badge">${ORIGIN_LABELS[art.origin] || "Sieć"}</span>
+              <span>[${art.lang || "EN"}] · ${art.source}</span>
+            </div>
+            <span>${art.date || ""}</span>
+          </div>
+          <h2 class="open-reader-title">${art.title}</h2>
+          ${ytEmbed}
+          <p class="summary">${art.summary}</p>
+          ${bannerHtml}
+          ${toolsHtml}
+          <div class="tags-row">${tagsHtml}</div>
+          <div class="actions-bar">
+            <div class="rating-group">
+              <button class="rate-btn ${currentScore === 1 ? "active-1" : ""}" data-score="1">1 · Pudło</button>
+              <button class="rate-btn ${currentScore === 2 ? "active-2" : ""}" data-score="2">2 · Dobry trop</button>
+              <button class="rate-btn ${currentScore === 3 ? "active-3" : ""}" data-score="3">3 · Szukaj głębiej</button>
+            </div>
+            <button class="save-btn ${isSaved ? "saved" : ""}" title="Zapisz na później">${isSaved ? "★" : "☆"}</button>
+          </div>
+        `;
+
+        card.querySelector(".open-reader-title").onclick = () => openArticleReader(art);
+        card.querySelector(".open-reader-btn").onclick = () => openArticleReader(art);
+        const bannerEl = card.querySelector(".card-banner");
+        if (bannerEl) bannerEl.onclick = () => openArticleReader(art);
+
+        card.querySelectorAll(".rate-btn").forEach(btn => {
+          btn.onclick = () => setRating(art, Number(btn.dataset.score));
+        });
+        card.querySelector(".save-btn").onclick = () => toggleSave(art.id);
+        container.appendChild(card);
+      });
+    }
+
+    async function syncRatingsToGitHub() {
+      const repo = localStorage.getItem("nurt_gh_repo") || "";
+      const token = localStorage.getItem("nurt_gh_token") || "";
+      if (!repo || !token) {
+        document.getElementById("settingsModal").classList.add("open");
+        return;
+      }
+
+      const btn = document.getElementById("syncBtn");
+      btn.textContent = "Wysyłanie...";
+      try {
+        const apiUrl = `https://api.github.com/repos/${repo}/contents/feedback.json`;
+        const headers = { "Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json" };
+        const getRes = await fetch(apiUrl, { headers });
+        let sha = undefined;
+        let remoteData = { ratings: [], processed_ids: [] };
+
+        if (getRes.ok) {
+          const fileJson = await getRes.json();
+          sha = fileJson.sha;
+          remoteData = JSON.parse(fromBase64Utf8(fileJson.content));
+        }
+
+        const mergedById = {};
+        (remoteData.ratings || []).forEach(r => mergedById[r.id] = r);
+        Object.values(ratings).forEach(r => mergedById[r.id] = r);
+
+        const putRes = await fetch(apiUrl, {
+          method: "PUT",
+          headers: { ...headers, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: "Aktualizacja ocen gustu (1-3) z telefonu",
+            content: toBase64Utf8(JSON.stringify({ ratings: Object.values(mergedById), processed_ids: remoteData.processed_ids || [] }, null, 2)),
+            sha
+          })
+        });
+
+        if (!putRes.ok) throw new Error("Błąd zapisu");
+        dirtySync = false;
+        btn.textContent = "Zapisano ✓";
+        setTimeout(() => { if (!dirtySync) btn.textContent = "Synchronizuj"; }, 3000);
+      } catch (err) {
+        alert("Błąd synchronizacji. Sprawdź nazwę repozytorium i token w ustawieniach.");
+        btn.textContent = "Błąd";
+      }
+    }
+
+    async function loadProfileFromGitHub() {
+      const repo = localStorage.getItem("nurt_gh_repo") || "";
+      const token = localStorage.getItem("nurt_gh_token") || "";
+      if (!repo || !token) return null;
+      const res = await fetch(`https://api.github.com/repos/${repo}/contents/taste_profile.json`, {
+        headers: { "Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json" }
+      });
+      if (!res.ok) return null;
+      const fileJson = await res.json();
+      cachedProfileSha = fileJson.sha;
+      cachedProfileData = JSON.parse(fromBase64Utf8(fileJson.content));
+      cachedProfileData.manual_watchlists = cachedProfileData.manual_watchlists || { art: [], music: [], literature: [], science: [], film: [] };
+      return cachedProfileData;
+    }
+
+    function renderWatchlistChips() {
+      const box = document.getElementById("currentTopicsList");
+      box.innerHTML = "";
+      if (!cachedProfileData) return;
+      const cat = document.getElementById("topicCatSelect").value;
+      const items = cachedProfileData.manual_watchlists?.[cat] || [];
+      items.forEach((item, idx) => {
+        const chip = document.createElement("span");
+        chip.className = "pill active";
+        chip.style.display = "inline-flex";
+        chip.style.alignItems = "center";
+        chip.style.gap = "6px";
+        chip.innerHTML = `${item} <strong style="cursor:pointer;">×</strong>`;
+        chip.querySelector("strong").onclick = async () => {
+          cachedProfileData.manual_watchlists[cat].splice(idx, 1);
+          await pushProfileToGitHub(`Usunięto trop: ${item}`);
+          renderWatchlistChips();
+        };
+        box.appendChild(chip);
+      });
+    }
+
+    async function pushProfileToGitHub(commitMsg) {
+      const repo = localStorage.getItem("nurt_gh_repo") || "";
+      const token = localStorage.getItem("nurt_gh_token") || "";
+      const putRes = await fetch(`https://api.github.com/repos/${repo}/contents/taste_profile.json`, {
+        method: "PUT",
+        headers: { "Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json", "Content-Type": "application/json" },
+        body: JSON.stringify({ message: commitMsg, content: toBase64Utf8(JSON.stringify(cachedProfileData, null, 2)), sha: cachedProfileSha })
+      });
+      if (putRes.ok) {
+        const out = await putRes.json();
+        cachedProfileSha = out.content.sha;
+      }
+    }
+
+    async function triggerManualCuratorRun() {
+      const repo = localStorage.getItem("nurt_gh_repo") || "";
+      const token = localStorage.getItem("nurt_gh_token") || "";
+      if (!repo || !token) return alert("Najpierw zapisz repozytorium i token.");
+      const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/daily_update.yml/dispatches`, {
+        method: "POST",
+        headers: { "Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json", "Content-Type": "application/json" },
+        body: JSON.stringify({ ref: "main" })
+      });
+      if (res.ok) alert("Zwiad uruchomiony! Za ok. 2 minuty odśwież aplikację.");
+    }
+
+    document.getElementById("syncBtn").onclick = syncRatingsToGitHub;
+    document.getElementById("closeReaderBtn").onclick = () => document.getElementById("readerModal").classList.remove("open");
+    document.getElementById("settingsBtn").onclick = () => {
+      document.getElementById("ghRepoInput").value = localStorage.getItem("nurt_gh_repo") || "";
+      document.getElementById("ghTokenInput").value = localStorage.getItem("nurt_gh_token") || "";
+      document.getElementById("geminiKeyInput").value = localStorage.getItem("nurt_gemini_key") || "";
+      document.getElementById("settingsModal").classList.add("open");
+    };
+    document.getElementById("closeModalBtn").onclick = () => document.getElementById("settingsModal").classList.remove("open");
+    document.getElementById("saveSettingsBtn").onclick = () => {
+      localStorage.setItem("nurt_gh_repo", document.getElementById("ghRepoInput").value.trim());
+      localStorage.setItem("nurt_gh_token", document.getElementById("ghTokenInput").value.trim());
+      localStorage.setItem("nurt_gemini_key", document.getElementById("geminiKeyInput").value.trim());
+      document.getElementById("settingsModal").classList.remove("open");
+    };
+    document.getElementById("triggerRunBtn").onclick = triggerManualCuratorRun;
+
+    document.getElementById("addTopicBtn").onclick = async () => {
+      const repo = localStorage.getItem("nurt_gh_repo") || "";
+      const token = localStorage.getItem("nurt_gh_token") || "";
+      if (!repo || !token) {
+        document.getElementById("settingsModal").classList.add("open");
+        return;
+      }
+      if (["art", "music", "literature", "science", "film"].includes(activeCategory)) {
+        document.getElementById("topicCatSelect").value = activeCategory;
+      }
+      document.getElementById("topicModal").classList.add("open");
+      await loadProfileFromGitHub();
+      renderWatchlistChips();
+    };
+    document.getElementById("topicCatSelect").onchange = renderWatchlistChips;
+    document.getElementById("closeTopicModalBtn").onclick = () => document.getElementById("topicModal").classList.remove("open");
+    document.getElementById("saveTopicBtn").onclick = async () => {
+      const raw = document.getElementById("topicInput").value.trim();
+      if (!raw || !cachedProfileData) return;
+      const cat = document.getElementById("topicCatSelect").value;
+      const entries = raw.split(",").map(s => s.trim()).filter(Boolean);
+      const list = cachedProfileData.manual_watchlists[cat] || [];
+      entries.forEach(e => { if (!list.includes(e)) list.push(e); });
+      cachedProfileData.manual_watchlists[cat] = list;
+      const btn = document.getElementById("saveTopicBtn");
+      btn.textContent = "Zapisywanie...";
+      await pushProfileToGitHub(`Dodano tropy (${cat}): ${entries.join(", ")}`);
+      document.getElementById("topicInput").value = "";
+      btn.textContent = "Dodaj do zwiadu";
+      renderWatchlistChips();
+    };
+
+    loadFeed();
+  </script>
+</body>
+</html>
