@@ -1,7 +1,331 @@
 {
-  "updated_at": "2026-12-15 23:32 UTC",
+  "updated_at": "2026-12-16 06:44 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "3fe3b04a8b5cae",
+      "category": "music",
+      "url": "https://thequietus.com/quietus-reviews/test-dept-brith-gof-gododdin-review/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Test Dept i Brith Gof: reedycja monumentalnego spektaklu „Gododdin”",
+      "original_title": "Test Dept | Brith Gof – Gododdin",
+      "summary": "Recenzja zremasterowanej edycji legendarnej kolaboracji brytyjskich pionierów industrialu Test Dept z walijskim teatrem eksperymentalnym Brith Gof z 1989 roku. Projekt stanowi dźwiękową rekonstrukcję starożytnego eposu Aneirina, zderzając surowy, perkusyjny industrializm z tradycją celtyckiego lamentu. Richard Foster analizuje to dzieło jako totalny Gesamtkunstwerk łączący archeologię pamięci, radykalny sound design i performatywną furię.",
+      "tags": [
+        "industrial",
+        "awangarda brytyjska",
+        "sound design"
+      ]
+    },
+    {
+      "id": "2ccfdd8445d820",
+      "category": "music",
+      "url": "https://headphonecommute.com/2026/11/25/conversations-with-arovane/",
+      "image": "https://headphonecommute.com/app/uploads/2023/03/arovane.jpg",
+      "lang": "EN",
+      "source": "headphonecommute.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Rozmowy z Arovanem: kulisy brzmienia pioniera IDM i ambientu",
+      "original_title": "Conversations with Arovane",
+      "summary": "Zapis rozmowy z Uwe Zahnem, kluczową postacią berlińskiej sceny eksperymentalnego IDM i wysublimowanego ambientu tworzącą pod szyldem Arovane. Wywiad rzuca światło na metody pracy twórcy, ewolucję jego warsztatu syntezy oraz filozofię stojącą za precyzyjną, melancholijną architekturą dźwiękową. To cenny wgląd w proces kompozytorski artysty łączącego mikrotonalne faktury z przestrzennym soundscapem.",
+      "tags": [
+        "IDM",
+        "ambient",
+        "synteza dźwięku"
+      ]
+    },
+    {
+      "id": "d3bd91e85af08e",
+      "category": "music",
+      "url": "https://headphonecommute.com/2026/10/04/interview-with-asc/",
+      "image": "https://headphonecommute.com/app/uploads/2026/10/asc-sync-start.webp",
+      "lang": "EN",
+      "source": "headphonecommute.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Wywiad z ASC: w strefie minimalistycznej elektroniki i głębokiego basu",
+      "original_title": "Interview with ASC",
+      "summary": "Wywiad z Jamesem Clementsem (ASC), brytyjskim producentem odpowiedzialnym za redefinicję estetyki drum & bass w stronę hipnotycznego nurtu Grey Area oraz atmosferycznego ambientu. Rozmowa porusza wątki poszukiwań brzmieniowych opartych na redukcjonizmie, repetycji i sub-basowych wibracjach. Materiał pozwala prześledzić ewolucję artysty operującego na styku mrocznej kameralistyki basowej i technologii modularnej.",
+      "tags": [
+        "ambient",
+        "minimalizm",
+        "muzyka basowa"
+      ]
+    },
+    {
+      "id": "d581c2f95b3ef3",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/andrew-lang-tim-koch-comminuere-communitas-mahorka",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/andrew-lang-tim-koch-comminuere-communitas-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Andrew Lang i Tim Koch: elektroakustyczna dekonstrukcja kameralistyki w barwach Mahorki",
+      "original_title": "Andrew Lang + Tim Koch :: Comminuere Communitas (Mahorka)",
+      "summary": "Recenzja wspólnego albumu australijskich artystów Andrew Langa i Tima Kocha, wydanego przez bułgarski label eksperymentalny Mahorka. Płyta stanowi fuzję współczesnej kameralistyki instrumentalnej i elektroakustycznego sound artu, operującą na kruchych, preparowanych strukturach. Igloo Magazine podkreśla kunsztowne splecenie akustycznej materii smyczkowo-fortepianowej z subtelną ingerencją cyfrowej obróbki sygnału.",
+      "tags": [
+        "modern classical",
+        "sound art",
+        "elektroakustyka"
+      ]
+    },
+    {
+      "id": "7d835e59dc8149",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/3kuad-works-people-can-listen",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/3kuad-works-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "3kuad: „Works” – dysfunkcyjna rytmika i cyfrowy glitch na krawędzi dekonstrukcji",
+      "original_title": "3kuad :: Works (People Can Listen)",
+      "summary": "Omówienie wydawnictwa projektu 3kuad opublikowanego nakładem People Can Listen, stanowiącego studium laboratoryjnego IDM i eksperymentalnej perkusyjności. Album zestawia chrzęszczące struktury rytmiczne z gęstą tkaniną trzasków, mikro-glitchy oraz nagłych modulacji przestrzennych. Recenzja akcentuje chirurgiczną precyzję brzmieniową w kreowaniu atmosfery kontrolowanej usterki i niestabilnych faktur dźwiękowych.",
+      "tags": [
+        "IDM",
+        "glitch",
+        "eksperymentalna elektronika"
+      ]
+    },
+    {
+      "id": "5000e70a02192e",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/12/syn-mojej-bolesci/",
+      "image": "https://malyformat.com/wp-content/uploads/2026/12/Beniaminek_PrzybyszNatalia-744x419.jpg",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Syn mojej boleści. O poezji Ivana Davydenki",
+      "original_title": "Syn mojej boleści",
+      "summary": "Eseistyczna rozedrgana analiza tomu poetyckiego „Beniaminek” Ivana Davydenki, traktująca o relacji ojca i syna jako zakrzywionym odbiciu w tafli wody. Tekst bada niemożność pełnego spotkania sobowtórów i strukturalne napięcia rozpięte między początkiem a końcem książki. To wnikliwe studium poetyckiej formy i egzystencjalnej melancholii.",
+      "tags": [
+        "poezja polska",
+        "Mały Format",
+        "liryka żałoby"
+      ]
+    },
+    {
+      "id": "68380fde81e5d5",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/11/katastrofa-montaz-i-archiwum-leopolda-buczkowskiego/",
+      "image": "https://malyformat.com/wp-content/uploads/2026/11/WrobelLukasz_Natalia_v2-744x419.jpg",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Katastrofa, montaż i archiwum Leopolda Buczkowskiego",
+      "original_title": "Katastrofa, montaż i archiwum Leopolda Buczkowskiego",
+      "summary": "Łukasz Wróbel rekonstruuje warsztat pisarski Leopolda Buczkowskiego, zaglądając w jego prywatne archiwum i bruliony. Artykuł pokazuje, jak z fragmentów, pęknięć i nieczytelnych materiałów montowana była unikalna, rozpadająca się struktura jego prozy. To precyzyjny wgląd w architekturę chaosu i procesy twórcze o wysokim rygorze formalnym.",
+      "tags": [
+        "Leopold Buczkowski",
+        "proza eksperymentalna",
+        "archiwum"
+      ]
+    },
+    {
+      "id": "a4cfcdbd519a70",
+      "category": "literature",
+      "url": "https://lithub.com/the-34-best-old-books-we-read-in-2026/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/bookworm.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "34 najlepsze starsze książki przeczytane w 2026 roku",
+      "original_title": "The 34 Best (Old) Books We Read in 2026",
+      "summary": "Redakcja Literary Hub sporządziła niszowe zestawienie zapomnianych lub niedocenionych klasycznych dzieł literackich odkrytych na nowo w minionym roku. Przegląd stanowi erudycyjną podróż przez alternatywne nurty prozy światowej, wymykające się bieżącym trendom rynkowym. To doskonały przewodnik poszerzający horyzonty czytelnicze o literackie arcydzieła z marginesu kanonu.",
+      "tags": [
+        "LitHub",
+        "kanon literacki",
+        "eseistyka"
+      ]
+    },
+    {
+      "id": "5d723daac562a7",
+      "category": "science",
+      "url": "https://sciencepubmed.net/en/biology/20261210-41983268",
+      "image": "https://sciencepubmed.net/og/en/20261210-41983268.png",
+      "lang": "EN",
+      "source": "sciencepubmed.net",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Holobiont roślinny i drgania akustyczne: mechanizm fitoakustycznej modulacji mikrobiomu",
+      "original_title": "Plant holobionts and sound vibrations: what a 2026 review suggests",
+      "summary": "Przegląd bada wpływ bodźców wibracyjnych i dźwiękowych na holobiont roślinny, czyli roślinę wraz z jej ryzosferyczną społecznością drobnoustrojów. Autorzy wykazują, że akustyczna stymulacja tkanek roślinnych wywołuje kaskadę fizjologiczną, która wtórnie modyfikuje środowisko i zachowanie mikrobów korzeniowych. Praca stanowi krok w stronę rygorystycznego modelowania fitoakustyki w ekologii systemowej.",
+      "tags": [
+        "fitoakustyka",
+        "holobiont",
+        "ryzosfera"
+      ]
+    },
+    {
+      "id": "c7fc4f57c6c88d",
+      "category": "science",
+      "url": "https://www.lunduniversity.lu.se/article/researchers-solve-mystery-how-plants-sense-touch",
+      "image": "https://www.lunduniversity.lu.se/sites/www.lunduniversity.lu.se/files/2021-06/lunduni-logo-280x280px.png",
+      "lang": "EN",
+      "source": "lunduniversity.lu.se",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Kaskada kinaz MAP: rozwiązanie zagadki mechanopercepcji i zmysłu dotyku u roślin",
+      "original_title": "Researchers solve mystery of how plants sense touch | Lund University",
+      "summary": "Badacze z Uniwersytetu w Lund zidentyfikowali brakujące ogniwo w sygnalizacji mechanosensorycznej roślin, mapując kaskadę kinaz białkowych MAPKKK3/4/5–MKK4/5–MPK3/6 aktywowaną dotykiem. Odkrycie wyjaśnia, jak bodźce mechaniczne są błyskawicznie tłumaczone na zmiany w ekspresji genów i modyfikację rozwoju tkanek. Stanowi to kluczowy postęp w badaniach nad roślinną propriocepcją i neurobiologią komórkową.",
+      "tags": [
+        "mechanopercepcja",
+        "kinazy MAP",
+        "neurobiologia roślin"
+      ]
+    },
+    {
+      "id": "0adef89a9e972c",
+      "category": "science",
+      "url": "https://quantumzeitgeist.com/quantum-scars-emerge-unstable-orbits-spin",
+      "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-scars-emerge-unstable-orbits-spin-1200x630.jpg",
+      "lang": "EN",
+      "source": "quantumzeitgeist.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Blizny kwantowe w łańcuchach spinowych: wyłanianie się porządku z niestabilnych orbit klasycznych",
+      "original_title": "Quantum Scars Emerge From Unstable Orbits In Spin Chains",
+      "summary": "Badanie dowodzi powstawania blizn kwantowych w łańcuchu spinowym poddanym quasi-okresowemu sterowaniu pozbawionemu tradycyjnych stanów własnych energii. Zjawisko to podważa dotychczasowe rozumienie termalizacji, wykazując obecność stanów o obniżonej entropii splątania nawet w warunkach pozornego chaosu. Praca łączy teorię chaosu kwantowego z klasycznymi orbitami niestabilnymi na torusach niezmienniczych.",
+      "tags": [
+        "blizny kwantowe",
+        "chaos kwantowy",
+        "łańcuchy spinowe"
+      ]
+    },
+    {
+      "id": "5f6f32098d4d8c",
+      "category": "science",
+      "url": "https://insideucr.ucr.edu/stories/2026/12/11/new-experiment-challenges-125-year-old-theory-how-light-reflects-metals",
+      "image": "https://insideucr.ucr.edu/sites/default/files/2026-12/casimir_plates.png",
+      "lang": "EN",
+      "source": "insideucr.ucr.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Rozwiązanie zagadki Casimira: załamanie modelu Drudego w precyzyjnych pomiarach próżni",
+      "original_title": "New experiment challenges 125-year-old theory of how light reflects off metals | Inside UCR | UC Riverside",
+      "summary": "Eksperyment zespołu Umara Mohideena opublikowany w Physical Review A wykazał ułomność klasycznego modelu Drudego opisującego odbicie fal elektromagnetycznych od powierzchni metali. Odkrycie to dostarcza kluczowego wyjaśnienia tzw. zagadki Casimira, gdzie teoretyczne przewidywania siły przyciągania płyt w próżni rozmijały się z pomiarami laboratoryjnymi. Praca weryfikuje fundamenty opisu fluktuacji kwantowej próżni w skali mezoskopowej.",
+      "tags": [
+        "efekt Casimira",
+        "próżnia kwantowa",
+        "model Drudego"
+      ]
+    },
+    {
+      "id": "5e863bab2f93d4",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Kwantowe obrazowanie fantomowe: mikroskopia elektronowa bez bezpośredniego kontaktu cząstek",
+      "original_title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
+      "summary": "Fizycy z TU Wien zrealizowali eksperyment mikroskopii elektronowej, w którym obraz obiektu jest rejestrowany przez elektrony niemające z nim bezpośredniego kontaktu fizycznego. Wykorzystanie zjawiska splątania kwantowego pozwala na bezinwazyjną analizę próbek niezwykle wrażliwych na uszkodzenia radiacyjne. Wynik ten przesuwa granice nielokalnych pomiarów kwantowych z optyki do wiązek cząstek obdarzonych masą.",
+      "tags": [
+        "splątanie kwantowe",
+        "obrazowanie fantomowe",
+        "mikroskopia kwantowa"
+      ]
+    },
+    {
+      "id": "48f699a4c7bd8d",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/in-praise-of-imperfection-lav-diaz-on-let-us-through-dear-ancestors",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11693/cache-11693-1794348216/images-w1280.jpg",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Pochwała niedoskonałości: Lav Diaz o filmie „Let Us Through, Dear Ancestors”",
+      "original_title": "In Praise of Imperfection: Lav Diaz on “Let Us Through, Dear Ancestors”",
+      "summary": "Tekst analizuje najnowszy film filipińskiego mistrza slow cinema Lava Diaza w kontekście jego wieloletniej filmowej genealogii przemocy kolonialnej. Twórca omawia formalne pęknięcia w swojej estetyce – odejście od charakterystycznej czerni i bieli oraz eksperymenty z czasem trwania. To wnikliwy wgląd w warsztat radykalnego reżysera redefiniującego granice kina kontemplacyjnego.",
+      "tags": [
+        "Lav Diaz",
+        "slow cinema",
+        "kino autorskie"
+      ]
+    },
+    {
+      "id": "530a943b516c5c",
+      "category": "film",
+      "url": "https://pelnasala.pl/wszystko-na-sprzedaz-wajda-re-wizje/",
+      "image": "https://pelnasala.pl/wp-content/uploads/2026/12/wszystko-na-sprzedaz.jpg",
+      "lang": "PL",
+      "source": "pelnasala.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Kronika nieobecności: dekonstrukcja mitu we „Wszystko na sprzedaż”",
+      "original_title": "Kronika nieobecności – o „Wszystko na sprzedaż” – WAJDA: re-wizje",
+      "summary": "Esej bada przełomowe, autotematyczne dzieło Andrzeja Wajdy jako bezkompromisowy rozrachunek ze śmiercią Zbyszka Cybulskiego i kryzysem klasycznej narracji filmowej. Autor wskazuje na głębokie związki filmu z malarstwem Andrzeja Wróblewskiego oraz narodzinami modernistycznej pustki w polskim kinie lat 60. To studium żałoby przekutej w bezlitosną analizę mechanizmów filmowej iluzji.",
+      "tags": [
+        "modernizm filmowy",
+        "kino polskie",
+        "autotematyzm"
+      ]
+    },
+    {
+      "id": "48f0a2095a6945",
+      "category": "film",
+      "url": "https://pelnasala.pl/kto-otrzyma-wielka-sale-podsumowanie-20-festiwalu-piec-smakow-wg-gridu-pelnej-sali/",
+      "image": "https://pelnasala.pl/wp-content/uploads/2026/09/PS2026-1200x660-1.png",
+      "lang": "PL",
+      "source": "pelnasala.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Kino Azji poza schematem: podsumowanie 20. Festiwalu Pięć Smaków",
+      "original_title": "Kto otrzyma Wielką Salę? – podsumowanie 20. festiwalu Pięć Smaków wg gridu Pełnej Sali",
+      "summary": "Zestawienie krytyczne podsumowujące najważniejsze odkrycia jubileuszowej edycji warszawskiego festiwalu kina azjatyckiego. Wyróżnienie dzieł reżyserów takich jak SABU, Zhang Lü oraz przypomnienie monumentalnej, kontemplacyjnej klasyki „Eureka” Shinjiego Aoyamy podkreśla aktualność kina poszukującego z tego regionu. Tekst stanowi rzetelny przewodnik po niszowych narracjach Dalekiego Wschodu.",
+      "tags": [
+        "kino azjatyckie",
+        "Shinji Aoyama",
+        "festiwale filmowe"
+      ]
+    },
+    {
+      "id": "1a7731fd234be3",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/a-ringmaster-a-psychiatrist-a-referee-robert-aldrich-at-the-viennale",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11716/cache-11716-1796759580/images-w1280.jpg",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Moralna szarość i filmowy brutalizm: Robert Aldrich na Viennale",
+      "original_title": "A Ringmaster, a Psychiatrist, & a Referee: Robert Aldrich at the Viennale",
+      "summary": "Esej poświęcony retrospektywie Roberta Aldricha na wiedeńskim festiwalu, skupiający się na jego bezkompromisowych, dusznych obrazach z lat 70., w tym filmie „Hustle”. Autor analizuje specyficzny, chropowaty styl reżysera, dekonstruujący amerykańskie mity za pomocą gęstej atmosfery i antybohaterów. To znakomite spojrzenie na kino autorskie funkcjonujące na obrzeżach konwencji gatunkowych.",
+      "tags": [
+        "Viennale",
+        "esej filmowy",
+        "kino autorskie"
+      ]
+    },
+    {
+      "id": "8c508c650b05bc",
+      "category": "film",
+      "url": "https://www.artsy.net/news",
+      "image": "",
+      "lang": "EN",
+      "source": "artsy.net",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Dziedzictwo Dream House: odejście La Monte Younga i akustyka przestrzeni",
+      "original_title": "News | Artsy",
+      "summary": "Wiadomość podsumowuje śmierć pioniera minimalizmu i muzyki dronowej La Monte Younga, przypominając radykalną koncepcję instalacji „Dream House”. Projekt ten łączył wielokanałowe fale sinusoidalne i światło, redefiniując fizyczne doświadczenie dźwięku w czasie i przestrzeni. Dzieło to pozostaje kluczową inspiracją dla współczesnych kompozytorów filmowych operujących radykalną mikrotonowością i rezonansem.",
+      "tags": [
+        "La Monte Young",
+        "akustyka przestrzeni",
+        "awangarda dźwiękowa"
+      ]
+    },
     {
       "id": "19a70b2443a47f",
       "category": "art",
