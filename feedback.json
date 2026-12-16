@@ -1,4 +1,18 @@
 {
-  "ratings": [],
+  "ratings": [
+    {
+      "id": "36ab2f1656ae6f",
+      "url": "https://electrocd.com/fr/album/6828-roxanne-turcotte-sillages",
+      "title": "Roxanne Turcotte: Sillages — elektroakustyczne wykopaliska dźwiękowe w empreintes DIGITALes",
+      "category": "music",
+      "tags": [
+        "akusmatyka",
+        "empreintes DIGITALes",
+        "elektroakustyka"
+      ],
+      "score": 3,
+      "rated_at": "2026-12-16T00:53:28.018Z"
+    }
+  ],
   "processed_ids": []
 }
