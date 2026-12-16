@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#0d0f12" />
-  <title>Nurt — Osobisty Kurator</title>
+  <title>NURT — Osobisty Kurator</title>
   <link rel="manifest" href="manifest.json" />
   <style>
     :root {
@@ -14,6 +14,7 @@
       --text: #eceff4;
       --muted: #8f99a8;
       --accent: #d4a373;
+      --accent-soft: rgba(212, 163, 115, 0.14);
       --lvl1: #e06c75;
       --lvl2: #61afef;
       --lvl3: #98c379;
@@ -24,7 +25,7 @@
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.55;
-      padding-bottom: 80px;
+      padding-bottom: 84px;
     }
     header {
       position: sticky;
@@ -266,7 +267,7 @@
     }
     .reader-box {
       max-width: 660px;
-      max-height: 90vh;
+      max-height: 92vh;
       display: flex;
       flex-direction: column;
     }
@@ -282,6 +283,7 @@
       border-radius: 10px;
       font-size: 0.76rem;
       color: var(--muted);
+      flex-wrap: wrap;
     }
     .external-source-btn {
       background: var(--accent);
@@ -295,6 +297,37 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
+      border: none;
+      cursor: pointer;
+    }
+    .reader-translate-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(212, 163, 115, 0.35);
+      border-radius: 10px;
+      font-size: 0.76rem;
+      color: #e6d3b8;
+      flex-wrap: wrap;
+    }
+    .translate-action-btn {
+      background: var(--accent);
+      color: #0d0f12;
+      border: none;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.76rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .translate-action-btn:disabled {
+      opacity: 0.6;
+      cursor: wait;
     }
     .reader-content {
       overflow-y: auto;
@@ -357,6 +390,25 @@
       padding: 40px 16px;
       font-size: 0.92rem;
     }
+    .msg-toast {
+      display: none;
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 80;
+      background: #1b222c;
+      border: 1px solid var(--accent);
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      max-width: 92%;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+    }
+    .msg-toast.show { display: block; }
   </style>
 </head>
 <body>
@@ -378,20 +430,30 @@
 
   <main id="feedContainer"></main>
 
-  <!-- Okno otwartego artykułu / Czytnika PL z obrazkiem i linkiem do domyślnej przeglądarki -->
+  <!-- Okno otwartego artykułu z przyciskiem tłumaczenia na polski w aplikacji, obrazkiem i linkiem do źródła -->
   <div class="modal" id="readerModal">
     <div class="modal-box reader-box">
       <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
         <h3 id="readerTitle" style="margin:0; font-size:1.02rem; line-height:1.35;">Tytuł artykułu</h3>
-        <button class="icon-btn" id="closeReaderBtn">Zamknij ✕</button>
+        <button class="icon-btn" id="closeReaderBtn" type="button">Zamknij ✕</button>
       </div>
+
       <div class="reader-source-bar">
         <span id="readerDomain">źródło</span>
         <a id="readerExternalLink" class="external-source-btn" href="#" target="_blank" rel="noopener external">
           ↗ Otwórz źródło w przeglądarce
         </a>
       </div>
-      <div class="reader-content">
+
+      <!-- Pasek tłumaczenia pełnego artykułu bezpośrednio w aplikacji (z zapisem w pamięci telefonu) -->
+      <div class="reader-translate-bar" id="readerTranslateBar" style="display:none;">
+        <span id="readerTranslateStatus">Pełny tekst jest w języku oryginalnym. Możesz go przetłumaczyć bez wychodzenia z aplikacji.</span>
+        <button id="translateFullBtn" class="translate-action-btn" type="button">
+          🌐 Przetłumacz artykuł na polski
+        </button>
+      </div>
+
+      <div class="reader-content" id="readerScrollContainer">
         <img id="readerHeroImg" class="reader-hero-img" src="" alt="" style="display:none;" onerror="this.style.display='none'" />
         <div id="readerBody">Pobieranie artykułu...</div>
       </div>
@@ -417,8 +479,8 @@
       <input type="text" id="topicInput" placeholder="np. Zimoun, Benjamín Labatut, Semiconductor..." />
       <div class="watchlist-box" id="currentTopicsList"></div>
       <div class="modal-actions">
-        <button class="btn-primary" id="saveTopicBtn">Dodaj do zwiadu</button>
-        <button class="icon-btn" id="closeTopicModalBtn">Zamknij</button>
+        <button class="btn-primary" id="saveTopicBtn" type="button">Dodaj do zwiadu</button>
+        <button class="icon-btn" id="closeTopicModalBtn" type="button">Zamknij</button>
       </div>
     </div>
   </div>
@@ -428,21 +490,23 @@
     <div class="modal-box">
       <h3>Konfiguracja połączenia</h3>
       <p style="font-size:0.78rem; color:var(--muted);">
-        Wpisz dane raz, aby zapisywać oceny 1–3, dopisywać tropy oraz tłumaczyć całe artykuły w Czytniku AI.
+        Wpisz dane raz, aby zapisywać oceny 1–3, dopisywać tropy oraz tłumaczyć pełne artykuły w aplikacji.
       </p>
-      <label>Właściciel i nazwa repozytorium (np. jan-kowalski/nurt)</label>
-      <input type="text" id="ghRepoInput" placeholder="twoj-login/nurt" />
-      <label>GitHub Fine-Grained Token (Contents + Actions: Read & Write)</label>
+      <label>Właściciel i nazwa repozytorium (np. sound-of-tumult/Nurt)</label>
+      <input type="text" id="ghRepoInput" placeholder="twoj-login/Nurt" />
+      <label>GitHub Fine-Grained Token (Contents + Actions: Read &amp; Write)</label>
       <input type="password" id="ghTokenInput" placeholder="github_pat_..." />
-      <label>Klucz Gemini API (opcjonalnie — do tłumaczenia całych tekstów w Czytniku)</label>
+      <label>Klucz Gemini API (do przycisku tłumaczenia całych artykułów w aplikacji)</label>
       <input type="password" id="geminiKeyInput" placeholder="AIzaSy..." />
       <div class="modal-actions">
-        <button class="btn-primary" id="saveSettingsBtn">Zapisz</button>
-        <button class="icon-btn" id="triggerRunBtn">Wymuś zwiad teraz</button>
-        <button class="icon-btn" id="closeModalBtn">Zamknij</button>
+        <button class="btn-primary" id="saveSettingsBtn" type="button">Zapisz</button>
+        <button class="icon-btn" id="triggerRunBtn" type="button">Wymuś zwiad teraz</button>
+        <button class="icon-btn" id="closeModalBtn" type="button">Zamknij</button>
       </div>
     </div>
   </div>
+
+  <div class="msg-toast" id="toastMsg"></div>
 
   <script>
     const CATEGORIES = [
@@ -478,6 +542,14 @@
     let dirtySync = false;
     let cachedProfileSha = null;
     let cachedProfileData = null;
+
+    function notifyUser(text) {
+      const el = document.getElementById("toastMsg");
+      el.textContent = text;
+      el.classList.add("show");
+      clearTimeout(window.__nurtToastTimer);
+      window.__nurtToastTimer = setTimeout(() => el.classList.remove("show"), 3400);
+    }
 
     function toBase64Utf8(str) {
       const bytes = new TextEncoder().encode(str);
@@ -520,6 +592,7 @@
       bar.innerHTML = "";
       CATEGORIES.forEach(cat => {
         const btn = document.createElement("button");
+        btn.type = "button";
         btn.className = "tab" + (activeCategory === cat.key ? " active" : "");
         btn.textContent = cat.label;
         btn.onclick = () => {
@@ -549,6 +622,7 @@
 
       topTags.forEach(tag => {
         const pill = document.createElement("button");
+        pill.type = "button";
         pill.className = "pill" + (activeTag === tag ? " active" : "");
         pill.textContent = `#${tag}`;
         pill.onclick = () => {
@@ -587,6 +661,70 @@
       renderArticles();
     }
 
+    // Tłumaczenie pobranego pełnego tekstu na polski i zapis w localStorage telefonu
+    async function translateAndCacheArticle(articleId, originalText, geminiKey, bodyEl, statusEl, translateBtn) {
+      translateBtn.disabled = true;
+      translateBtn.textContent = "Tłumaczę...";
+      statusEl.textContent = "Trwa tłumaczenie pełnego artykułu na język polski...";
+
+      try {
+        const chunks = [];
+        for (let i = 0; i < originalText.length; i += 9500) {
+          chunks.push(originalText.slice(i, i + 9500));
+        }
+
+        const translatedParts = [];
+        for (const part of chunks) {
+          const geminiRes = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(geminiKey)}`,
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                contents: [{
+                  parts: [{
+                    text: `Przetłumacz poniższy artykuł wiernie, naturalnie i starannie na język polski. Zachowaj terminologię naukową, muzyczną, artystyczną i filmową oraz podział na akapity. Pomiń elementy nawigacji strony, menu i reklamy:\n\n${part}`
+                  }]
+                }]
+              })
+            }
+          );
+
+          if (!geminiRes.ok) {
+            throw new Error(`HTTP ${geminiRes.status}`);
+          }
+
+          const data = await geminiRes.json();
+          const outText = data.candidates?.[0]?.content?.parts?.[0]?.text || "";
+          if (outText.trim()) {
+            translatedParts.push(outText.trim());
+          }
+        }
+
+        const fullTranslated = translatedParts.join("\n\n").trim();
+        if (!fullTranslated) {
+          throw new Error("Pusty wynik tłumaczenia");
+        }
+
+        bodyEl.textContent = fullTranslated;
+        try {
+          localStorage.setItem(`nurt_translated_${articleId}`, fullTranslated);
+        } catch (storageErr) {
+          // Jeśli pamięć przeglądarki jest pełna, tekst nadal wyświetli się w bieżącym oknie
+        }
+
+        statusEl.textContent = "✓ Przetłumaczono na polski i zapisano w pamięci telefonu.";
+        translateBtn.textContent = "↻ Przetłumacz ponownie";
+        notifyUser("Przetłumaczono artykuł na polski i zapisano w pamięci.");
+      } catch (err) {
+        statusEl.textContent = "Nie udało się przetłumaczyć tekstu w aplikacji. Sprawdź klucz Gemini w ⚙️ lub użyj przycisku źródła powyżej.";
+        translateBtn.textContent = "🌐 Spróbuj ponownie";
+        notifyUser("Błąd tłumaczenia w aplikacji. Sprawdź klucz Gemini w ustawieniach (⚙️).");
+      } finally {
+        translateBtn.disabled = false;
+      }
+    }
+
     async function openArticleReader(art) {
       const modal = document.getElementById("readerModal");
       const titleEl = document.getElementById("readerTitle");
@@ -594,6 +732,10 @@
       const extLink = document.getElementById("readerExternalLink");
       const heroImg = document.getElementById("readerHeroImg");
       const bodyEl = document.getElementById("readerBody");
+      const translateBar = document.getElementById("readerTranslateBar");
+      const translateStatus = document.getElementById("readerTranslateStatus");
+      const translateBtn = document.getElementById("translateFullBtn");
+      const scrollContainer = document.getElementById("readerScrollContainer");
 
       titleEl.textContent = art.title;
       domainEl.textContent = `Źródło: ${art.source}`;
@@ -606,47 +748,77 @@
         heroImg.style.display = "none";
       }
 
-      const geminiKey = localStorage.getItem("nurt_gemini_key") || "";
+      const geminiKey = (localStorage.getItem("nurt_gemini_key") || "").trim();
       const isPolish = (art.lang || "").toUpperCase() === "PL" || art.source.endsWith(".pl");
-      const gTransUrl = `https://translate.google.com/translate?sl=auto&tl=pl&u=${encodeURIComponent(art.url)}`;
+      const cacheKey = `nurt_translated_${art.id}`;
+      const cachedTranslation = localStorage.getItem(cacheKey) || "";
 
+      // Od razu pokazujemy polski wyciąg, aby nie było efektu „znikającego” polskiego tekstu
       bodyEl.textContent = `${art.summary}\n\n— Pobieranie pełnej treści artykułu...`;
+      translateBar.style.display = isPolish ? "none" : "flex";
+      translateStatus.textContent = "Pobieranie tekstu źródłowego do czytnika...";
+      translateBtn.disabled = true;
+      translateBtn.textContent = "🌐 Przetłumacz artykuł na polski";
+
       modal.classList.add("open");
+      scrollContainer.scrollTop = 0;
 
+      let fetchedText = "";
       try {
-        const rawRes = await fetch(`https://r.jina.ai/${art.url}`, { headers: { "Accept": "text/plain" } });
-        if (!rawRes.ok) throw new Error("Blokada czytnika");
-        const rawText = (await rawRes.text()).slice(0, 18000);
+        const rawRes = await fetch(`https://r.jina.ai/${art.url}`, {
+          headers: { "Accept": "text/plain" }
+        });
+        if (!rawRes.ok) throw new Error("Strona zablokowała odczyt tekstu");
+        fetchedText = (await rawRes.text()).slice(0, 24000).trim();
+      } catch (err) {
+        fetchedText = "";
+      }
 
-        if (isPolish || !geminiKey) {
-          bodyEl.textContent = rawText;
+      if (isPolish) {
+        bodyEl.textContent = fetchedText
+          ? `${art.summary}\n\n────────────────────────\n\n${fetchedText}`
+          : art.summary;
+        return;
+      }
+
+      if (!fetchedText) {
+        bodyEl.textContent = `${art.summary}\n\nNie udało się pobrać pełnego tekstu bezpośrednio do czytnika. Możesz otworzyć źródło w przeglądarce przyciskiem u góry.`;
+        translateStatus.textContent = "Pełny tekst niedostępny w trybie czytnika — użyj przycisku „Otwórz źródło w przeglądarce”.";
+        translateBtn.disabled = true;
+        return;
+      }
+
+      // Jeśli artykuł był już wcześniej przetłumaczony i zapisany w telefonie — pokazujemy przekład od razu
+      if (cachedTranslation) {
+        bodyEl.textContent = cachedTranslation;
+        translateStatus.textContent = "✓ Wyświetlasz zapisany przekład na język polski (bez ponownego zużycia tokenów).";
+        translateBtn.disabled = false;
+        translateBtn.textContent = "↻ Przetłumacz ponownie";
+      } else {
+        // Pokazujemy wyciąg + oryginał i udostępniamy przycisk tłumaczenia na żądanie
+        bodyEl.textContent = `${art.summary}\n\n────────────────────────\n\n${fetchedText}`;
+        translateBtn.disabled = false;
+        translateStatus.textContent = geminiKey
+          ? "Tekst w języku oryginalnym. Kliknij przycisk, aby przetłumaczyć całość w aplikacji."
+          : "Aby tłumaczyć w aplikacji, wklej klucz Gemini API w ustawieniach (⚙️).";
+      }
+
+      translateBtn.onclick = () => {
+        if (!geminiKey) {
+          modal.classList.remove("open");
+          document.getElementById("settingsModal").classList.add("open");
+          notifyUser("Wklej klucz Gemini API i kliknij Zapisz, aby tłumaczyć w aplikacji.");
           return;
         }
-
-        bodyEl.textContent = `${art.summary}\n\n— Tłumaczenie tekstu na język polski przez AI...`;
-        const geminiRes = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${geminiKey}`,
-          {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              contents: [{
-                parts: [{
-                  text: `Przetłumacz poniższy artykuł wiernie i płynnie na język polski. Zachowaj terminologię specjalistyczną oraz podział na akapity, pomiń menu strony:\n\n${rawText}`
-                }]
-              }]
-            })
-          }
+        translateAndCacheArticle(
+          art.id,
+          fetchedText,
+          geminiKey,
+          bodyEl,
+          translateStatus,
+          translateBtn
         );
-        if (!geminiRes.ok) throw new Error("Błąd API Gemini");
-        const data = await geminiRes.json();
-        bodyEl.textContent = data.candidates?.[0]?.content?.parts?.[0]?.text || rawText;
-      } catch (err) {
-        bodyEl.innerHTML = `${art.summary}<br><br>
-          <a class="external-source-btn" href="${isPolish ? art.url : gTransUrl}" target="_blank" rel="noopener external">
-            ${isPolish ? "↗ Otwórz pełny artykuł w przeglądarce" : "🌐 Otwórz pełny artykuł przez Tłumacza Google"}
-          </a>`;
-      }
+      };
     }
 
     function renderArticles() {
@@ -683,7 +855,7 @@
                <a class="tool-btn" href="${art.url}" target="_blank" rel="noopener external" style="color:var(--muted);">↗ Przeglądarka</a>
              </div>`
           : `<div class="card-tools">
-               <button class="tool-btn open-reader-btn" type="button">📖 Czytnik PL</button>
+               <button class="tool-btn open-reader-btn" type="button">📖 Czytnik + Tłumacz PL</button>
                <a class="tool-btn" href="${gTransUrl}" target="_blank" rel="noopener external">🌐 Przetłumacz stronę</a>
                <a class="tool-btn" href="${art.url}" target="_blank" rel="noopener external" style="color:var(--muted);">↗ Oryginał (${art.lang || "EN"})</a>
              </div>`;
@@ -708,11 +880,11 @@
           <div class="tags-row">${tagsHtml}</div>
           <div class="actions-bar">
             <div class="rating-group">
-              <button class="rate-btn ${currentScore === 1 ? "active-1" : ""}" data-score="1">1 · Pudło</button>
-              <button class="rate-btn ${currentScore === 2 ? "active-2" : ""}" data-score="2">2 · Dobry trop</button>
-              <button class="rate-btn ${currentScore === 3 ? "active-3" : ""}" data-score="3">3 · Szukaj głębiej</button>
+              <button class="rate-btn ${currentScore === 1 ? "active-1" : ""}" data-score="1" type="button">1 · Pudło</button>
+              <button class="rate-btn ${currentScore === 2 ? "active-2" : ""}" data-score="2" type="button">2 · Dobry trop</button>
+              <button class="rate-btn ${currentScore === 3 ? "active-3" : ""}" data-score="3" type="button">3 · Szukaj głębiej</button>
             </div>
-            <button class="save-btn ${isSaved ? "saved" : ""}" title="Zapisz na później">${isSaved ? "★" : "☆"}</button>
+            <button class="save-btn ${isSaved ? "saved" : ""}" title="Zapisz na później" type="button">${isSaved ? "★" : "☆"}</button>
           </div>
         `;
 
@@ -769,10 +941,11 @@
         if (!putRes.ok) throw new Error("Błąd zapisu");
         dirtySync = false;
         btn.textContent = "Zapisano ✓";
+        notifyUser("Zsynchronizowano oceny z GitHubem.");
         setTimeout(() => { if (!dirtySync) btn.textContent = "Synchronizuj"; }, 3000);
       } catch (err) {
-        alert("Błąd synchronizacji. Sprawdź nazwę repozytorium i token w ustawieniach.");
         btn.textContent = "Błąd";
+        notifyUser("Błąd synchronizacji. Sprawdź nazwę repozytorium i token w ustawieniach.");
       }
     }
 
@@ -824,19 +997,27 @@
       if (putRes.ok) {
         const out = await putRes.json();
         cachedProfileSha = out.content.sha;
+        notifyUser("Zapisano nowy trop w profilu.");
       }
     }
 
     async function triggerManualCuratorRun() {
       const repo = localStorage.getItem("nurt_gh_repo") || "";
       const token = localStorage.getItem("nurt_gh_token") || "";
-      if (!repo || !token) return alert("Najpierw zapisz repozytorium i token.");
+      if (!repo || !token) {
+        notifyUser("Najpierw zapisz repozytorium i token.");
+        return;
+      }
       const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/daily_update.yml/dispatches`, {
         method: "POST",
         headers: { "Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json", "Content-Type": "application/json" },
         body: JSON.stringify({ ref: "main" })
       });
-      if (res.ok) alert("Zwiad uruchomiony! Za ok. 2 minuty odśwież aplikację.");
+      if (res.ok) {
+        notifyUser("Zwiad uruchomiony! Za ok. 2 minuty odśwież aplikację.");
+      } else {
+        notifyUser("Błąd uruchamiania akcji. Sprawdź uprawnienia tokenu (Actions: Read & Write).");
+      }
     }
 
     document.getElementById("syncBtn").onclick = syncRatingsToGitHub;
@@ -853,6 +1034,7 @@
       localStorage.setItem("nurt_gh_token", document.getElementById("ghTokenInput").value.trim());
       localStorage.setItem("nurt_gemini_key", document.getElementById("geminiKeyInput").value.trim());
       document.getElementById("settingsModal").classList.remove("open");
+      notifyUser("Zapisano ustawienia połączenia.");
     };
     document.getElementById("triggerRunBtn").onclick = triggerManualCuratorRun;
 
