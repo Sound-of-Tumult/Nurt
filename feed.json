@@ -1,7 +1,421 @@
 {
-  "updated_at": "2026-12-16 06:44 UTC",
+  "updated_at": "2026-12-16 16:13 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "9e4678ace5050b",
+      "category": "art",
+      "url": "https://news.artnet.com/art-world/digital-art-museums-immersive-experiences-2843195",
+      "image": "",
+      "lang": "EN",
+      "source": "news.artnet.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Czy przyszłość sztuki cyfrowej musi być immersyjna?",
+      "original_title": "Is the Future of Digital Art Immersive?",
+      "summary": "Esej bada zjawisko gwałtownej instytucjonalizacji sztuki cyfrowej, która z przestrzeni wirtualnej przenosi się do dedykowanych gmachów i wielkoskalowych środowisk projekcyjnych. Autor konfrontuje dziedzictwo pionierskich ośrodków pokroju ZKM Karlsruhe z komercyjnymi megaprojektami w rodzaju Dataland studia Refika Anadola. Tekst stawia kluczowe pytania o ontologię doświadczenia immersyjnego, pułapki widowiska oraz ewolucję recepcji mediów generatywnych.",
+      "tags": [
+        "sztuka immersyjna",
+        "ZKM Karlsruhe",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "67e147580cbb27",
+      "category": "art",
+      "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants",
+      "image": "",
+      "lang": "EN",
+      "source": "dezeen.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Biokolor w V&A: Rzeźbiarski potencjał grzybni i pigmentów bakteryjnych",
+      "original_title": "V&A Biocolour exhibition celebrates natural alternatives to toxic industrial colourants | Dezeen",
+      "summary": "Wystawa w Victoria and Albert Museum bada możliwości wykorzystania organizmów żywych do wytwarzania nietoksycznych alternatyw dla syntetycznych barwników przemysłowych. Kluczowe realizacje ukazują strukturalne, architektoniczne i plastyczne właściwości samoregenerującej się grzybni oraz sitodruki bazujące na inkubowanych koloniach bakterii. Ekspozycja w rygorystyczny sposób łączy estetykę spekulatywną z ekologiczną inżynierią materiałową w duchu bio-artu.",
+      "tags": [
+        "bio-art",
+        "obliczenia grzybni",
+        "ekologia materiałowa"
+      ]
+    },
+    {
+      "id": "648507fb3334e6",
+      "category": "art",
+      "url": "https://we-make-money-not-art.com/rixc-climate-imagination-pests-ugly-ai-and-zones-of-transition/",
+      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/11/5moche8a5deeacf_c.jpg",
+      "lang": "EN",
+      "source": "we-make-money-not-art.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "RIXC: Wyobraźnia klimatyczna, hybrydowe ekosystemy i strefy tranzycji",
+      "original_title": "RIXC. Climate Imagination: pests, ugly AI and zones of transition",
+      "summary": "Przegląd edycji ryskiego festiwalu RIXC skupia się na kondycji ekosystemów stref przybrzeżnych poddanych kryzysowi klimatycznemu oraz symbiotycznym relacjom natury z technologią. Zaprezentowane prace łączą badania terenowe, generatywne narzędzia uczenia maszynowego i instalacje biotopowe wykraczające poza antropocentryczną perspektywę. Projekt stanowi wnikliwy głos w nurcie art&science, badający nieoczywiste sojusze biologii i sztucznej inteligencji.",
+      "tags": [
+        "art and science",
+        "biotopy",
+        "sztuczna inteligencja"
+      ]
+    },
+    {
+      "id": "ce8c364e26d6e2",
+      "category": "art",
+      "url": "https://magazynszum.pl/andrzej-lobodzinski-strefa-graniczna-obrazy-z-lat-1990-2000-w-fundacji-9-11-art-space/",
+      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/andrzej-lobodzinski.-strefa-graniczna-fot.-k.-korkosz-13.jpg",
+      "lang": "PL",
+      "source": "magazynszum.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Andrzej Łobodziński. Strefa graniczna: Rygor formy i powidoki awangardy",
+      "original_title": "„Andrzej Łobodziński. Strefa graniczna. Obrazy z lat 1990-2000” w Fundacji 9/11 Art Space",
+      "summary": "Wystawa przypomina malarskie poszukiwania Andrzeja Łobodzińskiego – pioniera polskiej sztuki dźwiękowo-przestrzennej i współzałożyciela historycznej Grupy Zamek. Prezentowany cykl z lat 90. bada zagadnienia granicy pola obrazowego, materialności płótna oraz strukturalistycznego minimalizmu. To znakomite świadectwo formalnej konsekwencji artysty, którego twórczość stale redefiniowała granice między gestem malarskim a surowym podziałem przestrzeni.",
+      "tags": [
+        "awangarda",
+        "minimalizm",
+        "malarstwo materii"
+      ]
+    },
+    {
+      "id": "235c76267b1042",
+      "category": "art",
+      "url": "https://ars.electronica.art/aeblog/en/2026/11/26/das-feld/",
+      "image": "",
+      "lang": "EN",
+      "source": "ars.electronica.art",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Das Feld: Nowe medium przestrzenne Ars Electronica Futurelab",
+      "original_title": "Das Feld",
+      "summary": "Projekt instalacji partycypacyjnej tworzonej przez Ars Electronica Futurelab w Monachium redefiniuje formułę pomnika w przestrzeni publicznej za pomocą architektury interaktywnej. Dyrektor studia, Horst Hörtner, omawia proces zacierania barier między historyczną traumą a cyfrową obecnością i fizycznym doświadczeniem widzów. Praca bada potencjał mediów immersyjnych w budowaniu głębokiej, nielinearnej pamięci miejsca.",
+      "tags": [
+        "Ars Electronica",
+        "architektura interaktywna",
+        "sztuka mediów"
+      ]
+    },
+    {
+      "id": "2f9a5e19ae1fb2",
+      "category": "music",
+      "url": "https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/",
+      "image": "https://cdm.link/app/uploads/2026/12/MarkusGuentner_6_by_DavidWestlake_under5MB-crop2.jpeg",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Markus Guentner: pamięć, dekonstrukcja albumu „In Moll” i rzeźbienie w powolnym dźwięku",
+      "original_title": "Markus Guentner on memory, Moll Reworks, and slow computers",
+      "summary": "Esej i rozmowa z Markusem Guentnerem przybliżają kulisy powstawania jego fundamentalnego dla ambient techno i muzyki dronowej debiutu oraz jego współczesnych rekonfiguracji. Twórca analizuje zatarcie granicy między preparowaną akustyką instrumentów orkiestrowych a syntetyczną falą, unikając jednoznacznych narracji emocjonalnych na rzecz czystego rezonansu materii. To bezcenny wgląd w filozofię cierpliwego sound designu i redukcjonistyczną architekturę dźwiękową.",
+      "tags": [
+        "ambient techno",
+        "dron",
+        "sound design"
+      ]
+    },
+    {
+      "id": "4da93e771bab6c",
+      "category": "music",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/new-weird-britain-best-albums-2026-review/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "New Weird Britain: podsumowanie roku w brytyjskim eksperymentalnym undergroundzie",
+      "original_title": "New Weird Britain: 2026 in Review by Noel Gardner",
+      "summary": "Przegląd Noel Gardnera dla The Quietus rejestruje najciekawsze zjawiska z obrzeży brytyjskiej sceny awangardowej, wolnej improwizacji oraz radykalnego sound-artu, w tym projekty pokroju Pat Thomas & XT. Zestawienie bezkompromisowo omija komercyjny obieg, koncentrując się na surowych formach elektroakustycznych, mikrotonalności i dekonstrukcji tradycyjnych struktur dźwiękowych. To precyzyjna mapa dla poszukiwaczy bezkompromisowej energii ezoterycznego i eksperymentalnego podziemia.",
+      "tags": [
+        "awangarda brytyjska",
+        "free improvisation",
+        "noise"
+      ]
+    },
+    {
+      "id": "5e585ede1fcbb4",
+      "category": "music",
+      "url": "https://acloserlisten.com/2026/12/16/acl-2026-top-ten-modern-composition/",
+      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/opening.jpg?fit=1200%2C1200&ssl=1",
+      "lang": "EN",
+      "source": "acloserlisten.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Współczesna kompozycja: kluczowe dzieła kameralne i orkiestrowe według A Closer Listen",
+      "original_title": "ACL 2026 ~ Top Ten Modern Composition",
+      "summary": "Kuratorki przegląd redakcji A Closer Listen prezentuje dziesięć najistotniejszych wydawnictw z pogranicza współczesnej klasyki, kameralistyki oraz rygorystycznych struktur instrumentalnych. Wskazane kompozycje eksplorują sonorystykę preparowanego fortepianu, złożone faktury smyczkowe i orkiestrową mikropolifonię, unikając banału post-klasycznego tła. Zestawienie stanowi doskonały drogowskaz ku nowym, formalnie wyrafinowanym zjawiskom muzyki współczesnej.",
+      "tags": [
+        "współczesna kompozycja",
+        "kameralistyka",
+        "modern classical"
+      ]
+    },
+    {
+      "id": "d2e3eb9016002d",
+      "category": "music",
+      "url": "https://headphonecommute.com/2026/11/02/featured-artist-arovane/",
+      "image": "https://headphonecommute.com/app/uploads/2026/11/0033066051-10.jpg",
+      "lang": "EN",
+      "source": "headphonecommute.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Arovane (Uwe Zahn): precyzyjna inżynieria brzmienia i estetyka IDM/ambientu",
+      "original_title": "Featured Artist: Arovane",
+      "summary": "Monograficzny profil rezydenta Headphone Commute skupia się na dorobku Uwe Zahna, kluczowej postaci berlińskiej sceny glitchu, niszowego IDM i kameralnej elektroniki. Tekst naświetla ewolucję unikalnego języka syntetycznego Arovane, opartego na matematycznej dyscyplinie, mikroskopijnych fakturach i melancholijnych harmoniach. To lektura obowiązkowa dla badaczy organicznej elektroniki rozpiętej pomiędzy tradycją Mille Plateaux a współczesnym laboratoryjnym ambientem.",
+      "tags": [
+        "IDM",
+        "glitch",
+        "kameralna elektronika"
+      ]
+    },
+    {
+      "id": "df7f6529f9ddaf",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/takeshi-nishimoto-hiroshi-watanabe-curving-time-lo-recordings",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/takeshi-nishimoto-hiroshi-watanabe-curving-time-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Takeshi Nishimoto i Hiroshi Watanabe: „Curving Time” – kontemplacja czasu i gitary",
+      "original_title": "Takeshi Nishimoto & Hiroshi Watanabe :: Curving Time (Lo Recordings)",
+      "summary": "Recenzja wspólnego albumu wirtuoza gitary klasycznej Takeshiego Nishimoto oraz wizjonera minimalistycznej elektroniki Hiroshiego Watanabe naświetla subtelny dialog instrumentu akustycznego z cyfrową przestrzenią. Dzieło charakteryzuje się redukcją ekspresji, kruchą fakturą harmoniczną i głęboką medytacją nad upływem czasu, nawiązując do dokonań Fennesza czy Sakamoto. To precyzyjne studium kameralnej ciszy i rezonansu strun zanurzonych w dyskretnym pejzażu ambientowym.",
+      "tags": [
+        "ambient akustyczny",
+        "gitara preparowana",
+        "minimalizm"
+      ]
+    },
+    {
+      "id": "6c95ef5206f7ea",
+      "category": "literature",
+      "url": "https://sonicacts.substack.com/feed",
+      "image": "",
+      "lang": "EN",
+      "source": "sonicacts.substack.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Genealogia słuchania relacyjnego: od Schaeffera po Głębokie Słuchanie Pauline Oliveros",
+      "original_title": "<![CDATA[Sonic Acts]]>",
+      "summary": "Esej bada ewolucję epistemologii dźwięku, śledząc drogę od modernistycznego „słuchania zredukowanego” Pierre’a Schaeffera do ucieleśnionej ekologii percepcji. Autorzy szczegółowo analizują praktykę Deep Listening Pauline Oliveros jako wieloletni proces uważności, troski i sonotwórczej intersubiektywności. To bezcenny tekst dla osób poszukujących filozoficznych fundamentów sound studies i akustycznej relacji ze światem.",
+      "tags": [
+        "głębokie słuchanie",
+        "Pauline Oliveros",
+        "sound studies"
+      ]
+    },
+    {
+      "id": "51fe18cdcd5516",
+      "category": "literature",
+      "url": "https://magazynwizje.pl/setz-twarze/?utm_source=rss&utm_medium=rss&utm_campaign=setz-twarze",
+      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/Setz_Lubaszko-768x512.png",
+      "lang": "PL",
+      "source": "magazynwizje.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Clemens J. Setz: Twarze w lustrach wieżowców",
+      "original_title": "Twarze w lustrach wieżowców",
+      "summary": "Premierowy przekład prozy Clemensa J. Setza, jednego z najbardziej intrygujących współczesnych prozaików języka niemieckiego, laureata Nagrody Büchnera. Autor z precyzją skalpela bada zjawisko miejskiej alienacji, mikropercepcji przestrzeni oraz osobliwych zaburzeń widzenia w szklanych taflach nowoczesnej architektury. Hipnotyzujący tekst łączący rygor formalny z surrealizmem codzienności, charakterystycznym dla austriackiej tradycji literackiej.",
+      "tags": [
+        "Clemens J. Setz",
+        "proza współczesna",
+        "Magazyn Wizje"
+      ]
+    },
+    {
+      "id": "80167636145fee",
+      "category": "literature",
+      "url": "https://www.leidenartsinsocietyblog.nl/articles/conference-report-listening-to-possible-worlds-in-literature-and-culture",
+      "image": "https://www.leidenartsinsocietyblog.nl/images/uploads/_articleThumb/conference-report-header-image.png",
+      "lang": "EN",
+      "source": "leidenartsinsocietyblog.nl",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Słuchanie światów możliwych: literatura, sonosfera i partycypacja dźwiękowa",
+      "original_title": "Conference Report: Listening to Possible Worlds in Literature and Culture - Leiden Arts in Society Blog",
+      "summary": "Relacja z interdyscyplinarnej konferencji analizującej fenomen słuchania w tekście literackim, teorii kultury oraz praktyce artystycznej. Zestawiono w niej historyczne mechanizmy automatyzacji instrumentów z poetyką współczesnej generatywności oraz warsztatami głębokiego słuchania. Znakomity esej sprawozdawczy ukazujący, jak audiosfera staje się narzędziem krytycznym do redefiniowania granic narracji i Umweltu.",
+      "tags": [
+        "ekopoetyka dźwięku",
+        "pejzaż dźwiękowy",
+        "teoria literatury"
+      ]
+    },
+    {
+      "id": "41e6324ce3ccda",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/12/insurekcja/",
+      "image": "https://malyformat.com/wp-content/uploads/2026/12/BieniaminekWiersze_PrzybyszNatalia-744x837.jpg",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Ivan Davydenko: Insurekcja (trzy wiersze)",
+      "original_title": "Insurekcja",
+      "summary": "Nowy zestaw trzech wierszy Ivana Davydenki, laureata Nagrody im. Wisławy Szymborskiej, opublikowany na łamach „Małego Formatu”. Poeta z charakterystyczną dla siebie oszczędnością środków i surowością dykcji rejestruje pęknięcia w tkance codzienności i wojenny powidok. To przykład polsko-ukraińskiej poezji o wysokim rygorze językowym, unikającej taniego patosu na rzecz somatycznej prawdy doświadczenia.",
+      "tags": [
+        "Ivan Davydenko",
+        "poezja współczesna",
+        "Mały Format"
+      ]
+    },
+    {
+      "id": "0cc6be514a459f",
+      "category": "literature",
+      "url": "https://lithub.com/what-the-archive-reveals-about-the-lover/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2025/04/Marguerite-Duras.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Marguerite Donnadieu zanim stała się Duras: archiwalna anatomia „Kochanka”",
+      "original_title": "What the Archive Reveals about The Lover",
+      "summary": "Renate Mattar rekonstruuje proces powstawania arcydzieła Marguerite Duras na podstawie jej niepublikowanych notatników z okresu panieńskiego. Artykuł odsłania mechanizmy selekcji, przemilczeń i radykalnych skrótów rytmicznych, które doprowadziły do stworzenia hipnotyzującej frazy „Kochanka”. Porywające studium archiwum ukazujące, jak osobista trauma przekształca się w surowy, modernistyczny poemat prozą.",
+      "tags": [
+        "Marguerite Duras",
+        "krytyka genetyczna",
+        "archiwum literackie"
+      ]
+    },
+    {
+      "id": "ae1df16c7c7751",
+      "category": "science",
+      "url": "https://npifund.com/article/eternal-change-for-no-energy-a-time-crystal-finally-made-real-quanta-magazine",
+      "image": "https://i0.wp.com/d2r55xnwy6nx47.cloudfront.net/uploads/2021/07/Time-Crystals_1200_social.jpg",
+      "lang": "EN",
+      "source": "npifund.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Wieczna zmiana bez zużycia energii: Kryształy czasu stają się rzeczywistością",
+      "original_title": "Eternal Change for No Energy: A Time Crystal Finally Made Real | Quanta Magazine (2026)",
+      "summary": "Artykuł omawia przełomowe badania nad kryształami czasu, które stanowią nową, pozarównowagową fazę materii wykazującą regularne powtarzanie wzorców bez pobierania energii z otoczenia. Przedstawia historyczną drogę od abstrakcyjnych konceptów teoretycznych opublikowanych w Physical Review Letters po realne eksperymenty w układach kwantowych. To fascynujący krok w stronę poszerzenia naszej wiedzy o tym, jak strukturyzuje się czas i porządek w skali kwantowej.",
+      "tags": [
+        "kryształy czasu",
+        "fizyka kwantowa",
+        "fazy materii"
+      ]
+    },
+    {
+      "id": "93c655cab74b11",
+      "category": "science",
+      "url": "https://custommapposter.com/article/time-crystals-synchronize-across-distances-breakthrough-in-quantum-physics-explained/14629",
+      "image": "https://i0.wp.com/www.sciencedaily.com/images/1920/time-crystal-oscillations-synchronization.webp",
+      "lang": "EN",
+      "source": "custommapposter.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Synchronizacja kryształów czasu na odległość: Przełom w fizyce kwantowej",
+      "original_title": "Time Crystals Synchronize Across Distances: Breakthrough in Quantum Physics Explained! (2026)",
+      "summary": "Tekst opisuje odkrycie dokonane przez fizyków z Uniwersytetu Technicznego w Dortmundzie, którym udało się zaobserwować koegzystencję i wzajemną synchronizację wielu kryształów czasu w półprzewodnikach. Badania te rzucają nowe światło na stabilność oscylacji spinowych oraz nieliniowe oddziaływania w układach makroskopowych. Odkrycie otwiera perspektywy dla zaawansowanego zegarmistrzostwa kwantowego i metrologii opartej na egzotycznych stanach materii.",
+      "tags": [
+        "kryształy czasu",
+        "synchronizacja",
+        "półprzewodniki"
+      ]
+    },
+    {
+      "id": "85f4f4490d1ec2",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-based-nuclea.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Zegar jądrowy oparty na krysztaale osiąga trzydzieści godzin ciągłej pracy",
+      "original_title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
+      "summary": "Doniesienie prezentuje znaczący postęp w dziedzinie precyzyjnego pomiaru czasu za pomocą krystalicznych zegarów jądrowych, zdolnych do stabilnej pracy przez ponad dobę. Urządzenie to wykorzystuje przejścia energetyczne w jądrach atomowych zamiast powłok elektronowych, co drastycznie zwiększa odporność na zakłócenia zewnętrzne. Wyniki te stanowią solidną bazę do testowania fundamentalnych stałych fizycznych i poszukiwania nowej fizyki.",
+      "tags": [
+        "zegar jądrowy",
+        "metrologia kwantowa",
+        "fizyka fundamentalna"
+      ]
+    },
+    {
+      "id": "b2b9dd0dd43b37",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/big-step-forward-for-q.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Kubit powierzchniowy: Nowy sensor kwantowy zbliża się do swoich celów",
+      "original_title": "The surface qubit: New quantum sensor gets closer to its targets",
+      "summary": "Artykuł omawia rozwój sensorów kwantowych nowej generacji, które potrafią precyzyjnie wykrywać niezwykle słabe pola magnetyczne oraz spiny pojedynczych atomów tuż przy powierzchni materiału. Tradycyjne czujniki zamknięte w głębi kryształów tracą na czułości, podczas gdy nowa architektura pozwala na bezprecedensową bliskość próby. To kluczowy krok naprzód dla nanometrologii oraz zaawansowanej biofizyki kwantowej.",
+      "tags": [
+        "czujniki kwantowe",
+        "kubity",
+        "nanometrologia"
+      ]
+    },
+    {
+      "id": "089ede3080316d",
+      "category": "film",
+      "url": "https://cahiersducinema.com/fr-fr/article/actualites/spectacle-le-promontoire-des-songes-dapichatpong",
+      "image": "https://api.cahiersducinema.com/app/uploads/2026/06/Screenshot-2026-06-18-14.28.04.png",
+      "lang": "FR",
+      "source": "cahiersducinema.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Apichatpong Weerasethakul i przylądek snów: seans jako rytuał zapomnienia",
+      "original_title": "Spectacle : Le promontoire des songes d’Apichatpong",
+      "summary": "Esej analizuje nową performatywną projekcję Apichatponga Weerasethakula „A Flower of Forgetfulness”, zrealizowaną w brukselskiej kaplicy Les Brigittines dziesięć lat po przełomowym „Fever Room”. Konstrukcja dzieła odpowiada dokładnie 90-minutowemu cyklowi fazy snu, łącząc powolne metamorfozy widmowych figur z hipnotyzującym, immersyjnym pejzażem elektroakustycznym. Tekst wnikliwie bada granice kina rozszerzonego, w którym materialność światła, mrok sakralnej przestrzeni i akustyka współtworzą doświadczenie głębokiej kontemplacji.",
+      "tags": [
+        "Apichatpong Weerasethakul",
+        "kino rozszerzone",
+        "audiosfera"
+      ]
+    },
+    {
+      "id": "9f192558a04999",
+      "category": "film",
+      "url": "https://www.frieze.com/article/year-review-film",
+      "image": "",
+      "lang": "EN",
+      "source": "frieze.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Pomiędzy galerią a kinem: Ben Rivers i radykalna materialność taśmy",
+      "original_title": "The Year in Review - Film",
+      "summary": "Analiza zjawiska przenikania się kina art-house'owego z tradycją awangardy na przykładzie hipnotycznego „Two Years at Sea” Bena Riversa. Autor przygląda się pracy na taśmie 16 mm, ręcznemu wywoływaniu emulsji oraz kontemplacyjnemu portretowaniu odosobnienia poza cywilizacją. Artykuł stawia pytania o przetrwanie mikro-budżetowego kina eksperymentalnego w realiach kurczącego się mecenatu publicznego.",
+      "tags": [
+        "Ben Rivers",
+        "taśma 16mm",
+        "kino eksperymentalne"
+      ]
+    },
+    {
+      "id": "19690cc907c9bc",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/mubi-podcast-kidnapped-by-north-korea-pt-2-movies-with-a-monster",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11715/cache-11715-1796750551/images-w1280.jpg",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Shin Sang-ok i kino pod presją reżimu: potwór, taśma i ucieczka",
+      "original_title": "MUBI Podcast | Kidnapped by North Korea! Pt. 2: Movies with a Monster",
+      "summary": "Podcast MUBI rekonstruuje dramatyczne losy południowokoreańskiego reżysera Shina Sang-oka i aktorki Choi Eun-hee, zmuszonych do kręcenia filmów dla Kim Dzong Ila, w tym kultowego filmu potwora „Pulgasari”. Materiał skupia się na napięciu między artystyczną ekspresją, rygorem rzemiosła a politycznym zniewoleniem w kinie epoki zimnej wojny. To fascynujące studium przetrwania twórcy w warunkach totalitarnej opresji oraz dwuznaczności wpisanej w mechanizmy państwowej propagandy.",
+      "tags": [
+        "Shin Sang-ok",
+        "kino autorskie",
+        "historia filmu"
+      ]
+    },
+    {
+      "id": "c9df566acba3dc",
+      "category": "film",
+      "url": "https://pelnasala.pl/sekrety-i-klamstwa/",
+      "image": "https://pelnasala.pl/wp-content/uploads/2026/12/Sekrety-i-klamstwa-6-scaled.jpg",
+      "lang": "PL",
+      "source": "pelnasala.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Prawda materii i ludzkiego głosu: retrospekcja Mike'a Leigh",
+      "original_title": "„Oh, this is the life, isn’t it?” – o „Sekretach i kłamstwach” z okazji powrotu do kin",
+      "summary": "Esej poświęcony filmowi „Sekrety i kłamstwa” opublikowany z okazji kinowej reedycji arcydzieła oraz zapowiedzi zakończenia reżyserskiej kariery przez Mike'a Leigh. Tekst analizuje unikalną, organiczną metodę pracy brytyjskiego mistrza, opartą na wielomiesięcznych improwizacjach i rygorystycznym realizmie psychologicznym. Autor zwraca uwagę na bolesną precyzję dramaturgiczną i humanistyczny wymiar jego kina, wolnego od komercyjnych kompromisów.",
+      "tags": [
+        "Mike Leigh",
+        "kino brytyjskie",
+        "realizm"
+      ]
+    },
     {
       "id": "3fe3b04a8b5cae",
       "category": "music",
