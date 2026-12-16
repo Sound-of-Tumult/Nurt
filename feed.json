@@ -1,7 +1,403 @@
 {
-  "updated_at": "2026-12-16 16:13 UTC",
+  "updated_at": "2026-12-16 23:28 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "0db28d5a6fa049",
+      "category": "art",
+      "url": "https://www.tokyoartsphere.com/zh-hans/article/ann-veronica-janssens-ginza-maison-hermes-2026",
+      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/1Va69YKdq7/s-3840x2482_v-frms_webp_8b1fc136-5e86-4293-ac3c-ec2925f69404.jpg",
+      "lang": "ZH",
+      "source": "tokyoartsphere.com",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Ann Veronica Janssens w Tokio: Dematerializacja architektury światłem i mgłą",
+      "original_title": "安·维罗妮卡·扬森斯个展在银座爱马仕之家举办至1月11日 以光与雾撼动感知的日本首次个展，免费入场 | TOKYO ART SPHERE",
+      "summary": "Indywidualna wystawa belgijskiej artystki w Ginza Maison Hermès Le Forum przekształca przestrzeń otoczoną szklanymi luksferami za pomocą światła, sztucznej mgły i drobinek brokatu. Janssens radykalnie destabilizuje zmysłową percepcję widza, redukując ciężar architektury do efemerycznych zjawisk optycznych i zawiesiny cząsteczek. To rygorystyczna lekcja rzeźbienia niematerialną materią, wpisująca się w najczystsze poszukiwania z pogranicza optyki i fenomenologii przestrzeni.",
+      "tags": [
+        "Ann Veronica Janssens",
+        "sztuka światła",
+        "optyka i percepcja"
+      ]
+    },
+    {
+      "id": "65140c9bddaf57",
+      "category": "art",
+      "url": "https://we-make-money-not-art.com/human-computers-a-history-of-labour-intensive-computing-followed-by-6-self-defence-protocols/",
+      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/07/0angelomosso.jpg",
+      "lang": "EN",
+      "source": "we-make-money-not-art.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Human Computers: Archeologia mediów, pracochłonne obliczenia i protokoły oporu",
+      "original_title": "Human Computers : A history of labour-intensive computing. Followed by 6 self-defence protocols",
+      "summary": "Publikacja rekonstruuje zapomnianą historię bezpośredniej ludzkiej pracy leżącej u podstaw narodzin współczesnych systemów obliczeniowych, demitologizując rzekomą bezcielesność cyfrowej kalkulacji. Autorka proponuje zestaw eksperymentalnych narzędzi i protokołów mających na celu przełamanie ekstraktywnej logiki sztucznej inteligencji oraz redukcjonizmu algorytmicznego. Tekst stanowi bezkompromisowy wkład w archeologię mediów oraz krytyczną teorię technologii poza korporacyjnym dyskursem.",
+      "tags": [
+        "archeologia mediów",
+        "krytyka algorytmów",
+        "teoria mediów"
+      ]
+    },
+    {
+      "id": "02d03f06e03bff",
+      "category": "art",
+      "url": "https://ars.electronica.art/aeblog/en/2026/11/23/cutting-edge-when-machines-step-out-of-line/",
+      "image": "",
+      "lang": "EN",
+      "source": "ars.electronica.art",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Kiedy maszyny wyłamują się z szeregu: Estetyka błędu i sprawczość aparatów",
+      "original_title": "Cutting Edge: When Machines Step Out of Line",
+      "summary": "Esej podejmuje zjawisko maszyn i urządzeń codziennych, które poprzez niesubordynację i błędy operacyjne zyskują pozór własnej podmiotowości i woli. W nawiązaniu do wieloletnich tradycji Ars Electronica tekst bada, jak artyści wykorzystują usterki oraz nieposłuszeństwo technologiczne do podważania naszych oczekiwań wobec funkcjonalności systemów. To przenikliwa refleksja nad estetyką glitchu, granicami kontroli oraz relacją człowieka z autonomicznym aparatem.",
+      "tags": [
+        "Ars Electronica",
+        "glitch art",
+        "filozofia technologii"
+      ]
+    },
+    {
+      "id": "7dba9b04bb4e9d",
+      "category": "art",
+      "url": "https://ars.electronica.art/mediaservice/en/2026/12/10/esa-rome",
+      "image": "",
+      "lang": "EN",
+      "source": "ars.electronica.art",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Ars Electronica Solutions i ESA: Telemetria satelitarna jako przestrzeń interaktywna",
+      "original_title": "Ars Electronica Solutions realizes two new ESA projects in Rome – Ars Electronica Mediaservice",
+      "summary": "Projekt zrealizowany we współpracy Ars Electronica Solutions z Europejską Agencją Kosmiczną w Rzymie materializuje obserwacje Ziemi w architektonicznych instalacjach site-specific. Wykorzystując autorskie technologie dotykowe i wielkoformatowe wizualizacje danych naukowych, ekspozycja rekonfiguruje surowy strumień danych telemetrycznych w doświadczenie zmysłowe. To przykład precyzyjnego dialogu sztuki mediów z nauką, daleki od powierzchownej dekoracyjności komercyjnych immersji.",
+      "tags": [
+        "Ars Electronica",
+        "sztuka generatywna",
+        "wizualizacja danych"
+      ]
+    },
+    {
+      "id": "49c4b6e605b482",
+      "category": "music",
+      "url": "https://cdm.link/remembering-la-monte-young/",
+      "image": "https://cdm.link/app/uploads/2026/12/La-Monte-Young-feature.jpg",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "W stronę nieskończonego tonu: Pożegnanie La Monte Younga",
+      "original_title": "Remembering La Monte Young – Drone, Repetition, and Inner Being",
+      "summary": "Wspomnienie zmarłego pioniera minimalizmu, mikroskopijnych fluktuacji i muzyki drone'owej, którego bezkompromisowa estetyka trwale przekształciła XX-wieczną awangardę. Tekst analizuje jego koncepcję nieskończonego rezonansu, intonacji czystej (just intonation) oraz głębokiej relacji między fizyką fali a percepcją czasu. To istotna lektura przypominająca o korzeniach radykalnego redukcjonizmu, kontemplacji dźwięku i fundamentalnych eksperymentów Theatre of Eternal Music.",
+      "tags": [
+        "drone music",
+        "awangarda",
+        "minimalizm"
+      ]
+    },
+    {
+      "id": "7143b69de6e3c0",
+      "category": "music",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-ambient-music-of-2026",
+      "image": "https://f4.bcbits.com/img/0049139335_171.jpg",
+      "lang": "EN",
+      "source": "daily.bandcamp.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Przegląd najważniejszych płyt ambientowych według Bandcamp Daily",
+      "original_title": "The Best Ambient Music of 2026",
+      "summary": "Zestawienie kluczowych wydawnictw z kręgu eksperymentalnego ambientu, muzyki kontemplacyjnej i elektroakustyki, które wyróżniły się rygorem formalnym na scenie niezależnej. Selekcja odrzuca generyczną muzykę tła na rzecz wielowarstwowych kompozycji operujących preparowanym instrumentarium, mikrotonalnością i autonomiczną przestrzenią. Stanowi wartościowy przewodnik po niszowych oficynach i artystach rozwijających tradycję głębokiego słuchania.",
+      "tags": [
+        "ambient",
+        "muzyka eksperymentalna",
+        "soundscape"
+      ]
+    },
+    {
+      "id": "b1d538f88d60df",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/ruaridh-law-territory-iii-highpoint-lowlife",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/ruaridh-law-territory-iii-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Ruaridh Law: „Territory III” – spiralna dekonstrukcja miejsca i dźwięku",
+      "original_title": "Ruaridh Law :: Territory III (Highpoint Lowlife)",
+      "summary": "Recenzja konceptualnego albumu Ruaridha Lawa dla wytwórni Highpoint Lowlife, badającego psychogeografię oraz materialne ograniczenia nośnika winylowego. Artysta splata mikrostruktury dźwiękowe, surowe nagrania terenowe i gęste drony w geometrycznie zaciskającą się spiralę znaczeń. To wyrafinowany przykład współczesnej elektroakustyki, w której relacja między akustycznym genius loci a pamięcią dźwiękową gra pierwszoplanową rolę.",
+      "tags": [
+        "elektroakustyka",
+        "psychogeografia",
+        "sound art"
+      ]
+    },
+    {
+      "id": "d1eafe280f995b",
+      "category": "music",
+      "url": "https://cdm.link/dots-do-rhythms-with-pam/",
+      "image": "https://cdm.link/app/uploads/2026/12/workout-video.jpg",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Geometria pulsu: Rytmy euklidesowe i synteza modularna w wykonaniu Dots",
+      "original_title": "Unexpected joys of Euclidean rhythms and Pam’s Pro Workout, with Dots",
+      "summary": "Analiza warsztatu brytyjskiego duetu Dots, który dekonstruuje algorytmiczne właściwości rytmów euklidesowych za pomocą modułu Pamela’s Pro Workout. Artykuł prezentuje podejście do generowania nieliniowych struktur perkusyjnych, przesuwając ciężar z technologicznego fetyszyzmu sprzętu na matematyczną dyscyplinę kompozycji. To inspirujące studium formalne dla twórców poszukujących rygorystycznych, generatywnych polirytmii w muzyce elektronicznej.",
+      "tags": [
+        "synteza modularna",
+        "rytm euklidesowy",
+        "kompozycja algorytmiczna"
+      ]
+    },
+    {
+      "id": "c278470ec4d7ab",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/john-cohen-one-space-between-murder-channel",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/john-cohen-one-space-between-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "John Cohen: „One Space Between” – mikroskopowa elegancja downtempo i IDM",
+      "original_title": "John Cohen :: One Space Between EP (Murder Channel)",
+      "summary": "Omówienie minialbumu Johna Cohena wydanego nakładem oficyny Murder Channel, sytuującego się w przestrzeni intymnego, zniuansowanego brzmieniowo IDM. Materiał przywołuje precyzję formalną i melodyczną delikatność znaną z dokonań Susumu Yokoty czy duetu ISAN, unikając schematycznej powtarzalności. To wyważona propozycja kameralnej elektroniki, w której drobiazgowy mikromontaż harmonijnie współistnieje z organiczną fakturą dźwiękową.",
+      "tags": [
+        "IDM",
+        "kameralna elektronika",
+        "downtempo"
+      ]
+    },
+    {
+      "id": "165886e170cc73",
+      "category": "literature",
+      "url": "https://magazynwizje.pl/bartczak-cztery-wiersze-2/?utm_source=rss&utm_medium=rss&utm_campaign=bartczak-cztery-wiersze-2",
+      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/Bartczak_Lubaszko-scaled-e1714762845682.jpg",
+      "lang": "PL",
+      "source": "magazynwizje.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Kacper Bartczak: Cztery wiersze",
+      "original_title": "Cztery wiersze",
+      "summary": "Zestaw czterech wierszy Kacpra Bartczaka, jednego z najciekawszych polskich poetów poszukujących i tłumaczy awangardowej poezji amerykańskiej. Teksty eksplorują somatyczną obecność, rozpadające się relacje i materię języka na styku pór roku oraz stanów chorobowych. Prezentacja stanowi znakomity przykład rygorystycznej dykcji poetyckiej łączącej intelektualny namysł z cielesną zmysłowością.",
+      "tags": [
+        "poezja polska",
+        "awangarda",
+        "somatyka"
+      ]
+    },
+    {
+      "id": "3e31885ccbdc29",
+      "category": "literature",
+      "url": "https://magazynwizje.pl/freudenthaler-sowinska-2024/?utm_source=rss&utm_medium=rss&utm_campaign=freudenthaler-sowinska-2024",
+      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/Freudenthaler_Kwiczor-768x512.png",
+      "lang": "PL",
+      "source": "magazynwizje.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Verena Freudenthaler: Najgorętsze lato (przekład Agnieszka Sowińska)",
+      "original_title": "Najgorętsze lato",
+      "summary": "Przekład minimalistycznej prozy austriackiej pisarki Vereny Freudenthaler w tłumaczeniu Agnieszki Sowińskiej. Utwór bada doświadczenie granicznego upału, milczenia i alienacji jednostki w opresyjnym, przegrzanym pejzażu współczesności. Tekst wyróżnia się powściągliwością formalną, kontemplacyjnym rytmem i ekologicznym podskórnym niepokojem.",
+      "tags": [
+        "proza współczesna",
+        "przekład",
+        "klimat"
+      ]
+    },
+    {
+      "id": "6620a6a9f4f3ee",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/11/negatywy-dominacji/",
+      "image": "https://malyformat.com/wp-content/uploads/2026/11/Stronk-744x837.png",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Negatywy dominacji: Ziny i kultura niezależna w dobie polskiej transformacji",
+      "original_title": "Negatywy dominacji",
+      "summary": "Esej Rafała Stronka poświęcony wystawie druków niezależnych i zinów z lat polskiej transformacji ustrojowej w warszawskim Muzeum Karykatury. Autor analizuje marginalia debaty publicznej oraz podziemną poligrafię jako materialne świadectwo lęków i oporu wobec dominujących narracji społeczno-politycznych. To wnikliwe spojrzenie na materialność tekstu, estetykę kserografu i kontrkulturową samoorganizację.",
+      "tags": [
+        "esej krytyczny",
+        "ziny",
+        "kultura niezależna"
+      ]
+    },
+    {
+      "id": "2e703527009c7b",
+      "category": "literature",
+      "url": "https://magazynwizje.pl/bak-linia-zmiany-czasu/?utm_source=rss&utm_medium=rss&utm_campaign=bak-linia-zmiany-czasu",
+      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/BĄK_SZCZEPANIAK-e1714763253584.jpg",
+      "lang": "PL",
+      "source": "magazynwizje.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Linia zmiany czasu: Poetyckie dekonstrukcje obrazu i pamięci",
+      "original_title": "Linia zmiany czasu",
+      "summary": "Zestaw poetycki eksplorujący cyfrową ziarnistość percepcji, manipulację kadrów i czasowość zapośredniczoną przez ekrany. Autor wierszy łączy poetykę usterki i podkradania pikseli z namysłem nad zanikającą definicją rzeczywistości w dobie wysokich rozdzielczości. To propozycja dla czytelników ceniących poezję eksperymentalną, która bada ontologiczny status obrazu.",
+      "tags": [
+        "poezja współczesna",
+        "obraz cyfrowy",
+        "percepcja"
+      ]
+    },
+    {
+      "id": "0e3c84d9aed28a",
+      "category": "literature",
+      "url": "https://magazynwizje.pl/mcclanahan-opowiadania/?utm_source=rss&utm_medium=rss&utm_campaign=mcclanahan-opowiadania",
+      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/Mcclanahan_Janczak-1500x1000.jpg",
+      "lang": "PL",
+      "source": "magazynwizje.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Scott McClanahan: Dwa opowiadania o prowincjonalnym obłędzie",
+      "original_title": "Dwa opowiadania",
+      "summary": "Przekład krótkich form prozatorskich Scotta McClanahana, amerykańskiego mistrza brudnego realizmu i literackiego weird fiction z Appalachów. Opowiadania zderzają autoagresję, małomiasteczkową psychozę i konsumpcyjne rekwizyty z surową empatią narracyjną. To bezkompromisowa literatura transgresyjna, rozbijająca konwencjonalną strukturę autobiograficznego eseju.",
+      "tags": [
+        "proza amerykańska",
+        "weird fiction",
+        "przekład"
+      ]
+    },
+    {
+      "id": "e2410f7bf87a2c",
+      "category": "science",
+      "url": "https://arxiv.org/html/2603.12319v3",
+      "image": "",
+      "lang": "EN",
+      "source": "arxiv.org",
+      "origin": "web_discovery",
+      "date": "2026-12-16",
+      "title": "Kwantowe sygnatury topologii kosmicznej: jak reakcja próżni Casimira przenosi naruszenie izotropii",
+      "original_title": "Quantum Signatures of Cosmic Topology: How Casimir Backreaction Transmits Isotropy Violation",
+      "summary": "Praca bada wpływ fluktuacji kwantowej próżni i energii Casimira w przestrzeniach o nietrywialnej, zwartej topologii na ewolucję wczesnego Wszechświata. Pokazuje, jak selekcja modów pól kwantowych na zwartej rozmaitości bez brzegów generuje anizotropowe ciśnienie próżni, które trwale odciska się na geometrii czasoprzestrzeni. Artykuł łączy mechanikę kwantową z kosmologią relatywistyczną, wskazując potencjalną drogę do empirycznego testowania globalnego kształtu kosmosu.",
+      "tags": [
+        "efekt Casimira",
+        "topologia kosmiczna",
+        "próżnia kwantowa"
+      ]
+    },
+    {
+      "id": "ba8c8f2e862563",
+      "category": "science",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
+      "lang": "EN",
+      "source": "quantamagazine.org",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Czego uczy nas paradoks mózgów Boltzmanna na krańcach termodynamicznego czasu?",
+      "original_title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "summary": "Esej analizuje słynny paradoks mechaniki statystycznej i kosmologii kwantowej, w którym chaotyczne fluktuacje próżni termicznej częściej generują pojedynczą, izolowaną świadomość niż cały uporządkowany Wszechświat. Autorzy wskazują, że absurdalność wniosku o mózgach Boltzmanna służy współczesnym fizykom jako rygorystyczne kryterium eliminacji wadliwych modeli inflacji kosmologicznej i rozpadu fałszywej próżni. Tekst stawia fundamentalne pytania o naturę strzałki czasu, fluktuacje kwantowe oraz granice opisu obserwatora w kosmologii.",
+      "tags": [
+        "mózgi Boltzmanna",
+        "strzałka czasu",
+        "kosmologia kwantowa"
+      ]
+    },
+    {
+      "id": "ad72b0f2bf3f55",
+      "category": "science",
+      "url": "https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/",
+      "image": "https://physicsworld.com/wp-content/uploads/2026/12/space-stars-nebula-157639696-istock-sololos.jpg",
+      "lang": "EN",
+      "source": "physicsworld.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Geneza pól magnetycznych we wszechświecie: sekwencyjna samoorganizacja plazmy",
+      "original_title": "Closing the gap in cosmic magnetogenesis",
+      "summary": "Badanie modeluje proces powstawania pierwszych pól magnetycznych z pierwotnie niezmagnetyzowanej, turbulentnej plazmy kosmicznej. Symulacje ujawniają, że elektrony i cięższe jony działają w precyzyjnie zsynchronizowanej kaskadzie nieliniowej, inicjując mikroskopijne zaburzenia, które następnie turbulencja potęguje do skali galaktycznej. Odkrycie rozwiązuje wieloletnią zagadkę kosmologii dotyczącą magnetyzmu materii ekstremalnej przed narodzinami pierwszych gwiazd.",
+      "tags": [
+        "magnetogeneza",
+        "plazma kosmiczna",
+        "astrofizyka ekstremalna"
+      ]
+    },
+    {
+      "id": "5a2a30b1430ee1",
+      "category": "science",
+      "url": "https://physicsworld.com/a/the-kondo-effect-how-an-impossible-prediction-reshaped-modern-physics/",
+      "image": "https://physicsworld.com/wp-content/uploads/2026/12/2026-12-shreshtha-part2-frontis-final.png",
+      "lang": "EN",
+      "source": "physicsworld.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Efekt Kondo: jak niemożliwa predykcja przedefiniowała pojęcie skali w fizyce",
+      "original_title": "The Kondo effect: how an impossible prediction reshaped modern physics",
+      "summary": "Artykuł przypomina historię teoretycznego przewrotu wywołanego przez równanie Juna Kondo, które ujawniło logarytmiczny wzrost oporu elektrycznego metali w skrajnie niskich temperaturach na skutek oddziaływania ze spinami magnetycznymi domieszek. Przełamanie pozornej osobliwości tego modelu utorowało drogę grupie renormalizacji i nowoczesnemu rozumieniu silnie skorelowanych układów elektronowych. To głęboka refleksja nad emergencją nowych praw fizyki na styku mechaniki kwantowej i fizyki materii skondensowanej.",
+      "tags": [
+        "efekt Kondo",
+        "materia skondensowana",
+        "grupa renormalizacji"
+      ]
+    },
+    {
+      "id": "d7505a5742a5ea",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-clear-up-tw.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Spiralna struktura światła: rozwikłanie natury orbitalnego momentu pędu fotonów",
+      "original_title": "Scientists clear up the twisted history of corkscrew light",
+      "summary": "Tekst rekonstruuje historię i współczesne implikacje odkrycia wiązek światła o helikalnym froncie falowym i orbitalnym momencie pędu (OAM). Tego rodzaju fale elektromagnetyczne niosą dyskretny moment pędu powiązany nie z polaryzacją spinową, lecz z przestrzenną topologią samej fali, co otwiera nowe ścieżki w mikromanipulacji materią i spektroskopii kwantowej. Opracowanie rzuca nowe światło na fundamentalną mechanikę falową i geometrię promieniowania elektromagnetycznego.",
+      "tags": [
+        "optyka nieliniowa",
+        "orbitalny moment pędu",
+        "fizyka fali"
+      ]
+    },
+    {
+      "id": "5a26eed7824ea6",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/pop-goes-weird-2026-in-movie-soundtracks",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11714/cache-11714-1796741987/images-w1280.png",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Pop wkracza w dziwność: ewolucja ścieżek dźwiękowych w kinie autorskim",
+      "original_title": "Pop Goes Weird: 2026 in Movie Soundtracks",
+      "summary": "Esej na łamach MUBI Notebook przygląda się niekonwencjonalnym strategiom muzycznym i audialnym we współczesnym kinie artystycznym, na czele z filmem Davida Lowery’ego. Autor analizuje, jak zderzenie estetyki muzyki pop z elementami spirytystycznymi i oniryczną psychodelią tworzy radykalne pęknięcia w filmowej narracji. To wnikliwe spojrzenie na zacieranie się granic między popową strukturą piosenkową a eksperymentalnym, nawiedzonym pejzażem dźwiękowym.",
+      "tags": [
+        "sound design",
+        "muzyka filmowa",
+        "esej filmowy"
+      ]
+    },
+    {
+      "id": "76a04d251951b7",
+      "category": "film",
+      "url": "https://pelnasala.pl/modlitwa-za-umierajacych/",
+      "image": "https://pelnasala.pl/wp-content/uploads/2026/12/MODLITWA-ZA-UMIERAJACYCH_FOT.-LUKASZ-BAK_2-1-1-1.jpg",
+      "lang": "PL",
+      "source": "pelnasala.pl",
+      "origin": "rss_core",
+      "date": "2026-12-16",
+      "title": "Od powietrza, głodu, ognia i wojny – recenzja filmu „Modlitwa za umierających”",
+      "original_title": "Od powietrza, głodu, ognia i wojny – recenzja filmu „Modlitwa za umierających”",
+      "summary": "Analiza filmu mierzącego się z tematem historycznej zarazy, izolacji i psychologicznego osaczenia społeczności w obliczu nieuchronnego zagrożenia. Tekst bada ponury, egzystencjalny rygor opowieści oraz środki formalne służące ukazaniu rozpadu więzi moralnych i metafizycznego lęku. Wartościowe omówienie autorskiego kina historycznego, które rezygnuje z taniej sensacji na rzecz kontemplacji śmiertelności.",
+      "tags": [
+        "kino autorskie",
+        "egzystencjalizm",
+        "krytyka filmowa"
+      ]
+    },
+    {
+      "id": "07cd4dd4d1c207",
+      "category": "film",
+      "url": "https://www.youtube.com/watch?v=Rf-Ed1kPCxQ",
+      "image": "https://i.ytimg.com/vi/Rf-Ed1kPCxQ/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2026-12-16",
+      "title": "Jak analizować dźwięk w kinie: anatomia filmowej audiosfery",
+      "original_title": "How to Analyse Sound | Insiders Film School 5",
+      "summary": "Przewodnik analityczny poświęcony dekonstrukcji warstwy fonicznej dzieła filmowego, od wielowarstwowych pejzaży dźwiękowych po efekty synchroniczne foley. Materiał przedstawia aparat pojęciowy i warsztatowy niezbędny do badania relacji przestrzennych oraz psychologicznego oddziaływania akustyki ekranowej. Przydatne studium dla osób traktujących ścieżkę dźwiękową kina autorskiego jako autonomiczną, elektroakustyczną strukturę formalną.",
+      "tags": [
+        "analiza dźwięku",
+        "audiosfera",
+        "teoria filmu"
+      ]
+    },
     {
       "id": "9e4678ace5050b",
       "category": "art",
