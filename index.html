@@ -302,26 +302,19 @@
     }
     .reader-translate-bar {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 10px;
-      padding: 10px 12px;
+      gap: 8px;
       margin-top: 10px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(212, 163, 115, 0.35);
-      border-radius: 10px;
-      font-size: 0.76rem;
-      color: #e6d3b8;
       flex-wrap: wrap;
     }
     .translate-action-btn {
       background: var(--accent);
       color: #0d0f12;
       border: none;
-      padding: 7px 12px;
+      padding: 7px 13px;
       border-radius: 8px;
       font-weight: 700;
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       cursor: pointer;
       white-space: nowrap;
     }
@@ -430,7 +423,7 @@
 
   <main id="feedContainer"></main>
 
-  <!-- Okno otwartego artykułu z przyciskiem tłumaczenia na polski w aplikacji, obrazkiem i linkiem do źródła -->
+  <!-- Okno otwartego artykułu z przyciskiem tłumaczenia na polski, obrazkiem i linkiem do źródła -->
   <div class="modal" id="readerModal">
     <div class="modal-box reader-box">
       <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
@@ -445,9 +438,7 @@
         </a>
       </div>
 
-      <!-- Pasek tłumaczenia pełnego artykułu bezpośrednio w aplikacji (z zapisem w pamięci telefonu) -->
       <div class="reader-translate-bar" id="readerTranslateBar" style="display:none;">
-        <span id="readerTranslateStatus">Pełny tekst jest w języku oryginalnym. Możesz go przetłumaczyć bez wychodzenia z aplikacji.</span>
         <button id="translateFullBtn" class="translate-action-btn" type="button">
           🌐 Przetłumacz artykuł na polski
         </button>
@@ -661,11 +652,9 @@
       renderArticles();
     }
 
-    // Tłumaczenie pobranego pełnego tekstu na polski i zapis w localStorage telefonu
-    async function translateAndCacheArticle(articleId, originalText, geminiKey, bodyEl, statusEl, translateBtn) {
+    async function translateAndCacheArticle(articleId, originalText, geminiKey, bodyEl, translateBtn) {
       translateBtn.disabled = true;
       translateBtn.textContent = "Tłumaczę...";
-      statusEl.textContent = "Trwa tłumaczenie pełnego artykułu na język polski...";
 
       try {
         const chunks = [];
@@ -710,16 +699,14 @@
         try {
           localStorage.setItem(`nurt_translated_${articleId}`, fullTranslated);
         } catch (storageErr) {
-          // Jeśli pamięć przeglądarki jest pełna, tekst nadal wyświetli się w bieżącym oknie
+          // Ignorujemy przekroczenie pamięci lokalnej
         }
 
-        statusEl.textContent = "✓ Przetłumaczono na polski i zapisano w pamięci telefonu.";
         translateBtn.textContent = "↻ Przetłumacz ponownie";
-        notifyUser("Przetłumaczono artykuł na polski i zapisano w pamięci.");
+        notifyUser("Przetłumaczono na polski i zapisano w pamięci.");
       } catch (err) {
-        statusEl.textContent = "Nie udało się przetłumaczyć tekstu w aplikacji. Sprawdź klucz Gemini w ⚙️ lub użyj przycisku źródła powyżej.";
-        translateBtn.textContent = "🌐 Spróbuj ponownie";
-        notifyUser("Błąd tłumaczenia w aplikacji. Sprawdź klucz Gemini w ustawieniach (⚙️).");
+        translateBtn.textContent = "🌐 Przetłumacz artykuł na polski";
+        notifyUser("Błąd tłumaczenia. Sprawdź klucz Gemini w ustawieniach (⚙️).");
       } finally {
         translateBtn.disabled = false;
       }
@@ -733,7 +720,6 @@
       const heroImg = document.getElementById("readerHeroImg");
       const bodyEl = document.getElementById("readerBody");
       const translateBar = document.getElementById("readerTranslateBar");
-      const translateStatus = document.getElementById("readerTranslateStatus");
       const translateBtn = document.getElementById("translateFullBtn");
       const scrollContainer = document.getElementById("readerScrollContainer");
 
@@ -753,10 +739,8 @@
       const cacheKey = `nurt_translated_${art.id}`;
       const cachedTranslation = localStorage.getItem(cacheKey) || "";
 
-      // Od razu pokazujemy polski wyciąg, aby nie było efektu „znikającego” polskiego tekstu
       bodyEl.textContent = `${art.summary}\n\n— Pobieranie pełnej treści artykułu...`;
       translateBar.style.display = isPolish ? "none" : "flex";
-      translateStatus.textContent = "Pobieranie tekstu źródłowego do czytnika...";
       translateBtn.disabled = true;
       translateBtn.textContent = "🌐 Przetłumacz artykuł na polski";
 
@@ -783,31 +767,25 @@
 
       if (!fetchedText) {
         bodyEl.textContent = `${art.summary}\n\nNie udało się pobrać pełnego tekstu bezpośrednio do czytnika. Możesz otworzyć źródło w przeglądarce przyciskiem u góry.`;
-        translateStatus.textContent = "Pełny tekst niedostępny w trybie czytnika — użyj przycisku „Otwórz źródło w przeglądarce”.";
         translateBtn.disabled = true;
         return;
       }
 
-      // Jeśli artykuł był już wcześniej przetłumaczony i zapisany w telefonie — pokazujemy przekład od razu
       if (cachedTranslation) {
         bodyEl.textContent = cachedTranslation;
-        translateStatus.textContent = "✓ Wyświetlasz zapisany przekład na język polski (bez ponownego zużycia tokenów).";
         translateBtn.disabled = false;
         translateBtn.textContent = "↻ Przetłumacz ponownie";
       } else {
-        // Pokazujemy wyciąg + oryginał i udostępniamy przycisk tłumaczenia na żądanie
         bodyEl.textContent = `${art.summary}\n\n────────────────────────\n\n${fetchedText}`;
         translateBtn.disabled = false;
-        translateStatus.textContent = geminiKey
-          ? "Tekst w języku oryginalnym. Kliknij przycisk, aby przetłumaczyć całość w aplikacji."
-          : "Aby tłumaczyć w aplikacji, wklej klucz Gemini API w ustawieniach (⚙️).";
+        translateBtn.textContent = "🌐 Przetłumacz artykuł na polski";
       }
 
       translateBtn.onclick = () => {
         if (!geminiKey) {
           modal.classList.remove("open");
           document.getElementById("settingsModal").classList.add("open");
-          notifyUser("Wklej klucz Gemini API i kliknij Zapisz, aby tłumaczyć w aplikacji.");
+          notifyUser("Wklej klucz Gemini API i kliknij Zapisz.");
           return;
         }
         translateAndCacheArticle(
@@ -815,7 +793,6 @@
           fetchedText,
           geminiKey,
           bodyEl,
-          translateStatus,
           translateBtn
         );
       };
