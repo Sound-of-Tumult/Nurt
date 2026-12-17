@@ -1,7 +1,385 @@
 {
-  "updated_at": "2026-12-17 11:39 UTC",
+  "updated_at": "2026-12-17 21:10 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "04b69a2b98ad98",
+      "category": "art",
+      "url": "https://jpeq.tv/symbiont",
+      "image": "https://jpeq.tv/symbiont-poster.jpg",
+      "lang": "EN",
+      "source": "jpeq.tv",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "SYMBIONT: Bioelektryczna sieć grzybniowa i symbiotyczna komunikacja z drzewem",
+      "original_title": "SYMBIONT — Jpeq Studio",
+      "summary": "Instalacja interaktywna eksploruje zjawisko podziemnych sieci mikoryzowych oraz bioelektryczności, wykorzystując układ anten reagujących na pole elektromagnetyczne ludzkiego ciała zamiast tradycyjnych czujników nacisku. W centrum projektu znajduje się żywe drzewo oliwne, które staje się fizycznym węzłem łączącym przestrzeń sensoryczną z generatywnym ekosystemem cyfrowym. Praca krytycznie i poetycko bada granice między biologiczną komunikacją roślin a technologiczną interpretacją obecności.",
+      "tags": [
+        "bio-art",
+        "fitosensory",
+        "ekologia mediów"
+      ]
+    },
+    {
+      "id": "955b3e5f7d8725",
+      "category": "art",
+      "url": "https://magazynszum.pl/przejsciowe-spotkania-nicolasa-lamasa-w-rodriguez-foundation/",
+      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/te061low-1440x960.jpg",
+      "lang": "PL",
+      "source": "magazynszum.pl",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Nicolás Lamas: „Przejściowe spotkania” — dialog surowej materii, biologii i technologii",
+      "original_title": "„Przejściowe spotkania” Nicolása Lamasa w Rodriguez Foundation",
+      "summary": "Wystawa peruwiańskiego artysty Nicolása Lamasa w poznańskiej Rodriguez Foundation stawia pytania o ontologię przedmiotów, relikty technologiczne i ich uwikłanie w procesy naturalne. Twórca zderza ze sobą surowe formy organiczne, minerały oraz zdezaktualizowany sprzęt elektroniczny, tworząc asamblaże o rygorze bliskim archeologii mediów i tradycji Arte Povera. Projekt bada stan zawieszenia między naturą a postindustrialnym odpadem, podważając antropocentryczny podział na to, co ożywione i sztuczne.",
+      "tags": [
+        "surowa materia",
+        "archeologia mediów",
+        "arte povera"
+      ]
+    },
+    {
+      "id": "0fbc8c2e4c268a",
+      "category": "art",
+      "url": "https://ars.electronica.art/aeblog/en/2026/11/24/machines-like-us/",
+      "image": "",
+      "lang": "EN",
+      "source": "ars.electronica.art",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Ars Electronica: „Machines Like Us” — ontologiczne granice robotyki i autonomii maszyn",
+      "original_title": "Machines Like Us",
+      "summary": "Esej publikowany przez Ars Electronica podejmuje fundamentalną refleksję nad momentem przejścia, w którym techniczny mechanizm zyskuje status autonomicznego bytu robotycznego. Analiza wpisuje się w kluczowe wątki festiwalu z Linz, badając psychospołeczne i materialne konsekwencje wszechobecności maszyn wykonujących operacje fizyczne i percepcyjne. Tekst prowokuje do ponownego przemyślenia relacji między ludzką podmiotowością a nową ekologią sztucznych ciał i algorytmów.",
+      "tags": [
+        "Ars Electronica",
+        "sztuka mediów",
+        "filozofia technologii"
+      ]
+    },
+    {
+      "id": "1e466d06d07bf4",
+      "category": "music",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Inner Ear: Najlepsza muzyka poszukująca Europy Środkowo-Wschodniej",
+      "original_title": "Inner Ear: The Best Central and Eastern European Music of 2026",
+      "summary": "Jakub Knera podsumowuje najciekawsze zjawiska na scenach eksperymentalnych i awangardowych Europy Środkowo-Wschodniej, oddech czerpiąc z niszowych festiwali takich jak MENT czy Le Guess Who?. Zestawienie eksponuje twórców operujących na styku preparacji instrumentów akustycznych, free improv, techniki oddechu cyrkulacyjnego oraz zdekonstruowanej elektroniki. To bezcenny przewodnik po regionalnej scenie poszukującej, idealnie korelujący z tropami współczesnej polskiej i słowiańskiej awangardy.",
+      "tags": [
+        "scena poszukująca",
+        "awangarda wschodnioeuropejska",
+        "free improv"
+      ]
+    },
+    {
+      "id": "0b65e31d2bacd3",
+      "category": "music",
+      "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/steve-reich-four-organs-review/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Anatomia skandalu: Nieprzemijający rygor Four Organs Steve'a Reicha",
+      "original_title": "Junk Shop Classical on Steve Reich: Music Stories Told £1 LP by £1 LP",
+      "summary": "Esej bada historię i fenomen kompozycji 'Four Organs' Steve'a Reicha, od jej głośnej, skandalizującej premiery w 1973 roku po współczesne wykonania w rzymskim Panteonie. Tekst drobiazgowo analizuje proces stopniowego wydłużania czasu trwania pojedynczych współbrzmień i relację między fizyczną percepcją repetycji a architekturą dźwięku. Stanowi wnikliwe studium ewolucji minimalizmu i redukcjonizmu, które zdefiniowały współczesną notację i psychoakustykę.",
+      "tags": [
+        "Steve Reich",
+        "minimalizm",
+        "awangarda kompozytorska"
+      ]
+    },
+    {
+      "id": "1921ad3b76994e",
+      "category": "music",
+      "url": "https://thequietus.com/quietus-reviews/niknak-azul/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "NikNak – Azul: Podwodna akusmatyka i ciemny afrofuturystyczny ambient",
+      "original_title": "NikNak – Azul",
+      "summary": "Brytyjska turntylistka i producentka NikNak powraca z albumem 'Azul', stanowiącym immersyjną opowieść dźwiękową zanurzoną w hydrofonicznych nagraniach terenowych. Artystka łączy techniki dekonstrukcji winylu z ciemnym basem, estetyką sci-fi oraz organicznym, gęstym ambientem. Dzieło zachwyca chirurgiczną pracą nad fakturą dźwiękową, przesuwając granice narracyjnej muzyki elektroakustycznej.",
+      "tags": [
+        "turntablizm eksperymentalny",
+        "field recording",
+        "dark ambient"
+      ]
+    },
+    {
+      "id": "a1bbace49a35b7",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/nishiki-v2-hasshiki",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/nishiki-v2-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "V/A – NISHIKI vol.2: Dźwiękowy rentgen podziemnego Tokio",
+      "original_title": "V/A :: NISHIKI vol.2 (HASSHIKI)",
+      "summary": "Wydana przez oficynę HASSHIKI kompilacja 'NISHIKI vol.2' to bezkompromisowy przegląd współczesnego japońskiego undergroundu dźwiękowego. Wydawnictwo balansuje pomiędzy surowym glitch/IDM, preparowaną elektroniką a radykalną awangardą, unikając utartych komercyjnych schematów. Album stanowi doskonałe poszerzenie horyzontów dla miłośników nieszablonowych struktur rytmicznych i japońskiego sound artu.",
+      "tags": [
+        "japoński underground",
+        "glitch",
+        "sound design"
+      ]
+    },
+    {
+      "id": "aa7efccff738bd",
+      "category": "music",
+      "url": "https://acloserlisten.com/2026/12/17/acl-2026-top-ten-rock-post-rock-folk-jazz/",
+      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/tuber.jpg?fit=1200%2C1200&ssl=1",
+      "lang": "EN",
+      "source": "acloserlisten.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "A Closer Listen: Przełomowe poszukiwania w post-rocku, folku i jazzie",
+      "original_title": "ACL 2026 ~ Top Ten Rock, Post-Rock, Folk & Jazz",
+      "summary": "Redakcja A Closer Listen przedstawia doroczne zestawienie najciekawszych wydawnictw z pogranicza eksperymentalnego post-rocka, sonorystycznego folku i poszukującego jazzu. Przegląd koncentruje się na albumach redefiniujących akustyczne instrumentarium, rozwijających subtelne barwy i gęste mikrotonalne struktury. To precyzyjnie wyselekcjonowane źródło wiedzy o niszowych projektach wymykających się akademickim i rynkowym szablonom.",
+      "tags": [
+        "post-rock",
+        "avant-jazz",
+        "awangarda akustyczna"
+      ]
+    },
+    {
+      "id": "a18e424d688d95",
+      "category": "literature",
+      "url": "https://brill.com/display/title/74379?language=en&result=1&rskey=svzxNC",
+      "image": "",
+      "lang": "ES",
+      "source": "brill.com",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Ekopoetyka i polityka ekologiczna współczesnej Ameryki Łacińskiej",
+      "original_title": "Ecopoéticas y políticas ecológicas contemporáneas desde Abya Yala | Brill",
+      "summary": "Monografia pod redakcją Nuno Marquesa bada relacje między poezją a ekologią polityczną w dwudziesto- i dwudziestopierwszowiecznej Ameryce Łacińskiej, zestawiając studia akademickie z utworami poetyckimi i wizualnymi. W oparciu o posthumanizm oraz ekomaterializm autorzy analizują literackie reprezentacje rzek, roślinności oraz wielogatunkowych wspólnot dotkniętych przemocą ekstraktrywizmu. Książka stanowi istotny wkład w poszerzenie horyzontów humanistyki środowiskowej poza dominujący kanon anglosaski.",
+      "tags": [
+        "ekopoetyka",
+        "humanistyka środowiskowa",
+        "ekomaterializm"
+      ]
+    },
+    {
+      "id": "2573a10a1c5785",
+      "category": "literature",
+      "url": "https://www.doaks.org/fellowships-awards/copy_of_plant-humanities-vfr",
+      "image": "",
+      "lang": "EN",
+      "source": "doaks.org",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Humanistyka roślinna w Dumbarton Oaks: Laboratorium badań wielogatunkowych",
+      "original_title": "Plant Humanities Virtual Faculty Residencies — Dumbarton Oaks",
+      "summary": "Inicjatywa Plant Humanities Lab prowadzona przez Dumbarton Oaks tworzy otwartą przestrzeń dialogu pomiędzy botaniką laboratoryjną a historią idei, sztuką i literaturą. Projekt koncentruje się na biografiach poszczególnych gatunków, zielnikach oraz tekstowych świadectwach koegzystencji ludzi i świata roślinnego. To wzorcowy przykład metodologii łączącej rygor nauk przyrodniczych z głęboką refleksją nad Umweltem flory.",
+      "tags": [
+        "humanistyka roślinna",
+        "botanika kulturowa",
+        "Umwelt"
+      ]
+    },
+    {
+      "id": "6fb5676594184f",
+      "category": "literature",
+      "url": "https://forfatterweb.dk/oversigt/christensen-inger/verden-onsker-se-selv",
+      "image": "https://forfatterweb.dk/api/i/uploads/christensen_inger_forfatterweb_19960923_163644_pf_1000x794we_5a221ed443.jpg",
+      "lang": "DA",
+      "source": "forfatterweb.dk",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Architektura języka i biologii: Poetyka systemowa Inger Christensen",
+      "original_title": "Inger Christensen | Forfatterweb",
+      "summary": "Esej monograficzny poświęcony twórczości Inger Christensen analizuje jej mistrzowskie łączenie matematycznych struktur formalnych (takich jak ciąg Fibonacciego) ze zmysłowością świata biologicznego. Autorka ukazuje, jak w poezji i prozie duńskiej pisarki mowa ludzka staje się bezpośrednim przedłużeniem procesów organicznych i sposobem, w jaki natura artykułuje samą siebie. Tekst stanowi wnikliwy przewodnik po fundamentach jednej z najważniejszych postaci europejskiej poezji kontemplacyjnej.",
+      "tags": [
+        "Inger Christensen",
+        "poezja systemowa",
+        "filozofia języka"
+      ]
+    },
+    {
+      "id": "4564e5feef87e7",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/11/odpowiedzialny-harcerz-nie-przesiaduje-w-kawiarni/",
+      "image": "https://malyformat.com/wp-content/uploads/2026/11/Wrobel_Tyminska-744x837.jpg",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Moralna dyscyplina i przestrzeń kawiarni: Ewolucja powojennej prozy młodzieżowej",
+      "original_title": "Odpowiedzialny harcerz nie przesiaduje w kawiarni",
+      "summary": "Szkic krytyczny opublikowany w „Małym Formacie” bada przesunięcia ideologiczne w polskiej literaturze młodzieżowej po 1956 roku. Autor analizuje proces odchodzenia od stalinowskiego modelu „nowego człowieka” na rzecz subtelniejszej formacji etycznej, przeciwstawiającej trud samorozwoju miejskiemu eskapizmowi i kawiarnianej bezczynności. Artykuł rzuca ciekawe światło na socjologię literatury PRL oraz literackie strategie kształtowania powojennego habitusu.",
+      "tags": [
+        "Mały Format",
+        "socjologia literatury",
+        "proza polska"
+      ]
+    },
+    {
+      "id": "223f8bee2ed535",
+      "category": "science",
+      "url": "https://physicsworld.com/a/could-spacetime-behave-like-a-quantum-fluid/",
+      "image": "https://physicsworld.com/wp-content/uploads/2026/12/quantum-gravity-concept-2447965301-shutterstock-vink-fan-1.jpg",
+      "lang": "EN",
+      "source": "physicsworld.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Czy czasoprzestrzeń może zachowywać się jak płyn kwantowy?",
+      "original_title": "Could spacetime behave like a quantum fluid?",
+      "summary": "Artykuł analizuje hipotezę, według której czasoprzestrzeń nie jest ciągłym tłem, lecz emergentnym stanem wynikającym z oddziaływań dyskretnych kwantowych „atomów geometrii”. Zgodnie z tym modelem kolektywne wzbudzenia takiego płynu kwantowego modulują ekspansję wczesnego Wszechświata, oferując nowe spojrzenie na problem kosmologicznej osobliwości. To fundamentalny krok w kierunku unifikacji grawitacji z mechaniką kwantową poza klasyczną geometrią relatywistyczną.",
+      "tags": [
+        "grawitacja kwantowa",
+        "emergencja czasoprzestrzeni",
+        "kosmologia kwantowa"
+      ]
+    },
+    {
+      "id": "8fabfe5ae8edc3",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-contextuality.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Kontekstualność kwantowa zaobserwowana w skali makroskopowej",
+      "original_title": "New research shows quantum contextuality on large scale",
+      "summary": "Badacze przeprowadzili eksperyment dowodzący występowania kontekstualności kwantowej w układach o niespotykanej dotąd skali wielkości. Zjawisko to ostatecznie neguje klasyczny realizm i koncepcję, jakoby mierzalne właściwości fizyczne istniały obiektywnie przed aktem pomiaru. Odkrycie przesuwa granicę między światem mikro- a makroskopowym, redefiniując ontologiczne fundamenty fizyki.",
+      "tags": [
+        "kontekstualność kwantowa",
+        "fundamenty mechaniki kwantowej",
+        "realizm kwantowy"
+      ]
+    },
+    {
+      "id": "d46ab152faf5af",
+      "category": "science",
+      "url": "https://quantumzeitgeist.com/rydberg-technologies-slow-scars-machine-learning",
+      "image": "https://quantumzeitgeist.com/wp-content/uploads/machine-learning-slow-scars-rydberg-arrays-1200x630.jpg",
+      "lang": "EN",
+      "source": "quantumzeitgeist.com",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Odkrycie powolnych blizn kwantowych w łańcuchach atomów Rydberga",
+      "original_title": "Machine Learning Reveals Slow Scars In Rydberg Arrays",
+      "summary": "Zastosowanie uczenia maszynowego w analizie dynamiki macierzy rydbergowskich doprowadziło do wykrycia nowego reżimu powolnych, wysoce koherentnych blizn kwantowych (quantum scars). Zjawisko to zapobiega termalizacji układu poprzez specyficzny transfer informacji między podsieciami łańcucha atomowego. Praca otwiera nowe drogi badania chaosu kwantowego oraz nietermicznych, chronionych stanów materii.",
+      "tags": [
+        "blizny kwantowe",
+        "atomy Rydberga",
+        "chaos kwantowy"
+      ]
+    },
+    {
+      "id": "639e2c43a01dac",
+      "category": "science",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "image": "https://www.sciencedaily.com/images/1920/alarm-clock-dissolving-flow-of-time.webp",
+      "lang": "EN",
+      "source": "sciencedaily.com",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Nieodwracalna fluktuacja czasu: fundamentalny limit precyzji zegarów",
+      "original_title": "Time itself may have a tiny flaw that no clock can escape | ScienceDaily",
+      "summary": "Fizycy teoretyczni wykazali, że czas sam w sobie może podlegać fundamentalnej nieoznaczoności spowodowanej mikroskopijnymi fluktuacjami samej czasoprzestrzeni. Zjawisko to nakłada ostateczną, nieprzekraczalną granicę dokładności na dowolny zegar, niezależnie od stopnia jego technologicznej doskonałości. Stanowi to namacalny, testowalny pomost łączący mechanikę kwantową z ogólną teorią względności i grawitacją.",
+      "tags": [
+        "natura czasu",
+        "fluktuacje próżni",
+        "zegary kwantowe"
+      ]
+    },
+    {
+      "id": "341a6f0fddf478",
+      "category": "science",
+      "url": "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/",
+      "image": "https://physicsworld.com/wp-content/uploads/2026/12/17-12-2026-pw-breakthrough-oty-featured-2026.png",
+      "lang": "EN",
+      "source": "physicsworld.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Narodziny zegarów jądrowych i testowanie stałych fundamentalnych",
+      "original_title": "Builders of the first nuclear clocks share the Physics World 2026 Breakthrough of the Year",
+      "summary": "Uhonorowanie pionierów pierwszego zegara jądrowego opartego na przejściach w jądrze toru-229 wyznacza nową erę w metrologii kwantowej. W przeciwieństwie do zegarów optycznych mierzących stany elektronowe, rezonans wewnątrzjądrowy wykazuje bezprecedensową odporność na zakłócenia zewnętrzne. Konstrukcja ta umożliwia bezpośrednie badanie ewentualnej zmienności fundamentalnych stałych fizycznych w czasie.",
+      "tags": [
+        "zegar jądrowy",
+        "tor-229",
+        "metrologia kwantowa"
+      ]
+    },
+    {
+      "id": "922baedaa9232b",
+      "category": "film",
+      "url": "https://www.thelab.org/projects/2026/12/10/flaming-creatures-the-films-of-jack-smith",
+      "image": "http://static1.squarespace.com/static/556101b3e4b0c18afa3f0a0f/55610dcce4b08f92bdb39c35/6ad7036ca12de7652cca3016/1796323401472/Smith-Jack-Flaming-Creatures-1962-still-1.jpeg?format=1500w",
+      "lang": "EN",
+      "source": "thelab.org",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Materialność taśmy i analogowy montaż dźwięku w filmach Jacka Smitha",
+      "original_title": "Flaming Creatures: The Films of Jack Smith — The Lab",
+      "summary": "Wydarzenie poświęcone twórczości Jacka Smitha przypomina o radykalnych korzeniach nowojorskiego undergroundu lat 60. i filmie „Flaming Creatures”. Pokaz koncentruje się na rzeźbiarskim traktowaniu taśmy 16 mm, klejonej ręcznie i projektowanej na żywo wraz z improwizowaną oprawą z porysowanych płyt szelakowych 78 RPM. To bezkompromisowe przypomnienie o kinie jako fizycznym performansie i surowym artefakcie audiowizualnym.",
+      "tags": [
+        "awangarda filmowa",
+        "taśma 16mm",
+        "kino eksperymentalne"
+      ]
+    },
+    {
+      "id": "18faf6172b8d27",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/under-the-volcano-marine-atlan-on-la-gradiva",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11719/cache-11719-1796924131/images-w1280.jpg",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-17",
+      "title": "Anatomia chodu i archeologia pragnienia: Marine Atlan o filmie „La Gradiva”",
+      "original_title": "Under the Volcano: Marine Atlan on “La Gradiva”",
+      "summary": "Esej i rozmowa z reżyserką Marine Atlan przybliżają kulisy jej poetyckiego dzieła „La Gradiva”, inspirowanego nowelą Wilhelma Jensena oraz archeologiczną obsesją na punkcie antycznego płaskorzeźbionego chodu. Tekst analizuje napięcie między realizmem a fantazją, badając sposób, w jaki kamera rejestruje zmysłowy detal i niewytłumaczalny magnetyzm ludzkiego gestu. To intymny wgląd w kino kontemplacyjne, w którym obraz i rytm stają się wehikułem melancholii.",
+      "tags": [
+        "kino poetyckie",
+        "archeologia obrazu",
+        "esej filmowy"
+      ]
+    },
+    {
+      "id": "a4338a77ee1dc0",
+      "category": "film",
+      "url": "https://expcinema.org/site/en/event-category/festivals",
+      "image": "",
+      "lang": "EN",
+      "source": "expcinema.org",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Novembre Expérimental i stulecie „Anémic Cinéma” Marcela Duchampa",
+      "original_title": "Festivals | Experimental Cinema",
+      "summary": "Festiwal Novembre Expérimental w Paryżu powraca z programem dedykowanym stuleciu przełomowego dzieła Marcela Duchampa „Anémic Cinéma” z 1926 roku. Wydarzenie eksploruje motyw spirali i hipnotycznych zjawisk optycznych w awangardzie filmowej, zestawiając klasykę lat 20. ze współczesnymi performansami i instalacjami wideo. Program stawia fundamentalne pytanie o możliwość dotarcia do prawdy obrazu poza filtrami algorytmów i wszechobecną cyfryzacją.",
+      "tags": [
+        "awangarda",
+        "Marcel Duchamp",
+        "kino eksperymentalne"
+      ]
+    },
+    {
+      "id": "72f873477bb109",
+      "category": "film",
+      "url": "https://expcinema.org/site/en/home/events/the-lighthouse-series-stan-brakhage-s-vancouver-island-quartet",
+      "image": "",
+      "lang": "EN",
+      "source": "expcinema.org",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Japoński underground filmowy i granice percepcji w Kinie Eksperymentalnym",
+      "original_title": "| Experimental Cinema",
+      "summary": "Przegląd skupia się na radykalnych, bezkompromisowych zjawiskach japońskiego kina undergroundowego, odrzucającego klasyczne reguły narracyjne na rzecz czystej formy wizualnej. Program zestawia prace japońskich pionierów z archiwami materialnej dekonstrukcji taśmy Kena Jacobsa i poetyką patrzenia Stana Brakhage'a. To bezcenna propozycja dla badaczy medium filmowego, poszukujących doświadczenia wykraczającego poza granice konwencjonalnej percepcji.",
+      "tags": [
+        "japoński underground",
+        "Stan Brakhage",
+        "materialność taśmy"
+      ]
+    },
     {
       "id": "698374c7881025",
       "category": "art",
