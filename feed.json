@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-16 23:28 UTC",
+  "updated_at": "2026-12-17 11:39 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "698374c7881025",
+      "category": "art",
+      "url": "https://www.instagram.com/reel/Dg0itUNtOT3",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958107284_18088344494710333_6927490240540245649_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=uypfqji5KUsQ7kNvwHbhewJ&_nc_oc=AdrdpA-zhKKjIYoVb60OVmayWNhhLv8-BYkFlE-dYYWoOxmoxig_24sQ46UyK0wL0oU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=ANRERjnUr4NxFz4yzoGKqg&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVb3HsPCwMKoD0bJmuGWU06W2GmL5BI3xmVk486Y3Hq2Q&oe=6B29A887",
+      "lang": "EN",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Cyfrowe ja: interaktywna dekonstrukcja w TouchDesigner i GLSL",
+      "original_title": "deike🎯 on Instagram: \"Playing around with the idea of a manipulable digital self. Built in TouchDesigner using MediaPipe h…\"",
+      "summary": "Projekt wizualny autorstva deike eksploruje ideę manipulowalnego cyfrowego 'ja' przy użyciu platformy TouchDesigner, biblioteki MediaPipe oraz shaderów GLSL. Real-time'owe śledzenie dłoni i renderowanie inspirowane rozkładem Gaussa pozwalają na płynną, algorytmiczną rekonstrukcję strumienia wideo z kamery. Praca stanowi doskonały przykład współczesnych eksperymentów z kodowaniem kreatywnym i plastycznością obrazu generatywnego.",
+      "tags": [
+        "TouchDesigner",
+        "GLSL shaders",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "f3a4611c8462d7",
+      "category": "art",
+      "url": "https://www.facebook.com/keepthedreamalivecharitystream/posts/new-artist-spotlight-joe-the-fungi-medium-touchdesigner-bio-joe-the-fungi-is-a-v/122256713804300123",
+      "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/961467596_122256655748300123_5361742362438344133_n.jpg?stp=dst-jpg_tt6&cstp=mx1642x2048&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=f6pN7A9K5hYQ7kNvwFDfQqp&_nc_oc=AdpPdYOcP4rMBV7s8l2Fx8CSdi0yDmauVBf3Rmeur_NA1RkAcGRlg6F1xUvJnIhxW7E&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=sQufkC4EDCJQzTYs9BivjQ&_nc_ss=7b30f&oh=00_AQVrUwNKWt8Vva7k5_SYKfVutzv-Lonxf5aUrhvia6kEIQ&oe=6B29A996",
+      "lang": "EN",
+      "source": "facebook.com",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Joe The Fungi: Mykologiczne inspiracje w systemach TouchDesigner",
+      "original_title": "Keep The Dream Alive Charity Stream on Facebook: \"🔦🚨👀 NEW ARTIST SPOTLIGHT 👀🚨🔦 Joe The Fungi Medium: Touchdesigner Bio: Joe the Fungi is a visual arti…\"",
+      "summary": "Sylwetka wizualnego twórcy ukrywającego się pod pseudonimem Joe The Fungi, którego twórczość pomostuje analogowy świat cienia i światła z algorytmiczną poetycją systemów generatywnych. Czerpiąc głębokie inspiracje ze struktury sieci myceliów, entropii cyfrowej oraz matematycznej geometrii, artysta buduje immersyjne środowiska wizualne. Praca ta rezonuje z estetyką bio-artu oraz ekologią mediów czasowych.",
+      "tags": [
+        "TouchDesigner",
+        "bio-art",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "3e097e0d077bfc",
+      "category": "art",
+      "url": "https://designschool.sjtu.edu.cn/en-us/dynamic/news/detail/6b1c261fb6a1904d72f05adc",
+      "image": "",
+      "lang": "EN",
+      "source": "designschool.sjtu.edu.cn",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Próg wody i włókna: Bio-artystyczne warsztaty w Szanghaju",
+      "original_title": "By The Water’s Edge, All Things Flourish —— “Bio-art Workshop” | Shanghai Jiao Tong School of Design",
+      "summary": "Dokumentacja warsztatów bio-artu zorganizowanych w Szkole Designu Uniwersytetu Jiao Tong skupia się na metaforycznym i strukturalnym odczytaniu botanicznych form, takich jak pędy lotosu czy hiacynt wodny. Instalacje łączą organiczne włókna, druty i czułe mikroskopijne oświetlenie LED, tworząc poetycką refleksję nad kruchością, upływem czasu i symbiozą. Studenckie projekty stanowią świeży głos w obszarze materialnej ekologii i rzeźby relacyjnej.",
+      "tags": [
+        "bio-art",
+        "ekologia",
+        "rzeźba kinetyczna"
+      ]
+    },
+    {
+      "id": "8ddd905295284f",
+      "category": "art",
+      "url": "https://www.tokyoartsphere.com/article/ann-veronica-janssens-ginza-maison-hermes-2026",
+      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/1Va69YKdq7/s-3840x2482_v-frms_webp_8b1fc136-5e86-4293-ac3c-ec2925f69404.jpg",
+      "lang": "EN",
+      "source": "tokyoartsphere.com",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "Ann Veronica Janssens: Światło, mgla i dematerializacja przestrzeni w Tokio",
+      "original_title": "アン・ヴェロニカ・ヤンセン展、銀座メゾンエルメスで1月11日まで 光と霧で知覚を揺さぶる日本初個展、入場無料｜TOKYO ART SPHERE",
+      "summary": "Obszerna zapowiedź i omówienie japońskiej retrospektywy Ann Veronica Janssens w Ginza Maison Hermes, prezentującej prace z zakresu sztuki światła i sztucznej mgły. Artystka, znana ze współpracy z naukowcami oraz choreografami, bada granice ludzkiej percepcji za pomocą efemerycznych materiałów, takich jak czyste fotony, mikroskopijny glitter i parametryczne opar. Wystawa stanowi modelowy przykład kontemplacji zjawisk optycznych i dematerializacji bryły.",
+      "tags": [
+        "Ann Veronica Janssens",
+        "światło i mgła",
+        "percepcja"
+      ]
+    },
+    {
+      "id": "88d15bea3cd08e",
+      "category": "art",
+      "url": "https://www.sortiraparis.com/zh/zai-bali-canguan-shenme/zhanlan-bowuguan/articles/357754-wu-xian-zai-ba-li-shang-ye-jiao-yi-suo-yin-fa-liang-dai-yi-shu-jia-gong-ming-de-zhan-lan",
+      "image": "https://cdn.sortiraparis.com/images/80/97130/909485-visuels-musee-et-monument-bourse-de-commerce.jpg",
+      "lang": "EN",
+      "source": "sortiraparis.com",
+      "origin": "web_discovery",
+      "date": "2026-12-17",
+      "title": "„Nieskończność”: Dialog pokoleń wokół światła i przestrzeni w Paryżu",
+      "original_title": "《无限》：在巴黎商业交易所让两代艺术家产生共鸣的展览 - Sortiraparis.com",
+      "summary": "Zapowiedź wystawy „Nieskończność” w paryskiej Bourse de Commerce, która w 2027 roku zestawi dzieła klasyków sztuki konceptualnej i optycznej (m.in. Lucio Fontana, Enrico Castellani) z realizacjami współczesnych twórców, w tym Ann Veronica Janssens i Steve'a McQueena. Ekspozycja bada fundamentalne poszukiwanie nieskończoności poprzez rygorystyczne operacje przestrzenne, fizykę fali oraz niematerialne media. Projekt ten bezpośrednio kontynuuje tradycję minimalistycznej kontemplacji i redukcji.",
+      "tags": [
+        "minimalizm",
+        "przestrzeń",
+        "Ann Veronica Janssens"
+      ]
+    },
     {
       "id": "0db28d5a6fa049",
       "category": "art",
