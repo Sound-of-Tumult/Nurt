@@ -1,7 +1,295 @@
 {
-  "updated_at": "2026-12-18 11:20 UTC",
+  "updated_at": "2026-12-18 21:11 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "203990b07da0a1",
+      "category": "art",
+      "url": "https://tisch.nyu.edu/itp/news/fall-2026/audrey-oh--itp--26--presents-on-sound-and-sensing-at-esnma-confe",
+      "image": "https://tisch.nyu.edu/content/dam/tisch/shared/IMG_6320_rev.jpg",
+      "lang": "EN",
+      "source": "tisch.nyu.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Audrey Doh i „Superstite”: Hydroakustyczne sensory i terytoria słuchania",
+      "original_title": "Audrey Doh (ITP '26) Presents on Sound and Sensing at ESNMA Conference in Portugal",
+      "summary": "Instalacja dźwiękowa „Superstite” wykorzystuje czujniki światła zawieszone w toni wodnej do dynamicznego wyzwalania nagrań ludzkiego głosu i ludowych wierzeń. Reagując na fizyczne fluktuacje cieczy, praca bada granice audialności oraz zjawisko terytoriów akustycznych w przestrzeni instalacyjnej. Stanowi to znakomity przykład splotu hydrodynamiki, zjawisk fizycznych i wielokanałowego projektowania dźwięku.",
+      "tags": [
+        "sound art",
+        "instalacja interaktywna",
+        "akustyka immersyjna"
+      ]
+    },
+    {
+      "id": "a64ad6515840fc",
+      "category": "art",
+      "url": "https://magazynszum.pl/jak-pachnie-bagno-ktore-chce-cie-zabic-odwrazliwianie-karoliny-grzywnowicz-w-zachecie/",
+      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/dokumentacja-wys-2026-12-fot-2-1440x960.jpg",
+      "lang": "PL",
+      "source": "magazynszum.pl",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "Karolina Grzywnowicz w Zachęcie: Olfaktoryczna i zmysłowa anatomia mokradeł",
+      "original_title": "Jak pachnie bagno, które chce cię zabić. „Odwrażliwianie” Karoliny Grzywnowicz w Zachęcie",
+      "summary": "Wystawa „Odwrażliwianie” w warszawskiej Zachęcie to oszczędna w formie, lecz gęsta sensorycznie instalacja operująca zapachem, surową materią bagienną i mikroklimatem środowiska. Karolina Grzywnowicz rezygnuje z dydaktyzmu na rzecz immersyjnego środowiska, w którym zmysły widza bezpośrednio konfrontują się z trudną historią i biotopem. Esej analizuje, w jaki sposób praca na pograniczu bio-artu i sztuki instalacji redefiniuje somatyczne doświadczenie ekologii.",
+      "tags": [
+        "bio-art",
+        "instalacja zmysłowa",
+        "ekologia krytyczna"
+      ]
+    },
+    {
+      "id": "9394568eecadd1",
+      "category": "art",
+      "url": "https://we-make-money-not-art.com/the-museum-of-lost-technology/",
+      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/12/01_ReinventingTheSpindle_EbruKurbak_Floating_c_Steve-Boxall_ZERO-G_MIT-SEI.jpg",
+      "lang": "EN",
+      "source": "we-make-money-not-art.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "Muzeum Utraconej Technologii: Archeologia mediów, rzemiosło i fizyka materii",
+      "original_title": "The Museum of Lost Technology",
+      "summary": "Projekt redefiniuje tradycyjne, historycznie deprecjonowane narzędzia rzemieślnicze jako systemy empirycznego badania sił fizycznych oraz zaawansowanej wiedzy materiałowej. W duchu krytycznej archeologii mediów ekspozycja ujawnia związki między strukturą włókien, surową materią a wczesnymi algorytmicznymi formami myślenia technicznego. To inspirujący esej wizualny o alternatywnych genealogich technologii, poszerzający dyskurs wokół material ecology.",
+      "tags": [
+        "archeologia mediów",
+        "materialność",
+        "sztuka i nauka"
+      ]
+    },
+    {
+      "id": "4c603587443319",
+      "category": "art",
+      "url": "https://ethw.org/Sonar",
+      "image": "",
+      "lang": "EN",
+      "source": "ethw.org",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Geneza sonaru: Akustyka podwodna, gęsta mgła i fizyka fali",
+      "original_title": "Sonar - Engineering and Technology History Wiki",
+      "summary": "Opracowanie przypomina rzadko akcentowane początki hydroakustyki pod koniec XIX wieku, zrodzonej z bezradności optyki w gęstej mgle morskiej. W sytuacji całkowitej dematerializacji przestrzeni wzrokowej fala akustyczna stała się jedynym narzędziem mapowania niewidzialnej architektury otoczenia. Tekst stanowi cenny kontekst historyczno-fizyczny dla artystów operujących hydrofonami, zjawiskami fali oraz estetyką zatartego obrazu.",
+      "tags": [
+        "akustyka podwodna",
+        "fizyka fali",
+        "archeologia dźwięku"
+      ]
+    },
+    {
+      "id": "5c5288158c35f7",
+      "category": "art",
+      "url": "https://narrativegoldmine.com/notes/pages/Immersive-Audio",
+      "image": "https://narrativegoldmine.com/notes/static/og-image.png",
+      "lang": "EN",
+      "source": "narrativegoldmine.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Architektura dźwięku immersyjnego: HRTF, konwolucja i przestrzenne pole fali",
+      "original_title": "Immersive Audio",
+      "summary": "Syntetyczne kompendium systematyzuje metody trójwymiarowej reprodukcji pola fali akustycznej z użyciem funkcji HRTF, filtracji splotowej oraz renderowania obiektowego. Wyjaśnia zjawiska opóźnień międzyusznych i różnic widmowych, które umożliwiają ludzkiemu aparatowi słuchowemu orientację w pionie i głębi. Dla twórców wielokanałowego sound artu i immersyjnych środowisk czasu rzeczywistego to rygorystyczne podsumowanie fizyki percepcji przestrzennej.",
+      "tags": [
+        "dźwięk wielokanałowy",
+        "psychoakustyka",
+        "architektura dźwięku"
+      ]
+    },
+    {
+      "id": "873f2965d71072",
+      "category": "music",
+      "url": "https://dylancantor.com/ifeellike",
+      "image": "https://dylancantor.com/img/ifeellike-spectrogram.png",
+      "lang": "EN",
+      "source": "dylancantor.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Dylan Cantor: „I Feel Like” – trójwymiarowa kompozycja ambisoniczna w IRCAM",
+      "original_title": "“I Feel Like”: Ambisonic Spatial Audio Piece at IRCAM — Dylan Cantor",
+      "summary": "Eksperymentalny utwór elektroakustyczny zrealizowany w paryskim IRCAM Studio D, skomponowany i zmiksowany bezpośrednio w domenie ambisoniki drugiego rzędu. Autor operuje precyzyjnym pozycjonowaniem ponad czterdziestu źródeł w sferze azymutu i elewacji, integrując nagrania mikrofonem tetraedrycznym z przestrzennym pogłosem FDN (Feedback Delay Network). To znakomity przykład rygorystycznej kompozycji wielokanałowej, która rezygnuje ze standardowego panoramowania stereo na rzecz pełnej rzeźby akustycznej.",
+      "tags": [
+        "IRCAM",
+        "ambisonika",
+        "elektroakustyka"
+      ]
+    },
+    {
+      "id": "0598b687a162e0",
+      "category": "music",
+      "url": "https://www.youtube.com/watch?v=MxcnzFZ8Qa8",
+      "image": "https://i.ytimg.com/vi/MxcnzFZ8Qa8/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2026-12-18",
+      "title": "Konstantine Croak: Generator technik rozszerzonych w formacie Eurorack",
+      "original_title": "Konstantine Croak Brings Extended Techniques To Eurorack",
+      "summary": "Prezentacja autorskiego modułu Croak, stworzonego z myślą o translacji akademickich technik rozszerzonych na modularną syntezę Eurorack. Urządzenie adaptuje zjawiska znane z preparacji fortepianu, nietypowej artykulacji smyczkowej czy dętej na złożone procesy nieliniowego przetwarzania napięciowego. Materiał wnikliwie analizuje przekraczanie konwencjonalnych metod generowania dźwięku w duchu historycznej i współczesnej awangardy.",
+      "tags": [
+        "techniki rozszerzone",
+        "Eurorack",
+        "muzyka eksperymentalna"
+      ]
+    },
+    {
+      "id": "2015d94519ed83",
+      "category": "music",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/hyperspecific-the-best-electronic-music-of-2026/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "Hyperspecific: Najbardziej bezkompromisowa elektronika według The Quietus",
+      "original_title": "Hyperspecific: The Best Electronic Music of 2026",
+      "summary": "Autorskie podsumowanie kuratorskiej rubryki Jašy Bužinela, dedykowane radykalnej, niszowej muzyce elektronicznej funkcjonującej z dala od komercyjnych trendów. Przegląd akcentuje wydawnictwa badające dekonstrukcję rytmu, zaawansowaną rzeźbę dźwiękową oraz nowatorskie podejście do preparacji głosu (m.in. Marina Herlop). Tekst oferuje wnikliwy esej krytyczny o kondycji współczesnego podziemia poszukującego i obronie artystycznej autonomii.",
+      "tags": [
+        "elektronika eksperymentalna",
+        "The Quietus",
+        "sound design"
+      ]
+    },
+    {
+      "id": "eb0f221701758a",
+      "category": "music",
+      "url": "https://acloserlisten.com/2026/12/18/acl-2026-the-top-20-albums-of-the-year/",
+      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/kayla.jpg?fit=801%2C1200&ssl=1",
+      "lang": "EN",
+      "source": "acloserlisten.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "A Closer Listen: Czołowe albumy eksperymentalne i ambientowe",
+      "original_title": "ACL 2026 ~ The Top 20 Albums of the Year",
+      "summary": "Roczne zestawienie opiniotwórczego portalu dedykowanego muzyce elektroakustycznej, nagraniom terenowym, dronem i współczesnej kompozycji kameralnej. Wybór skupia się na wydawnictwach operujących skupieniem, redukcjonizmem oraz głębokim słuchaniem, wydawanych przez niezależne oficyny micro-labelowe. To wartościowe źródło odkryć z pogranicza architektury dźwięku, fonoontologii i subtelnej awangardy instrumentalnej.",
+      "tags": [
+        "field recording",
+        "ambient",
+        "muzyka współczesna"
+      ]
+    },
+    {
+      "id": "1501f027e64381",
+      "category": "music",
+      "url": "https://www.instagram.com/reel/Dg7QfmWCi9y",
+      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958142170_18581803993075622_8646922896086880165_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Ca9rcz3Cd6YQ7kNvwEofotm&_nc_oc=AdozHvkAOWGcuJZtBuq3RhNLXC32kXlew9st0Db--2Ajw0h9TxilLjkzw0hLubJRWuE&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=1GoaaTMO8bLPkqLbflfhaw&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQV2WHMCV6O_qG3herVqXwxDJEiwbMGfELsZDC-rnXr-aQ&oe=6B2B77E6",
+      "lang": "FR",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "INA GRM: Wywiad z Massif Trophies w ramach projektu Reimagine Europe",
+      "original_title": "INA GRM on Instagram: \"New video report, with @massiftrophies ! See link in bio for full interview Part of #newperspectives…\"",
+      "summary": "Materiał zrealizowany w legendarnej paryskiej instytucji INA GRM z duetem Massif Trophies, prowadzony przez kompozytora Alexandre'a Bazina. Rozmowa i fragmenty audiowizualne przybliżają pracę nad przestrzenną formą elektroakustyczną oraz interakcję z wielogłośnikową przestrzenią dyfuzji dźwięku. Wideo stanowi cenne świadectwo kontynuacji akusmatycznego dziedzictwa Pierre'a Schaeffera w projektach współczesnego europejskiego podziemia.",
+      "tags": [
+        "INA GRM",
+        "akusmatyka",
+        "elektroakustyka"
+      ]
+    },
+    {
+      "id": "8289471637f5ab",
+      "category": "literature",
+      "url": "https://www.mdpi.com/2076-0787/15/12/196",
+      "image": "https://mdpi-res.com/img/journals/humanities-logo-social.png?3664e71eae7b98e6",
+      "lang": "EN",
+      "source": "mdpi.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Cielesne kartografie Philippe’a Rahmy’ego: ciało, granice i ekopoetyka miejsca",
+      "original_title": "Philippe Rahmy’s Corporeal Cartographies: Bodies, Borders, and the Poetics of Place",
+      "summary": "Esej bada twórczość szwajcarskiego poety i prozaika Philippe’a Rahmy’ego przez pryzmat pojęcia „voyage-enquête” oraz geopoetyki zakorzenionej w polisensorycznym doświadczeniu ciała. Analiza dowodzi, że krajobrazy, granice i przestrzenie miejskie nie są u Rahmy’ego obserwowane z dystansu, lecz konstytuowane w zwrotnej relacji między zmysłowym organizmem a otoczeniem. Tekst oferuje rygorystyczne ujęcie intermedialnej ekopoetyki, łącząc ontologię cielesności z radykalnym otwarciem na przestrzeń.",
+      "tags": [
+        "ekopoetyka",
+        "Philippe Rahmy",
+        "geopoetyka"
+      ]
+    },
+    {
+      "id": "238a9531bf36fb",
+      "category": "literature",
+      "url": "https://poems.com/features/what-sparks-poetry/marialena-carr-on-poems-as-spells-words-as-talismans",
+      "image": "https://poems.com/wp-content/uploads/2026/12/HyperionCoverScaled.png",
+      "lang": "EN",
+      "source": "poems.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Wiersze jako zaklęcia i grzybnie znaczeń: Marialena Carr o alchemii przekładu",
+      "original_title": "Marialena Carr on Poems as Spells / Words as Talismans – Poetry Daily",
+      "summary": "Autorka bada proces translatorski jako działanie performatywne, w którym wiersz staje się zaklęciem przekształcającym odbiór rzeczywistości przez nowy pryzmat językowy. W szkicu pojawia się intrygująca metafora przekładu jako podziemnej sieci mikoryzowej i biochemicznej wymiany sygnałów, wiążącej wieloznaczności w żywy organizm tekstu. To frapujący esej o materialności słowa, iteracyjnej lekturze i mykologicznej architekturze poetyckiego sensu.",
+      "tags": [
+        "teoria przekładu",
+        "poezja współczesna",
+        "humanistyka mykologiczna"
+      ]
+    },
+    {
+      "id": "cd3df84642b574",
+      "category": "literature",
+      "url": "https://africa.dailynewsegypt.com/somali-poetry-alliteration",
+      "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/somali-poetry-alliteration-featured.jpg",
+      "lang": "EN",
+      "source": "africa.dailynewsegypt.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Rygor alliteracji i poetycka debata: tradycja somalijskiego gabay",
+      "original_title": "Somali poetry: one sound must open every line",
+      "summary": "Szkic przybliża surowe reguły somalijskiej poezji klasycznej, w której każdy wers musi opierać się na aliteracji tej samej głoski zachowywanej przez całą długość utworu. Tekst omawia m.in. słynny cykl Deelley zainicjowany przez Hadraawiego i Gaarriyego — polifoniczną debatę filozoficzną prowadzoną w rygorystycznej formie gabay. To cenne poszerzenie horyzontów w stronę pozaeuropejskich tradycji poezji formalnej i kombinatorycznej, w której dyscyplina dźwiękowa warunkuje siłę myśli.",
+      "tags": [
+        "poezja somalijska",
+        "formy wiersza",
+        "aliteracja"
+      ]
+    },
+    {
+      "id": "591435d9236fc6",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/12/poscig-za-quadem-w-centrum-lublina/",
+      "image": "https://malyformat.com/wp-content/uploads/2026/12/quad_Matwiejczuk_Natalia-744x837.jpg",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "„Pościg za quadem w centrum Lublina” na łamach Małego Formatu",
+      "original_title": "Pościg za quadem w centrum Lublina",
+      "summary": "Nowa proza opublikowana w niszowym piśmie literackim „Mały Format”, portretująca powidoki miejskiej codzienności i tożsamościowe pęknięcia bohatera. Tekst operuje oszczędną, zmysłową frazą skupioną na zderzeniu szklanych odbić biurowców z chropowatą materią peryferyjnego detalu. Publikacja reprezentuje nurt współczesnej polskiej prozy artystycznej badającej mikrostruktury miejskiego Umweltu poza schematami literatury komercyjnej.",
+      "tags": [
+        "Mały Format",
+        "polska proza",
+        "literatura współczesna"
+      ]
+    },
+    {
+      "id": "2d746afd4ab100",
+      "category": "film",
+      "url": "https://www.frieze.com/article/55th-oberhausen-short-film-festival",
+      "image": "",
+      "lang": "EN",
+      "source": "frieze.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Widmowe krajobrazy Nabua: Krótkie metraże Apichatponga Weerasethakula w Oberhausen",
+      "original_title": "55th Oberhausen Short Film Festival | Frieze",
+      "summary": "Esej festiwalowy z prestiżowego Oberhausen analizujący krótkometrażowe arcydzieła Apichatponga Weerasethakula, na czele z nagrodzonym Grand Prix 'Listem do wujka Boonmee'. Tekst bada zderzenie rejestracji dokumentalnej i onirycznej fikcji w opuszczonych domach tajskiej prowincji, gdzie materialność taśmy staje się nośnikiem pamięci historycznej i duchologii. To wnikliwe spojrzenie na korzenie arcydzieła slow cinema oraz politykę estetyczną współczesnego azjatyckiego kina art-house'owego.",
+      "tags": [
+        "Apichatpong Weerasethakul",
+        "kino eksperymentalne",
+        "slow cinema"
+      ]
+    },
+    {
+      "id": "0221dd87d8d63d",
+      "category": "film",
+      "url": "https://www.pastemagazine.com/music/film-scores/the-best-film-scores-of-the-2020s-so-far",
+      "image": "https://www.pastemagazine.com/wp-content/uploads/2026/11/24/filmscores2020swebsitev2.jpg",
+      "lang": "EN",
+      "source": "pastemagazine.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Soniczne krajobrazy dekady: Radykalna partytura filmowa według Miki Levi i współczesnych wizjonerów",
+      "original_title": "The best film scores of the 2020s so far",
+      "summary": "Zestawienie najważniejszych ścieżek dźwiękowych lat dwudziestych XXI wieku, na czele z eksperymentalnymi poszukiwaniami Miki Levi. Artykuł analizuje niekonwencjonalne zderzenia dysonansowych syntezatorów, instrumentów dętych drewnianych i preparowanych instrumentów perkusyjnych, które burzą konwencje tradycyjnej muzyki filmowej. Znakomity punkt wyjścia do dyskusji o awangardowej elektroakustyce i radykalnym sound designie przejmującym rolę wiodącego narratora obrazu.",
+      "tags": [
+        "Mica Levi",
+        "ścieżka dźwiękowa",
+        "elektroakustyka"
+      ]
+    },
     {
       "id": "f41024adf0006b",
       "category": "art",
