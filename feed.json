@@ -1,7 +1,205 @@
 {
-  "updated_at": "2026-12-17 21:10 UTC",
+  "updated_at": "2026-12-18 11:20 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "f41024adf0006b",
+      "category": "art",
+      "url": "https://www.dariamag.com/home/still-in-sound",
+      "image": "http://static1.squarespace.com/static/5dade78ef3de04278ab5b4e8/5dae15efa1b6605ac7810d7a/6b20a2d22dfe39779647e81e/1797351020157/IMG_8664-1_Jose+Antonio+image.png?format=1500w",
+      "lang": "EN",
+      "source": "dariamag.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Still in Sound: Malarstwo Color Field Clyfforda Stilla przełożone na dźwięk i interaktywne wideo",
+      "original_title": "Still in Sound — DARIA: Denver Art Review, Inquiry & Analysis",
+      "summary": "Wystawa w Clyfford Still Museum w Denver bada soniczne i materialne rezonanse monumentalnego malarstwa ekspresjonizmu abstrakcyjnego. Kompozytor Michael Schumacher tłumaczy fakturę szpachli i wielkie płaszczyzny barwne Stilla na przestrzenne kompozycje elektroakustyczne, a Phillip David Stearns przekształca interakcję odbiorców w generatywne wideo. Ekspozycja wnikliwie redefiniuje dziedzictwo Color Field w kontekście współczesnej architektury dźwięku i synestezji.",
+      "tags": [
+        "sound art",
+        "Color Field",
+        "instalacja interaktywna"
+      ]
+    },
+    {
+      "id": "4d7577edda1574",
+      "category": "art",
+      "url": "https://ahc.leeds.ac.uk/media/news/article/3147/shortlisted-artists-announced-for-fuam-graduate-art-prize-2026",
+      "image": "https://ahc.leeds.ac.uk/images/FUAM_2026_800px_x_400px_JPG.jpg",
+      "lang": "EN",
+      "source": "ahc.leeds.ac.uk",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "FUAM Graduate Art Prize: Rzeźbiarskie formy grzybni i bio-druk Laury Gooch",
+      "original_title": "Shortlisted artists announced for FUAM Graduate Art Prize 2026 | Faculty of Arts, Humanities and Cultures | University of Leeds",
+      "summary": "Praktyka artystyczna Laury Gooch sytuuje się na styku rygorystycznego bio-artu, procesualnej rzeźby i badań nad inteligencją nie-ludzką. Twórczyni oddaje kontrolę kompozycyjną organizmom żywym, hodując grafiki bakteryjne oraz rzeźby z grzybni przerastającej włókna odpadowego denimu. Praca stanowi frapujący wgląd w adaptacyjne zachowania strzępkowe jako generatywnego partnera w formowaniu nowej ekologii materii.",
+      "tags": [
+        "bio-art",
+        "grzybnia",
+        "rzeźba procesualna"
+      ]
+    },
+    {
+      "id": "f3181d09ba0934",
+      "category": "art",
+      "url": "https://freeyork.org/design/design-miami-highlights",
+      "image": "https://cdn.freeyork.org/wp-content/uploads/2026/12/design-miami-highlights-freeyork-1.jpg",
+      "lang": "EN",
+      "source": "freeyork.org",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Lasy ze szkła i grzybni: Rzeźbiarska fuzja mikrobiologii i surowej materii",
+      "original_title": "Design Miami Highlights: 15 Mycelium And Glass Forests",
+      "summary": "Zestawienie projektów eksplorujących estetykę podwodnych biotopów, ściółki leśnej oraz struktur komórkowych obserwowanych pod mikroskopem. Twórcy tacy jak Chris Schanck zderzają surowe materiały, folie aluminiowe i żywice z organicznymi formami grzybni, kreując hybrydowe, narastające obiekty rzeźbiarskie. Zjawisko to idealnie wpisuje się w nurt ekologii materiałowej, zacierając granicę między martwym artefaktem a rosnącą formą biologiczną.",
+      "tags": [
+        "material ecology",
+        "biomateriały",
+        "rzeźba organiczna"
+      ]
+    },
+    {
+      "id": "8476fe2dd9ada0",
+      "category": "music",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026",
+      "image": "",
+      "lang": "EN",
+      "source": "daily.bandcamp.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "Najważniejsze albumy współczesnej klasyki według Bandcamp Daily",
+      "original_title": "The Best Contemporary Classical Music of 2026",
+      "summary": "Przegląd roczny skupiający najistotniejsze zjawiska na styku nowej muzyki kameralnej, współczesnej kompozycji i elektroakustyki. Zestawienie wyróżnia pozycje wykraczające poza filharmoniczne schematy, kładąc nacisk na bezkompromisowe formy i poszukiwania barwowe. To bezcenny przewodnik po niszowych wydawnictwach kompozytorskich, które definiują aktualny język awangardy.",
+      "tags": [
+        "muzyka współczesna",
+        "awangarda",
+        "kompozycja"
+      ]
+    },
+    {
+      "id": "999ba5075ba5a6",
+      "category": "music",
+      "url": "https://stereogum.com/2541078/the-10-best-experimental-albums-of-2026/lists/year-in-review/2026-in-review",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/BEST_EXP_ALBUMS.jpg",
+      "lang": "EN",
+      "source": "stereogum.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "Monumentalny minimalizm i soniczne medytacje: eksperymentalny rok w pigułce",
+      "original_title": "Best Experimental Albums Of 2026: See Our Critic's List",
+      "summary": "Kuratorskie podsumowanie wybitnych płyt eksperymentalnych, na czele z późnymi dziełami minimalistycznej pionierki Éliane Radigue zinterpretowanymi przez Dafne Vicente-Sandoval i Charlesa Curtisa. Tekst eksploruje zjawisko powolnego rezonansu, od dźwięków syntezy modularnej po kontemplacyjne drony Sarah Davachi i Kali Malone. To wnikliwy wgląd w twórczość stawiającą czystość fali dźwiękowej i akustyczną uważność na pierwszym miejscu.",
+      "tags": [
+        "dron",
+        "éliane radigue",
+        "minimalizm"
+      ]
+    },
+    {
+      "id": "1ff90d208f6461",
+      "category": "music",
+      "url": "https://igloomag.com/newswire/ian-hawgood-residency-patterns-and-their-molecular-interactions-audiobulb",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/ian-hawgood-residency-patters-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "Ian Hawgood w EMS Stockholm: mikrointerakcje syntezatorów Serge i SYNTRX",
+      "original_title": "Ian Hawgood :: residency patterns and their molecular interactions (Audiobulb)",
+      "summary": "Wydany nakładem oficyny Audiobulb album dokumentuje improwizowane sesje Iana Hawgooda zarejestrowane podczas rezydencji w legendarnym studiu EMS w Sztokholmie. Artysta bada złożone interakcje modularnego systemu Serge oraz EMS SYNTRX, destylując surowy analogowy sygnał w organiczną tkankę dźwiękową. Dzieło stanowi wzorcowy przykład subtelnego rzeźbienia materii elektronicznej i modularnej elektroakustyki.",
+      "tags": [
+        "modular synth",
+        "ems sztokholm",
+        "elektroakustyka"
+      ]
+    },
+    {
+      "id": "369f7fb9fa4c9a",
+      "category": "music",
+      "url": "https://thequietus.com/quietus-reviews/on-fillmore-inferno-review/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "On Fillmore – „Inferno”: teksturalna alchemia kontrabasu i perkusji",
+      "original_title": "On Fillmore – Inferno",
+      "summary": "Darin Gray i Glenn Kotche, znani m.in. ze współpracy z Jimem O’Rourke, powracają z albumem w ramach projektu On Fillmore. Płyta dekonstruuje akustyczne brzmienie kontrabasu i perkusjonaliów, przekształcając je w pełną napięcia, elektroakustyczną i perkusyjną materię. Recenzja w The Quietus precyzyjnie analizuje ten rygorystyczny dialog między wolną improwizacją a precyzyjną dynamiką new music.",
+      "tags": [
+        "free improv",
+        "kontrabas",
+        "nowa muzyka"
+      ]
+    },
+    {
+      "id": "ee6a9f137eb75e",
+      "category": "music",
+      "url": "https://klofmag.substack.com/p/klof-mags-albums-of-the-year-folk",
+      "image": "https://substackcdn.com/image/fetch/$s_!jyxH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62859cdd-17df-4c98-b4c6-6ef001edf2bb_1000x1000.jpeg",
+      "lang": "EN",
+      "source": "klofmag.substack.com",
+      "origin": "web_discovery",
+      "date": "2026-12-18",
+      "title": "KLOF Mag: eksperyment, rezonans i elektroakustyczny trans",
+      "original_title": "KLOF Mag’s Albums of the Year (Folk, Experimental, Jazz, Ambient)",
+      "summary": "Autorskie zestawienie albumów sytuujących się na przecięciu awangardowego folku, dronu i radykalnego eksperymentu dźwiękowego. Wśród wyróżnionych projektów znalazły się m.in. współpraca Colina Stetsona z dudziarką Brìghde Chaimbeul oraz wspólny materiał Félicii Atkinson i Christiny Vantzou. Artykuł jest świętem bezkompromisowej kreacji, operującej preparowanymi instrumentami tradycyjnymi i głębokim sound designem.",
+      "tags": [
+        "colin stetson",
+        "felicia atkinson",
+        "awangarda"
+      ]
+    },
+    {
+      "id": "8cdc8a6c24caa5",
+      "category": "literature",
+      "url": "https://lithub.com/the-award-winning-novels-of-2026/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Award-Winning-Novels.png",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "Nagrodzone powieści 2026 roku",
+      "original_title": "The Award-Winning Novels of 2026",
+      "summary": "Przegląd najważniejszych wyróżnień literackich roku na łamach LitHub prezentuje wybitne, nieszablonowe dzieła prozatorskie. Artykuł omawia m.in. nagrodzoną Pulitzerem opowieść o upadłym aniele na polach I wojny światowej oraz postapokaliptyczną wizję M. Johna Harrisona. Zestawienie stanowi doskonały kompas dla poszukiwaczy pogłębionej współczesnej narracji artystycznej.",
+      "tags": [
+        "literatura",
+        "nagrody literackie",
+        "proza"
+      ]
+    },
+    {
+      "id": "5a0741d4332b6a",
+      "category": "literature",
+      "url": "https://lithub.com/14-great-queer-books-from-2026/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/FLESH.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "14 wybitnych książek o wrażliwości queer z 2026 roku",
+      "original_title": "14 Great Queer Books from 2026",
+      "summary": "Starannie wyselekcjonowane zestawienie prozy eksplorującej alternatywne tożsamości i liminalne przestrzenie ludzkiego doświadczenia. Tekst dotyka unikalnych poetyk i eksperymentów formalnych we współczesnej narracji anglosaskiej. To cenne źródło inspiracji dla czytelników poszukujących głębi psychologicznej i odmiennych punktów widzenia w literaturze.",
+      "tags": [
+        "proza",
+        "wrażliwość queer",
+        "literatura współczesna"
+      ]
+    },
+    {
+      "id": "e34f3645ea58f5",
+      "category": "literature",
+      "url": "https://lithub.com/how-and-why-to-stay-grounded-when-making-art/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Welcome-the-In-Between-Image-2-1.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-18",
+      "title": "Jak i dlaczego zachować zakorzenienie podczas tworzenia sztuki",
+      "original_title": "How (and Why) to Stay Grounded When Making Art",
+      "summary": "Esej o procesie twórczym i kondycji artysty w obliczu nieustannych życiowych i intelektualnych transformacji. Autor przypomina, że prawdziwa wartość sztuki rodzi się w uważnej obecności, a nie w samym dążeniu do celu. Tekst głęboko rezonuje z etosem kontemplacji i pracy nad materią języka oraz obrazu.",
+      "tags": [
+        "esej",
+        "proces twórczy",
+        "filozofia sztuki"
+      ]
+    },
     {
       "id": "04b69a2b98ad98",
       "category": "art",
