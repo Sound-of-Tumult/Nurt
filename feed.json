@@ -1,7 +1,421 @@
 {
-  "updated_at": "2026-12-19 10:41 UTC",
+  "updated_at": "2026-12-19 20:19 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "ff2d211c10d544",
+      "category": "art",
+      "url": "https://www.tokyoartsphere.com/en/article/mutek-jp-2026",
+      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/1Va69YKdq7/s-1500x1000_v-fms_webp_456dcc85-b6ac-4029-93a0-9186b9f184ca.jpg",
+      "lang": "EN",
+      "source": "tokyoartsphere.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "MUTEK.JP: Plastikman, IRCAM i TouchDesigner w polifonicznej instalacji",
+      "original_title": "MUTEK.JP 2026 Prices and Times: Day Tickets at 10,000 Yen, PLASTIKMAN Installation Free | TOKYO ART SPHERE",
+      "summary": "Festiwal MUTEK Japan prezentuje instalację „Polyphonic Fermentation” projektu Plastikman, zrealizowaną we współpracy z twórcami środowiska TouchDesigner oraz paryskim instytutem IRCAM. Projekt stanowi rzadkie połączenie badań nad zaawansowaną akustyką i przetwarzaniem dźwięku z generatywną architekturą wizualną czasu rzeczywistego. Wydarzenie eksploruje granice wielokanałowej percepcji przestrzennej oraz fermentacji sonicznej na styku sztuki nowych mediów i technologii.",
+      "tags": [
+        "TouchDesigner",
+        "IRCAM",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "68bc4e4c99f316",
+      "category": "art",
+      "url": "https://derivative.ca/event/touchdesigner-roundtable-damaskus/75915",
+      "image": "https://derivative-devforum-backups.s3.us-east-2.amazonaws.com/static/manifest512.png",
+      "lang": "EN",
+      "source": "derivative.ca",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "TouchDesigner Roundtable Damaszek: Przenikanie światła, przestrzeni i dźwięku",
+      "original_title": "TouchDesigner Roundtable Damaskus | Derivative",
+      "summary": "Kolejna odsłona międzynarodowego cyklu TouchDesigner Roundtable odbywa się w Damaszku z udziałem syryjskiego artysty i projektanta oświetlenia Hamzy Ayouba. Prezentacja skupia się na syntezie reżyserii światła, projekcji immersyjnych oraz eksperymentalnych mediów cyfrowych wyprowadzanych poza ramy tradycyjnego ekranu. To inspirujący przykład rozwoju niezależnej sceny generatywnej i sztuki nowych mediów w kontekście bliskowschodnim.",
+      "tags": [
+        "TouchDesigner",
+        "scenografia immersyjna",
+        "światło i przestrzeń"
+      ]
+    },
+    {
+      "id": "3707ef2fdfca2d",
+      "category": "art",
+      "url": "https://www.youtube.com/watch?v=erPd0gjF_cU",
+      "image": "https://i.ytimg.com/vi/erPd0gjF_cU/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2026-12-19",
+      "title": "Fizyka fali a sterowanie światłem: Integracja TouchDesigner i ossia score",
+      "original_title": "How Does a Light Show Know Where the Beat Is?",
+      "summary": "Materiał analizuje techniczne i estetyczne aspekty tłumaczenia fali akustycznej na kinetykę oświetlenia scenicznego w czasie rzeczywistym. Twórcy Luca Di Bartolomeo oraz Jean-Michaël Celerier demonstrują integrację środowiska TouchDesigner z sekwenserem intermedialnym ossia score przy selektywnym wyzwalaniu parametrów pasmami dźwięku. Warsztat rzuca światło na precyzyjną architekturę synestezji audiowizualnej bez uciekania się do powierzchownych automatyzmów.",
+      "tags": [
+        "TouchDesigner",
+        "reaktywność audio",
+        "architektura światła"
+      ]
+    },
+    {
+      "id": "94bb7ac9eaf0fb",
+      "category": "art",
+      "url": "https://www.smb.museum/en/events/detail/next-door-overview-2026-12-13-130000-163856",
+      "image": "https://www.smb.museum/_assets/039206741bf4587f2033bb29864a8b5a/img/logo.svg",
+      "lang": "EN",
+      "source": "smb.museum",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Wystawa „Next Door”: Eliasson, Saraceno i Dean wobec materii czasu",
+      "original_title": "Next Door – Overview",
+      "summary": "Ekspozycja w berlińskim Staatliche Museen gromadzi kluczowe realizacje Olafura Eliassona, Tomása Saraceno, Tacity Dean oraz Henrika Håkanssona. Wystawa konfrontuje zjawiskowość natury i zawiłości biosfery z rygorem technologicznym oraz haptycznym doświadczeniem upływającego czasu. To głębokie studium relacji między postrzeganiem środowiska, architekturą światła a mikrokosmosami pozaludzkimi.",
+      "tags": [
+        "Olafur Eliasson",
+        "Tomás Saraceno",
+        "ekologia krytyczna"
+      ]
+    },
+    {
+      "id": "f01b7fbb21ccb7",
+      "category": "art",
+      "url": "https://www.centrepompidou.fr/fileadmin/user_upload/CP_Imagine_Reality_EN_24.11.26.pdf",
+      "image": "",
+      "lang": "EN",
+      "source": "centrepompidou.fr",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Przetłumaczyć rzeczywistość: Eliasson, Viola i Graham w Centre Pompidou",
+      "original_title": "PRESS RELEASE | EXHIBITION",
+      "summary": "Projekt wystawienniczy Centre Pompidou bada granice iluzji, percepcji i dematerializacji przestrzeni poprzez wielkoskalowe instalacje czołowych konceptualistów. Zestawienie prac Olafura Eliassona, Dan Grahama, Billa Violi i Alicji Kwade stawia pytanie o ontologię obrazu ruchomego, optyki oraz interakcji z widzem. Ekspozycja oferuje bezkompromisowe spojrzenie na ewolucję zjawisk kontemplacyjnych w sztuce współczesnej.",
+      "tags": [
+        "Olafur Eliasson",
+        "Bill Viola",
+        "dematerializacja przestrzeni"
+      ]
+    },
+    {
+      "id": "830d659f4b4061",
+      "category": "music",
+      "url": "https://linkedin.com/in/roxanneturcottemusicienne",
+      "image": "",
+      "lang": "EN",
+      "source": "linkedin.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Roxanne Turcotte – akusmatyka i instalacje dźwiękowe",
+      "original_title": "Roxanne Turcotte",
+      "summary": "Profil kanadyjskiej kompozytorki i projektantki dźwięku związanej z oficyną empreintes DIGITALes, specjalizującej się w rygorystycznej muzyce akusmatycznej. Jej wieloletni dorobek obejmuje nagradzane dzieła elektroakustyczne eksplorujące głębokie przestrzenie foniczne i rzeźbienie materii brzmieniowej. To kluczowa postać dla zrozumienia kanadyjskiej szkoły elektroakustyki i bezkompromisowej awangardy taśmy.",
+      "tags": [
+        "akusmatyka",
+        "empreintes DIGITALes",
+        "elektroakustyka"
+      ]
+    },
+    {
+      "id": "27fbbde2571d13",
+      "category": "music",
+      "url": "https://www.tcd.ie/eleceng/music-and-media-technologies/mmt-course-structure/semester-1",
+      "image": "",
+      "lang": "EN",
+      "source": "tcd.ie",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Semestr studiów elektroakustycznych na Trinity College Dublin",
+      "original_title": "Semester 1 - Electronic & Electrical Engineering | Trinity College Dublin",
+      "summary": "Struktura zaawansowanego modułu kompozycji elektroakustycznej, skupiającego się na tworzeniu oryginalnych struktur ze spektralizm, soundscape oraz muzykę akusmatyczną. Program wprowadza studentów w wielokanałowe systemy nagłośnieniowe oraz analizę historycznych i współczesnych punktów odniesienia awangardy. Stanowi doskonały przykład akademickiego rygoru w zgłębianiu nieliniowej fizyki fali i technologii dźwiękowych.",
+      "tags": [
+        "edukacja",
+        "akusmatyka",
+        "soundscape"
+      ]
+    },
+    {
+      "id": "137b5782a5cb81",
+      "category": "music",
+      "url": "https://www.visitberlin.de/en/event/maerzmusik-2027",
+      "image": "https://www.visitberlin.de/system/files/styles/visitberlin25_hero_visitberlin25_desktop_2x/private/datahub/images/e_48db752ef8348d151c3f602779dfc516_img-hopop.jpg.avif?itok=Utah8aNz",
+      "lang": "EN",
+      "source": "visitberlin.de",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "MaerzMusik – festiwal muzyki współczesnej i sztuki dźwięku w Berlinie",
+      "original_title": "MaerzMusik 2027 | visitBerlin.de",
+      "summary": "Zapowiedź kolejnej odsłony berlińskiego festiwalu będącego globalnym punktem odniesienia dla poszukiwań w dziedzinie klasyki współczesnej, redukcjonizmu i eksperymentu elektroakustycznego. Impreza ta wyrasta bezpośrednio z tradycji musique concrète oraz radykalnych form kontemplacji czasu i przestrzeni. To unikalna platforma konfrontująca słuchacza z bezkompromisowym rygorem formalnym.",
+      "tags": [
+        "festiwal",
+        "muzyka współczesna",
+        "sztuka dźwięku"
+      ]
+    },
+    {
+      "id": "b93ce5f143b2d0",
+      "category": "music",
+      "url": "https://musicwebinternational.com/2026/12/feldman-for-philip-guston-kairos",
+      "image": "https://musicwebinternational.com/wp-content/uploads/2026/12/feldman_forphilipguston_kairos.jpg",
+      "lang": "EN",
+      "source": "musicwebinternational.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Morton Feldman: 'For Philip Guston' w wydaniu oficyny Kairos",
+      "original_title": "Feldman: For Philip Guston (Kairos) - MusicWeb International",
+      "summary": "Wnikliwa analiza monumentalnego dzieła Mortona Feldmana, wydanego przez kluczową dla współczesnej awangardy wytwórnię Kairos. Tekst przybliża niezwykłą mikrotonową równowagę instrumentów oraz unikalną atmosferę spowolnienia czasu, która definiuje redukcjonistyczną estetykę kompozytora. Nagranie to stanowi wzorcowy punkt odniesienia dla miłośników cichej, głębokiej kontemplacji fonicznej.",
+      "tags": [
+        "Kairos",
+        "klasyka współczesna",
+        "redukcjonizm"
+      ]
+    },
+    {
+      "id": "9c53403c7c186d",
+      "category": "music",
+      "url": "https://events.musicofourdesire.com/artist/constance-hauman",
+      "image": "",
+      "lang": "EN",
+      "source": "events.musicofourdesire.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Constance Hauman – awangardowa wokaliza i teatr muzyczny",
+      "original_title": "Constance Hauman - Contemporary Classical Concerts & Tour Dates | Mood",
+      "summary": "Sylwetka wszechstronnej śpiewaczki i artystki związanej z przełomowymi wykonaniami operowymi Olgi Neuwirth publikowanymi w oficynie Kairos. Jej twórczość pomostuje współczesny ekspresjonizm, muzykę konkretną oraz rygorystyczne formy awangardy wokalnej. Hauman z powodzeniem redefiniuje granice tradycyjnego śpiewu poprzez technologiczną i strukturalną transformację głosu.",
+      "tags": [
+        "awangarda wokalna",
+        "Kairos",
+        "muzyka współczesna"
+      ]
+    },
+    {
+      "id": "3980c51844b3a4",
+      "category": "literature",
+      "url": "https://literaryreview.co.uk/oulipotastic",
+      "image": "https://literaryreview.co.uk/wp-content/lr-files/2013/12/Issue-397-April-2012-600x801.png?1797700861",
+      "lang": "EN",
+      "source": "literaryreview.co.uk",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Wielość subtelnych kanałów: W obronie literatury potencjalnej OuLiPo",
+      "original_title": "Many Subtle Channels: In Praise of Potential Literature by Daniel Levin Becker - review by Andrew Hussey",
+      "summary": "Andrew Hussey omawia książkę Daniela Levina Beckera poświęconą historii, metodom oraz paradoksom paryskiej grupy OuLiPo. Recenzja analizuje, w jaki sposób matematyczne ograniczenia, lipogramy i rygor kombinatoryczny stają się katalizatorami wyobraźni zamiast barierą dla literackiej inwencji. Tekst przekonująco unaocznia, dlaczego spuścizna Queneau i Pereca pozostaje żywym, prowokacyjnym warsztatem pisarskim, a nie zbiorem akademickich kuriozów.",
+      "tags": [
+        "OuLiPo",
+        "literatura potencjalna",
+        "kombinatoryka"
+      ]
+    },
+    {
+      "id": "48ed956db955ae",
+      "category": "literature",
+      "url": "https://bbc.com/news/articles/cmd9132el3j5o",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a515/live/36ba8bd0-f885-11f1-9640-53a78e398cb4.jpg",
+      "lang": "EN",
+      "source": "bbc.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Ekoakustyka i biosonika flory: Rejestracja dźwięków roślin w komorze bezechowej",
+      "original_title": "How ecoacoustics could play a part in coping with climate change",
+      "summary": "Badacze z brytyjskich uniwersytetów w Southampton i Sussex zgłębiają zjawisko fitoakustyki oraz sposoby generowania i percepcji wibracji akustycznych przez florę. W specjalistycznej komorze bezechowej rejestrowane są ultraczułe sygnały roślin poddawanych rozmaitym formom stresu środowiskowego. Wyniki tych prac poszerzają wiedzę o bioakustycznym wymiarze Umweltu roślin i otwierają nowe perspektywy dla ekologii dźwiękowej.",
+      "tags": [
+        "bioakustyka",
+        "fitoakustyka",
+        "humanistyka roślinna"
+      ]
+    },
+    {
+      "id": "39ffc0f6b0856f",
+      "category": "literature",
+      "url": "https://www.sfcv.org/articles/preview/exhibition-celebrates-sound-art-and-bay-area-musical-innovation",
+      "image": "https://www.sfcv.org/sites/default/files/styles/full_width_content_870x/public/media/2020-05/WongandFullman_header1.jpeg?itok=2ryOWVKL",
+      "lang": "EN",
+      "source": "sfcv.org",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Dźwiękowa przyszłość: Dziedzictwo Deep Listening Pauline Oliveros w sztuce dźwięku",
+      "original_title": "An Exhibition Celebrates Sound Art and Bay Area Musical Innovation | San Francisco Classical Voice",
+      "summary": "Wystawa w San Francisco przypomina rewolucyjny wkład Pauline Oliveros oraz Mills College w rozwój elektroakustyki i percepcji słuchowej. Kuratorzy i współpracownicy kompozytorki badają praktykę Deep Listening jako kontemplacyjne narzędzie wsłuchiwania się w relacje między ciałem, technologią a przestrzenią. Prezentacja unaocznia, jak radykalna myśl audialna Oliveros rezonuje we współczesnych poszukiwaniach dźwiękowych.",
+      "tags": [
+        "Pauline Oliveros",
+        "deep listening",
+        "sztuka dźwięku"
+      ]
+    },
+    {
+      "id": "8053334bf54e06",
+      "category": "literature",
+      "url": "https://www.red-dot.org/magazine/fasteners-form-making-machine-creating-possibilities-through-constraints",
+      "image": "",
+      "lang": "EN",
+      "source": "red-dot.org",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Maszyna formotwórcza OuLiPo: Typografia rządzona rygorem ograniczeń",
+      "original_title": "Fasteners: Form-Making Machine | Creating Possibilities Through Constraints",
+      "summary": "Projekt „Fasteners: Form-Making Machine” przekłada założenia literackiego ugrupowania OuLiPo na język generatywnego projektowania typograficznego. Twórcy wykorzystują matematyczne reguły i samoistnie narzucone ograniczenia Raymonda Queneau do modulowania nieskończonych wariantów wizualnych liter. Praca udowadnia, że oulipijskie napięcie między ścisłym rygorem a inwencją stanowi uniwersalny mechanizm kreacji formy.",
+      "tags": [
+        "OuLiPo",
+        "typografia generatywna",
+        "rygor formalny"
+      ]
+    },
+    {
+      "id": "2e81fd649bd1fc",
+      "category": "literature",
+      "url": "https://www.bnf.fr/fr/agenda/les-60-ans-de-loulipo",
+      "image": "https://www.bnf.fr/sites/default/files/2019-03/vlcsnap-2019-03-26-10h49m52s670.jpg",
+      "lang": "FR",
+      "source": "bnf.fr",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "60 lat Pracowni Literatury Potencjalnej: Performatywne archiwa OuLiPo w BnF",
+      "original_title": "Les 60 ans de l'Oulipo | BnF - Site institutionnel",
+      "summary": "Biblioteka Narodowa Francji dokumentuje sześć dekad nieprzerwanej działalności Ouvroir de littérature potentielle poprzez archiwalne odczyty i performansy. W wydarzeniu uczestniczą kluczowi przedstawiciele grupy, w tym Marcel Bénabou, Jacques Jouet, Hervé Le Tellier oraz Daniel Levin Becker. Retrospektywa ukazuje żywotność algorytmicznych i kombinatorycznych struktur poetyckich w bezpośrednim dialogu z publicznością.",
+      "tags": [
+        "OuLiPo",
+        "literatura francuska",
+        "kombinatoryka"
+      ]
+    },
+    {
+      "id": "123621bfcc2d33",
+      "category": "science",
+      "url": "https://www.ee.columbia.edu/news/neuroscience-venus-flytraps",
+      "image": "",
+      "lang": "EN",
+      "source": "ee.columbia.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Neurobiologia muchołówki: precyzyjny odczyt sygnałów bioelektrycznych roślin",
+      "original_title": "The Neuroscience of Venus Flytraps | Electrical Engineering",
+      "summary": "Inżynierowie i neurolodzy z Uniwersytetu Columbia wykorzystali siatkę elektrod NeuroGrid do bezpośredniego pomiaru subtelnych impulsów elektrycznych w tkankach muchołówki amerykańskiej. Opracowana aparatura omija dotychczasowe ograniczenia elektrofizjologii roślin, rejestrując dynamiczne propagacje potencjałów czynnościowych bez uszkadzania komórek. Badanie rzuca nowe światło na mechanizmy przetwarzania bodźców i koordynacji ruchowej w organizmach pozbawionych tradycyjnego układu nerwowego.",
+      "tags": [
+        "elektrofizjologia roślin",
+        "potencjał czynnościowy",
+        "neurobiologia roślin"
+      ]
+    },
+    {
+      "id": "b1c5add8dacd29",
+      "category": "science",
+      "url": "https://theprimary.com/science/2026-12-16/quantum-teleportation-circular-computing-paradoxes",
+      "image": "https://app.theprimary.com/objects/article-slot-images/4a92aae6-fca1-4590-b35a-fb73bde59429-ai-generated-image.png",
+      "lang": "EN",
+      "source": "theprimary.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Kwantowe pętle teleportacji rozwiązują paradoksy obliczeń kołowych",
+      "original_title": "Quantum teleportation loops resolve the logical paradoxes of circular computing — Primary",
+      "summary": "Artykuł analizuje zastosowanie pętli teleportacji kwantowej z postselekcją do opisu spójnych zamkniętych pętli czasowych w teorii obliczeń. Wykorzystanie splątanych par Bella pozwala zamknąć przepływ informacji bez generowania klasycznych paradoksów przyczynowo-skutkowych. Praca dostarcza rygorystycznych narzędzi matematycznych do badania przetwarzania danych w reżimach, w których porządek zdarzeń w czasie nie jest z góry ustalony.",
+      "tags": [
+        "pętle czasowe",
+        "nieokreślony porządek przyczynowy",
+        "teleportacja kwantowa"
+      ]
+    },
+    {
+      "id": "1ecbc6d3747325",
+      "category": "science",
+      "url": "https://www.alphaxiv.org/abs/2612.24078",
+      "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.24078.png?v=2",
+      "lang": "EN",
+      "source": "alphaxiv.org",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Destylacja splątania poprzez koherentną kontrolę dróg i porządku przyczynowego",
+      "original_title": "Entanglement Distillation via Hybrid Coherent Control of Paths and Causal Order | alphaXiv",
+      "summary": "Autorzy proponują nowatorski hybrydowy protokół destylacji splątania, w którym stany Bella koherentnie kontrolują ścieżki propagacji oraz kolejność lokalnych bramek kwantowych. Wykorzystanie zjawiska nieokreślonego porządku przyczynowego pozwala uzyskać wyższą wierność i współbieżność par wyjściowych niż w konwencjonalnych procedurach. Odkrycie otwiera nowe perspektywy dla budowy odpornych na szum wielkoskalowych sieci kwantowych.",
+      "tags": [
+        "destylacja splątania",
+        "porządek przyczynowy",
+        "informatyka kwantowa"
+      ]
+    },
+    {
+      "id": "af5be861daa282",
+      "category": "science",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/h874-cszl",
+      "image": "",
+      "lang": "EN",
+      "source": "journals.aps.org",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Korelacje kwantowe odporne na straty fotonów i kubitów atomowych w PRL",
+      "original_title": "Loss-Tolerant Quantum Correlations between Atomic and Photonic Qubits | Phys. Rev. Lett.",
+      "summary": "Publikacja w Physical Review Letters przedstawia metodę ochrony korelacji kwantowych między materią a światłem przed nieodwracalną utratą nośników informacji. Poprzez dystrybucję informacji logicznej na splątane stany grafowe badacze zminimalizowali wpływ dekoherencji wywołanej utratą pojedynczych kubitów. Wyniki stanowią istotny krok w fundamentalnych testach nielokalności Bella oraz w konstrukcji stabilnych interfejsów atom-foton.",
+      "tags": [
+        "Physical Review Letters",
+        "splątanie kwantowe",
+        "stany grafowe"
+      ]
+    },
+    {
+      "id": "72cac60f26673a",
+      "category": "science",
+      "url": "https://www.sciencenews.org/blog/context/new-einstein-equation-wormholes-quantum-gravity",
+      "image": "",
+      "lang": "EN",
+      "source": "sciencenews.org",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Splątanie próżni i mosty Einsteina-Rosena w grawitacji kwantowej",
+      "original_title": "A new ‘Einstein’ equation suggests wormholes hold key to quantum gravity | Science News",
+      "summary": "Tekst przybliża koncepcję Leonarda Susskinda rozwijającą hipotezę ER=EPR, w myśl której splątanie pól w próżni kwantowej stanowi podstawowy budulec gładkiej czasoprzestrzeni. Zjawisko nieustannego powstawania par cząstek wirtualnych okazuje się nierozerwalnie powiązane z mikroskopową strukturą geometrycznych tuneli czasoprzestrzennych. Artykuł syntetyzuje najnowsze intuicje łączące ogólną teorię względności, fluktuacje próżni oraz nieklasyczną naturę splątania kwantowego.",
+      "tags": [
+        "próżnia kwantowa",
+        "ER=EPR",
+        "grawitacja kwantowa"
+      ]
+    },
+    {
+      "id": "efe801527d8f1e",
+      "category": "film",
+      "url": "https://www.nga.gov/calendar/mary-oliver-saved-beauty-world",
+      "image": "",
+      "lang": "EN",
+      "source": "nga.gov",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Tomo Nishikawa i materialność 16 mm – eksperyment z dźwiękiem optycznym",
+      "original_title": "Mary Oliver: Saved by the Beauty of the World | National Gallery of Art",
+      "summary": "Prezentacja eksperymentalnej miniatury Tomo Nishikawy „Light, Noise, Smoke”, zrealizowanej na taśmie 16 mm i wypożyczonej z zasobów Canyon Cinema. Dzieło bada organiczny rytm oraz szczelinę percepcyjną między powidokiem a dźwiękiem generowanym bezpośrednio z naświetlonych na emulsji kadrów. To fascynujące studium materializmu filmowego, w którym eksplozje fajerwerków stają się równocześnie źródłem obrazu i syntetycznej, optycznej fali akustycznej.",
+      "tags": [
+        "taśma 16 mm",
+        "kino eksperymentalne",
+        "dźwięk optyczny"
+      ]
+    },
+    {
+      "id": "aee2bb62ef3c4f",
+      "category": "film",
+      "url": "https://www.visitberlin.de/en/event/archives-feelings",
+      "image": "https://www.visitberlin.de/system/files/styles/visitberlin25_hero_visitberlin25_desktop_2x/private/datahub/images/genid-ca55dfc8c8874e0cb691882792b02e2f56862674-b4.jpg.avif?itok=pblxC5c9",
+      "lang": "EN",
+      "source": "visitberlin.de",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Archives of Feelings – Gisèle Vienne z partyturą Hildur Guðnadóttir",
+      "original_title": "Archives of Feelings | visitBerlin.de",
+      "summary": "Nowe dzieło Gisèle Vienne stworzone z pisarką Marie NDiaye bada psychologiczne napięcia i relacje władzy poprzez radykalną kondensację choreograficznego czasu. Integralnym filarem spektaklu jest surowa, zmysłowa architektura dźwiękowa skomponowana przez wiolonczelistkę Hildur Guðnadóttir we współpracy z reżyserem dźwięku Adrienem Michelem. Projekt reprezentuje bezkompromisowe spotkanie cielesności, mikrotonalnej elektroakustyki i dramaturgii zawieszenia.",
+      "tags": [
+        "Hildur Guðnadóttir",
+        "sound design",
+        "awangarda sceniczna"
+      ]
+    },
+    {
+      "id": "a7cba6d6c26593",
+      "category": "film",
+      "url": "https://www.thedailystar.net/entertainment/tv-film/news/bela-tarr-master-slow-cinema-dies-70-4075256",
+      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/images/2026/01/07/bela_tarr_3.jpg",
+      "lang": "EN",
+      "source": "thedailystar.net",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Béla Tarr i metafizyka trwania – esencja bezkompromisowego slow cinema",
+      "original_title": "Béla Tarr, master of slow cinema, dies at 70 | The Daily Star",
+      "summary": "Refleksja nad estetycznym dziedzictwem Béli Tarra, kluczowej postaci współczesnego kina kontemplacyjnego i autora monumentalnego „Szatańskiego tanga”. Artykuł podsumowuje jego rygorystyczny styl oparty na hipnotycznych, wielominutowych mastershotach, ascetycznym monochromatyzmie i absolutnym odrzuceniu konwencji narracyjnych. To spojrzenie na twórczość traktującą upływ czasu i degradację materii jako fundamentalne doświadczenie metafizyczne.",
+      "tags": [
+        "Béla Tarr",
+        "slow cinema",
+        "Sátántangó"
+      ]
+    },
     {
       "id": "f2962f52152d62",
       "category": "music",
