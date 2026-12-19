@@ -1,7 +1,169 @@
 {
-  "updated_at": "2026-12-18 21:11 UTC",
+  "updated_at": "2026-12-19 10:41 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "f2962f52152d62",
+      "category": "music",
+      "url": "https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/",
+      "image": "https://cdm.link/app/uploads/2026/12/ba-connect-overview.jpg",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-19",
+      "title": "BA-Connect: Modułowe środowisko DSP i syntezy granularnej od Baby Audio",
+      "original_title": "Baby Audio made an open grid for connecting their DSP, and it’s free now",
+      "summary": "Wirtualna platforma BA-Connect oferuje otwarte środowisko łączące źródła granularne, generatory paternów oraz zaawansowaną modulację efektów DSP. Narzędzie łączy elastyczność otwartego routingu sygnału z dopracowanymi algorytmami cyfrowego przetwarzania dźwięku. Stanowi kreatywne, bezpłatne laboratorium dla kompozytorów poszukujących nieszablonowych struktur elektroakustycznych.",
+      "tags": [
+        "synteza modularna",
+        "DSP",
+        "sound design"
+      ]
+    },
+    {
+      "id": "7c47133e248071",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/church-of-hed-the-sixth-hour",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/church-of-hed-the-sixth-hour-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-19",
+      "title": "Syntezatorowa kosmologia i psychodelia: Church of Hed – The Sixth Hour",
+      "original_title": "Church of Hed :: The Sixth Hour (Eternity’s Jest)",
+      "summary": "Recenzja albumu „The Sixth Hour” projektu Church of Hed na łamach Igloo Magazine przybliża wielowarstwową podróż przez kosmiczną elektronikę i przestrzenny krautrock. Wydawnictwo opiera się na analogowych sekwencjach modularnych, polirytmicznych strukturach perkusyjnych oraz rozległych planach ambientowych. Dzieło stanowi intrygujące rozwinięcie estetyki berlińskiej szkoły syntezatorowej w nowoczesnym anturażu produkcyjnym.",
+      "tags": [
+        "krautrock",
+        "ambient kosmiczny",
+        "synteza analogowa"
+      ]
+    },
+    {
+      "id": "203b9779c4b4d1",
+      "category": "music",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026",
+      "image": "https://f4.bcbits.com/img/0049153945_171.jpg",
+      "lang": "EN",
+      "source": "daily.bandcamp.com",
+      "origin": "rss_core",
+      "date": "2026-12-19",
+      "title": "Przekrój poszukującej elektroniki: Podsumowanie według Bandcamp Daily",
+      "original_title": "The Best Electronic Music of 2026",
+      "summary": "Redakcyjne zestawienie najważniejszych wydawnictw muzyki elektronicznej podsumowuje najbardziej bezkompromisowe zjawiska na obrzeżach sceny IDM, dekonstrukcji rytmu i sonorystyki. Publikacja gromadzi niszowe albumy z niezależnych oficyn, które przesuwają granice współczesnego sound designu i kameralnej elektroniki. To rzetelny przewodnik ułatwiający odkrywanie twórców operujących poza komercyjnymi schematami.",
+      "tags": [
+        "muzyka elektroniczna",
+        "eksperyment",
+        "IDM"
+      ]
+    },
+    {
+      "id": "bda6d8c3c1f57f",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/12/prezentownik-swiateczny-od-redakcji-malego-formatu/",
+      "image": "https://malyformat.com/wp-content/uploads/2026/12/Prezentownik-744x419.jpg",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-19",
+      "title": "Końcoworoczne lektury i doświadczenia: wybór redakcji „Małego Formatu”",
+      "original_title": "Prezentownik świąteczny od redakcji „Małego Formatu”",
+      "summary": "Redakcja jednego z najważniejszych polskich pism poświęconych literaturze i krytyce artystycznej dzieli się autorskimi wyborami dzieł, które poruszyły ich wrażliwość pod koniec roku. Zestawienie wymyka się rynkowym rankingom komercyjnym, skupiając się na nieoczywistych książkach i doświadczeniach sprzyjających kontemplacji. To cenny przewodnik po niszowych zjawiskach literackich i kulturowych omijających główny nurt.",
+      "tags": [
+        "Mały Format",
+        "krytyka literacka",
+        "literatura niszowa"
+      ]
+    },
+    {
+      "id": "991df565f6b3ca",
+      "category": "literature",
+      "url": "https://mathsfor.fun/blog-news/maths-stories/maths-history/fibonacci-sequence-patterns-in-nature",
+      "image": "https://mathsfor.fun/wp-content/uploads/2026/12/upload-1797073570.webp",
+      "lang": "EN",
+      "source": "mathsfor.fun",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Prozodia sanskrycka i wzorce natury: zapomniane korzenie ciągu Fibonacciego",
+      "original_title": "Fibonacci's Sequence: Unveiling the Hidden Patterns of Nature in Mathematics - Maths for Fun",
+      "summary": "Szkic przypominający, że sekwencja matematyczna kojarzona dziś z botaniką i spiralnymi formami wzrostu wywodzi się bezpośrednio ze starożytnej analizy rytmów poetyckich. Indyjscy uczeni, tacy jak Virahanka i Hemachandra, sformułowali ten układ w toku badania kombinatoryki długich i krótkich sylab w sanskryckim wierszu. Tekst rzuca fascynujące światło na organiczny węzeł łączący metrykę wiersza, poezję systemową i morfologię żywych organizmów.",
+      "tags": [
+        "poezja systemowa",
+        "metryka wiersza",
+        "kombinatoryka"
+      ]
+    },
+    {
+      "id": "1dd197852b3653",
+      "category": "literature",
+      "url": "https://www.philosophybasics.com/magazine/quiet-joy-tending",
+      "image": "",
+      "lang": "EN",
+      "source": "philosophybasics.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Cicha radość pielęgnacji: filozofia ogrodu u Bacona, Cycerona i Woltera",
+      "original_title": "The quiet joy of tending to a garden: lessons from Cicero, Bacon and Voltaire - Philosophy Basics",
+      "summary": "Esej analizujący uprawę ogrodu nie jako zwykłą pracę fizyczną, lecz jako głębokie ćwiczenie duchowe i ontologiczne w dziejach myśli europejskiej. Od renesansowego traktatu Francisa Bacona po egzystencjalne napomnienie Woltera, praca w ziemi jawi się jako forma kontemplacyjnego zanurzenia w metabolizmie biosfery. Tekst współbrzmi ze współczesnymi poszukiwaniami w ramach filozofii roślinnej i humanistyki środowiskowej.",
+      "tags": [
+        "filozofia ogrodu",
+        "humanistyka roślinna",
+        "kontemplacja"
+      ]
+    },
+    {
+      "id": "c6ed4de87c3ed0",
+      "category": "science",
+      "url": "https://custommapposter.com/article/plants-can-hear-rain-the-surprising-science-behind-plant-growth/12548",
+      "image": "https://i0.wp.com/globalbanks.com/wp-content/uploads/2022/12/how-to-transfer-money-with-card-number-1.webp",
+      "lang": "EN",
+      "source": "custommapposter.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Rośliny słyszą deszcz: akustyczna percepcja fal ciśnienia jako aktywator wzrostu",
+      "original_title": "Plants Can Hear Rain: The Surprising Science Behind Plant Growth (2026)",
+      "summary": "Przełomowe badania z MIT wykazują, że nasiona roślin potrafią detektować akustyczne fale ciśnienia generowane przez uderzenia kropli deszczu, traktując je nie jako hałas, lecz jako specyficzny sygnał do przyspieszenia wzrostu. Odkrycie to rzuca nowe światło na fitoakustykę i zdolność organizmów bezmózgowych do zaawansowanej interpretacji bodźców środowiskowych. Artykuł szczegółowo omawia mechanizmy fizyczne stojące za tą unikalną wrażliwością sensoryczną flory.",
+      "tags": [
+        "fitoakustyka",
+        "inteligencja roślin",
+        "akustyka nieliniowa"
+      ]
+    },
+    {
+      "id": "1bdc150a04753f",
+      "category": "science",
+      "url": "https://wisevoter.com/world/2026/12/14/drude-model-fails-metal-reflection-waves",
+      "image": "",
+      "lang": "EN",
+      "source": "wisevoter.com",
+      "origin": "web_discovery",
+      "date": "2026-12-19",
+      "title": "Model Drudego zawodzi na falach metalicznych: krok ku rozwiązaniu zagadki Casimira",
+      "original_title": "125-Year-Old Physics Model Fails on Metal Reflection Waves | Wisevoter",
+      "summary": "Zespół fizyków pod kierunkiem Umara Mohideena wykazał w czasopiśmie Physical Review A, że 125-letni model fizyczny opisujący odbicie fal elektromagnetycznych od metali traci ważność dla niskich częstotliwości. Wyniki te oferują długo wyczekiwane wyjaśnienie tzw. zagadki Casimira, czyli rozbieżności między przewidywaniami teoretycznymi a pomiarami sił próżni kwantowej. Odkrycie to rewiduje nasze rozumienie oddziaływań fluktuacji próżni z materią.",
+      "tags": [
+        "efekt Casimira",
+        "próżnia kwantowa",
+        "fizyka teoretyczna"
+      ]
+    },
+    {
+      "id": "ec80c83abfd86a",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-is-fluctuation-en.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-19",
+      "title": "Inżynieria fluktuacji: jak kontrolowanie pól elektromagnetycznych w ciemności redefiniuje materiały",
+      "original_title": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "summary": "Międzynarodowy zespół naukowców opublikował w Nature Physics przegląd nowatorskiej dziedziny zwanej inżynierią fluktuacji, która pozwala modyfikować stany materiałów kwantowych bez użycia ciśnienia, ciepła czy zewnętrznych laserów. Metoda ta opiera się wyłącznie na precyzyjnym sterowaniu fluktuacjami pól elektromagnetycznych i próżni kwantowej. Artykuł przybliża perspektywy, jakie ta technika otwiera przed projektowaniem nowoczesnej materii.",
+      "tags": [
+        "materia kwantowa",
+        "fluktuacje próżni",
+        "fizyka ciała stałego"
+      ]
+    },
     {
       "id": "203990b07da0a1",
       "category": "art",
