@@ -1,7 +1,367 @@
 {
-  "updated_at": "2026-12-20 10:47 UTC",
+  "updated_at": "2026-12-20 20:37 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "88444ee2f2686c",
+      "category": "art",
+      "url": "https://www.nssmag.com/en/lifestyle/40590/google-creates-architectures-of-light-for-design-week-2025",
+      "image": "https://data2.nssmag.com/images/galleries/42920/cover-google-wide.webp",
+      "lang": "EN",
+      "source": "nssmag.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Architektury światła i płynne soczewki: zjawiska falowe Lachlana Turczana",
+      "original_title": "Google creates architectures of light for Design Week 2025 - nss magazine",
+      "summary": "Lachlan Turczan bada zjawiska na styku optyki, hydrodynamiki i akustyki, traktując wodę jako płynną soczewkę załamującą wiązki światła pod wpływem drgań dźwiękowych. Projekt prezentowany w Mediolanie skupia się na rekonfiguracji percepcji widza poprzez kontrolowane oscylacje cieczy i surowe geometrie świetlne. Stanowi to rygorystyczne studium falowej natury materii, wpisujące się w tradycję eksperymentów z dematerializacją przestrzeni.",
+      "tags": [
+        "architektura światła",
+        "cymatyka",
+        "optyka falowa"
+      ]
+    },
+    {
+      "id": "fcbef20b6930e1",
+      "category": "art",
+      "url": "https://www.citynewsservice.cn/events/exhibition/sound-takes-center-stage-at-museum-of-art-pudong-3n7a8lno",
+      "image": "https://obj.shine.cn/files/2026/12/16/df229556-1dc5-4bb9-9395-b2fb12442398_0.png",
+      "lang": "EN",
+      "source": "citynewsservice.cn",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Audiosfera podglebia i surowa materia: sound art w Museum of Art Pudong",
+      "original_title": "Sound Takes Center Stage at Museum of Art Pudong - City News Service",
+      "summary": "Wystawa w szanghajskim muzeum stawia w centrum architekturę akustyczną oraz wibracje ukryte w surowej materii i strukturze gruntu. W pracy „INTO THE DIRT” posadzka galerii staje się wielkoformatowym rezonatorem, który zaprasza do horyzontalnego słuchania procesów i mikro-rytmów toczących się pod powierzchnią ziemi. Z kolei instalacja „STILL HERE” odzyskuje odpadki montażowe do generowania autonomicznych zjawisk dźwiękowych, obnażając materialne zaplecze przestrzeni wystawienniczej.",
+      "tags": [
+        "sound art",
+        "akustyka przestrzenna",
+        "materia dźwiękowa"
+      ]
+    },
+    {
+      "id": "14c5e3edd9c772",
+      "category": "art",
+      "url": "https://sva.edu/academics/artist-residency-programs/from-the-laboratory-to-the-studio-interdisciplinary-practices-in-bio-art-27-su-fid-4993-a",
+      "image": "",
+      "lang": "EN",
+      "source": "sva.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Od laboratorium do pracowni: bio-art w ujęciu Suzanne Anker",
+      "original_title": "From the Laboratory to the Studio: Interdisciplinary Practices in Bio Art | May 17 - Jun 11, 2027",
+      "summary": "Program rezydencyjny prowadzony przez pionierkę bio-artu Suzanne Anker skupia się na metodologicznej wymianie między laboratoriami biologicznymi a pracownią sztuk wizualnych. Projekt bada procesy morfogenetyczne, struktury komórkowe oraz organizmy żywe jako integralne tworzywo rzeźbiarskie i konceptualne. To istotny punkt odniesienia dla artystów rozwijających ekologiczne biotopy na styku nauk przyrodniczych i krytyki instytucjonalnej.",
+      "tags": [
+        "bio-art",
+        "morfogeneza",
+        "sztuka procesualna"
+      ]
+    },
+    {
+      "id": "5cbef109303548",
+      "category": "art",
+      "url": "https://derivative.ca/workshops-events?type=All&page=21",
+      "image": "https://derivative-devforum-backups.s3.us-east-2.amazonaws.com/static/manifest512.png",
+      "lang": "EN",
+      "source": "derivative.ca",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Kinetyka światła i środowiska immersyjne w TouchDesignerze",
+      "original_title": "Workshops & Events | Page 22 | Derivative",
+      "summary": "Seria seminariów i spotkań społeczności skupiona wokół środowiska TouchDesigner przygląda się łączeniu programowania w czasie rzeczywistym z fizycznymi instalacjami kinetycznymi. Cykl „Masters of Light” oraz sesje DATLAB analizują optykę, przestrzenne rygory światła i sterowanie ruchem w wielkoskalowych projektach immersyjnych. Stanowi to bezpośredni wgląd w techniczne zaplecze artystów przekładających kod generatywny na zmysłowe zjawiska architektoniczne.",
+      "tags": [
+        "TouchDesigner",
+        "instalacje kinetyczne",
+        "światło immersyjne"
+      ]
+    },
+    {
+      "id": "4ad3b772f64144",
+      "category": "music",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026?from=homepage&ui_context=featured_editorial",
+      "image": "https://f4.bcbits.com/img/0049234776_171.jpg",
+      "lang": "EN",
+      "source": "daily.bandcamp.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Najciekawsze wydawnictwa współczesnej klasyki: Jürg Frey i zredukowana materia Wandelweiser",
+      "original_title": "The Best Contemporary Classical Music of 2026 | Bandcamp Daily",
+      "summary": "Przegląd najważniejszych dokonań muzyki współczesnej zwraca szczególną uwagę na najnowszy kwintet klarnetowy Jürga Freya wydany przez Another Timbre oraz zniuansowane faktury Eda Coopera. Tekst analizuje subtelne przenikanie się oddechu klarnetu ze zredukowaną tkanką smyczkową, charakterystyczne dla post-cage'owskiej estetyki kolektywu Wandelweiser. To obowiązkowa lektura dla miłośników kompozytorskiego wyciszenia, mikro-gestów i radykalnej oszczędności formy.",
+      "tags": [
+        "Wandelweiser",
+        "Jürg Frey",
+        "muzyka współczesna"
+      ]
+    },
+    {
+      "id": "57e6a90dade5c5",
+      "category": "music",
+      "url": "http://www.freejazzblog.org/2026/12/marc-ribot-hurry-red-telephone-pi.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKi0zd85z2vm3newUjPb2j-ZmWlxzumpsaMqVMQkZy1dm6w4RyQoy7tT4RU2DmNbJxXOt7Y_49PJGOCIWw6UY6b2ttD5-IHYhDMOUZ6nBAtzrL2HahEvu6g9yMfxgbRdmovhF1CqbnE6_kqfQtSU8edL9rcyAd8nK2sp05jaEacE3EwhRPGxP0jY3qtojY/s72-c/hurryred.jpg",
+      "lang": "EN",
+      "source": "freejazzblog.org",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "Marc Ribot powraca do czystego instrumentalizmu na płycie „Hurry Red Telephone”",
+      "original_title": "Marc Ribot - Hurry Red Telephone (Pi Recordings, 2026)",
+      "summary": "Recenzja najnowszego albumu nowojorskiego mistrza avant-jazzu i no-wave Marca Ribota wydanego nakładem prestiżowej oficyny Pi Recordings. Płyta stanowi wyczekiwany powrót artysty do w pełni instrumentalnej formuły po latach eksploracji form piosenkowych i wokalnych. Ribot łączy tu surową ekspresję, bezkompromisową improwizację oraz formalną dyscyplinę, potwierdzając swoją pozycję w czołówce sceny poszukującej.",
+      "tags": [
+        "Marc Ribot",
+        "avant-jazz",
+        "Pi Recordings"
+      ]
+    },
+    {
+      "id": "1cf90a554e7f7f",
+      "category": "music",
+      "url": "https://www.popmatters.com/best-experimental-2026/2",
+      "image": "https://www.popmatters.com/wp-content/uploads/2026/12/IMG_7247.webp",
+      "lang": "EN",
+      "source": "popmatters.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Mikrotonalny jazz i dźwiękowa surowość: panorama muzyki eksperymentalnej",
+      "original_title": "The 40 Best Experimental Albums of 2026 » PopMatters",
+      "summary": "Zestawienie wybitnych płyt eksperymentalnych wyróżnia m.in. mikrotonalny avant-jazz Phillipa Goluba oraz minimalistyczne kompozycje organowe Emila Marka. Autorzy analizują kompozycje Goluba, który zrywa z tradycyjnym zachodnim systemem temperowanym, wprowadzając gęste, dysonansowe mikrostrojenia do zespołowego jazzu. Zestawienie doskonale prezentuje twórców eksplorujących przestrzenie pomiędzy swobodną improwizacją a rygorystycznym eksperymentem harmonicznym.",
+      "tags": [
+        "mikrotonalność",
+        "awangarda",
+        "minimalizm"
+      ]
+    },
+    {
+      "id": "6a6fe5f2a283d9",
+      "category": "music",
+      "url": "https://www.festivalenfrance.com/en/festival/international-composition-encounters",
+      "image": "https://www.festivalenfrance.com/images/image_hero.webp",
+      "lang": "EN",
+      "source": "festivalenfrance.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "International Composition Encounters: przestrzeń elektroakustyki i nowej muzyki w Cergy",
+      "original_title": "International Composition Encounters 2026 - Contemporary Music in Cergy, Val-d'Oise",
+      "summary": "Festiwal dedykowany współczesnej kreacji muzycznej skupia kompozytorów z całego świata wokół prawykonań dzieł kameralnych i elektroakustycznych. Szczególne miejsce w programie zajmują prace realizowane w studiu kompozycji elektroakustycznej CRR, łączące instrumentarium akustyczne z zaawansowanym przetwarzaniem sygnałów. Wydarzenie stanowi istotną platformę wymiany myśli kompozytorskiej oraz żywe laboratorium form mieszanych i akusmatyki.",
+      "tags": [
+        "elektroakustyka",
+        "muzyka współczesna",
+        "kompozycja"
+      ]
+    },
+    {
+      "id": "49750b059e3f50",
+      "category": "music",
+      "url": "http://www.freejazzblog.org/2026/12/an-ayler-xmas.html",
+      "image": "https://img.youtube.com/vi/Z-gKvpQrMoY/default.jpg",
+      "lang": "EN",
+      "source": "freejazzblog.org",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "Święto wolnej improwizacji: spuścizna Alberta Aylera w chicagowskim Constellation",
+      "original_title": "An Ayler Xmas",
+      "summary": "Artykuł dokumentuje niezwykłą tradycję projektu „Ayler Xmas” pod kierownictwem nieodżałowanego chicagowskiego improwizatora Marsa Williamsa i formacji Witches & Devils. Zarejestrowany w przestrzeni klubu Constellation materiał dekonstruuje tradycyjne motywy świąteczne przez pryzmat radykalnej, uduchowionej estetyki free-jazzowej Alberta Aylera. To świadectwo bezkompromisowej energii chicagowskiego undergroundu i potęgi transformacji muzycznej tradycji.",
+      "tags": [
+        "free jazz",
+        "Albert Ayler",
+        "Constellation"
+      ]
+    },
+    {
+      "id": "7e536d84b51ef8",
+      "category": "literature",
+      "url": "https://acloserlisten.substack.com/p/top-ten-field-recording-and-soundscape",
+      "image": "",
+      "lang": "EN",
+      "source": "acloserlisten.substack.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Najlepsze nagrania terenowe i pejzaże dźwiękowe roku według „A Closer Listen”",
+      "original_title": "Top Ten Field Recording & Soundscape - a closer listen",
+      "summary": "Zestawienie najważniejszych wydawnictw z obszaru nagrań terenowych i ekologii fonicznej bada środowiska dźwiękowe od Antarktydy po miejskie podziemia. Artyści tacy jak Kate Carr czy H. Flora odrzucają antropocentryczne schematy, eksponując kompozycyjną złożoność ekosystemów przekraczających ludzką percepcję. To wnikliwy przewodnik po niszowej fonografii, który doskonale rozwija praktykę głębokiego słuchania.",
+      "tags": [
+        "field recording",
+        "ekologia akustyczna",
+        "głębokie słuchanie"
+      ]
+    },
+    {
+      "id": "0a8e270a68b265",
+      "category": "literature",
+      "url": "https://www.edgehill.ac.uk/news/2026/12/ten-of-the-best-books-of-2026-according-to-experts",
+      "image": "https://www.edgehill.ac.uk/wp-content/uploads/2026/12/The-Conversation-Best-Books-of-2026-Main-image.jpg",
+      "lang": "EN",
+      "source": "edgehill.ac.uk",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Zwieńczenie postegzotyzmu: Antoine Volodine i „The Monroe Girls”",
+      "original_title": "Ten of the best books of 2026 | Edge Hill University",
+      "summary": "Akademicki przegląd literacki przybliża najnowszą powieść Antoine’a Volodine’a, stanowiącą domknięcie trwającego od lat 80. monumentalnego projektu „postegzotyzmu”. Ukrywający się pod licznymi heteronimami pisarz tworzy elegijną, postapokaliptyczną prozę o wysokim rygorze formalnym, łączącą surrealizm z metafizycznym oporem. Tekst rzuca światło na unikalną architekturę narracyjną jednego z najbardziej bezkompromisowych współczesnych twórców francuskojęzycznych.",
+      "tags": [
+        "Antoine Volodine",
+        "postegzotyzm",
+        "literatura spekulatywna"
+      ]
+    },
+    {
+      "id": "8c462f4a2fc3a4",
+      "category": "literature",
+      "url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.2008599/full",
+      "image": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/40B0C80E-7AB3-48ED-ACAA9B1B04E01107/87C0C245-3DDE-4D1A-B3A347FD27F07667/WebsiteWebP_XL-FBUIL_Main Visual_Red_Website.webp",
+      "lang": "EN",
+      "source": "frontiersin.org",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Ścieżki uważnego słuchania w Patagonii: audialny Umwelt i ekologia zaangażowania",
+      "original_title": "Frontiers | Same soundscape, deeper commitment: the social domain as a modulator of a guided listening trail in Chilean Patagonia",
+      "summary": "Badanie zrealizowane w rezerwacie Coyhaique w chilijskiej Patagonii analizuje wpływ ścieżek interpretacji pejzażu dźwiękowego na kultywowanie uważnego, głębokiego słuchania. Autorzy dowodzą, że ukierunkowane doświadczenie audiosfery rekonfiguruje relację człowieka z nie-ludzkim krajobrazem i wzmacnia motywację do ochrony biosfery. Praca łączy metodologię nauk o środowisku z filozoficzną tradycją bioakustyki i fenomenologii dźwięku.",
+      "tags": [
+        "pejzaż dźwiękowy",
+        "bioakustyka",
+        "ekologia percepcji"
+      ]
+    },
+    {
+      "id": "ca741fa0fe8552",
+      "category": "literature",
+      "url": "https://link.springer.com/article/10.1007/s44212-026-00118-x",
+      "image": "",
+      "lang": "EN",
+      "source": "link.springer.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Ewolucja pejzaży dźwiękowych: systematyczny przegląd badań nad fonosferą (1960–2024)",
+      "original_title": "A systematic review of urban soundscapes and their impact on mental health from 1960 to 2024 | Urban Informatics | Springer Nature Link",
+      "summary": "Przegląd ponad dwustu publikacji z sześćdziesięciu lat śledzi ewolucję paradygmatu badawczego w studiach nad środowiskiem dźwiękowym. Analiza ukazuje przejście od wąskiego traktowania dźwięku jako negatywnego zanieczyszczenia ku docenieniu pozytywnej roli fonii biotycznej i wody w kształtowaniu dobrostanu. Opracowanie stanowi cenną podbudowę teoretyczną dla projektowania audiosfery i humanistyki dźwiękowej.",
+      "tags": [
+        "audiosfera",
+        "ekologia akustyczna",
+        "studia nad dźwiękiem"
+      ]
+    },
+    {
+      "id": "d42bd18cc44ff4",
+      "category": "science",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2051228/full",
+      "image": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/450E9326-0272-405C-B8D614C72BED9F89/52F2110A-1CAA-43C0-BE84F352D8AB0835/WebsiteWebP_XL-FPLS_Main Visual_Green_Website.webp",
+      "lang": "EN",
+      "source": "frontiersin.org",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Sygnatury wapniowe i kanały OSCA: jak drzewa kodują adaptację do stresu termicznego",
+      "original_title": "Frontiers | Genome‐wide identification of the OSCA family in Betula platyphylla and the response of tobacco expressing BpOSCA1.2 and BpMCA02 to short-term low temperatures",
+      "summary": "Badanie analizuje mechanizmy percepcji stresu chłodowego u brzozy brodawkowatej poprzez czasoprzestrzenną dynamikę fal wapniowych i mechanoczułe kanały jonowe OSCA oraz MCA. Naukowcy wykazali, jak roślinne sensory wapniowe dekodują impulsy środowiskowe w precyzyjne kaskady fosforylacyjne aktywujące czynniki transkrypcyjne. Praca rzuca nowe światło na bioelektryczne i biochemiczne podstawy adaptacji fizjologicznej roślin drzewiastych.",
+      "tags": [
+        "sygnalizacja wapniowa",
+        "fizjologia roślin",
+        "kanały jonowe"
+      ]
+    },
+    {
+      "id": "4374d052dac499",
+      "category": "science",
+      "url": "https://theprimary.com/science/2026-12-16/causally-separable-quantum-processes-classical-control",
+      "image": "https://app.theprimary.com/objects/article-slot-images/122f97a5-1dbe-407e-9ede-5e64d7826544-slot_image.jpg",
+      "lang": "EN",
+      "source": "theprimary.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Przyczynowo separowalne procesy kwantowe a nieokreślony porządek czasu",
+      "original_title": "Causally separable quantum processes always match classical control circuits — Primary",
+      "summary": "Artykuł omawia przełom w badaniach nad macierzami procesów kwantowych oraz granicami klasycznej przyczynowości w wielopartyjnych eksperymentach laboratoryjnych. Badacze dowodzą, w jakich warunkach relacje przyczynowo-skutkowe w układach kwantowych dają się sprowadzić do dynamicznych obwodów klasycznych, a kiedy pojawia się autentyczny nieokreślony porządek przyczynowy (indefinite causal order). To kluczowy wgląd w ontologię relacji czasowych i brak jednej, ustalonej narracji temporalnej w mechanice kwantowej.",
+      "tags": [
+        "porządek przyczynowy",
+        "mechanika kwantowa",
+        "natura czasu"
+      ]
+    },
+    {
+      "id": "8ef9554ea3fbf8",
+      "category": "science",
+      "url": "https://cmns.umd.edu/news-events/news/jay-deep-sau-time-crystal-research-enters-new-phase",
+      "image": "https://cmns.umd.edu/sites/default/files/news/Time%20crystal%20Yi-Thomas%20no%20clock.webp",
+      "lang": "EN",
+      "source": "cmns.umd.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Nowe ramy teoretyczne kryształów czasu w Physical Review Letters",
+      "original_title": "Time Crystal Research Enters a New Phase | College of Computer, Mathematical, and Natural Sciences | University of Maryland",
+      "summary": "Fizycy z Joint Quantum Institute przedstawili uniwersalny formalizm matematyczny opisujący powstawanie kryształów czasu z konkretnych składników kwantowych. Praca opublikowana w „Physical Review Letters” adaptuje teorie kwantowych faz materii do systemów okresowo napędzanych z zewnątrz, łamiących dyskretną symetrię translacji w czasie. Odkrycie otwiera nowy rozdział w laboratoryjnym projektowaniu stabilnych stanów materii poza równowagą termodynamiczną.",
+      "tags": [
+        "kryształy czasu",
+        "fazy materii",
+        "fizyka kwantowa"
+      ]
+    },
+    {
+      "id": "5473e3702e2f85",
+      "category": "science",
+      "url": "https://physicsworld.com/a/metamaterials-engineering-sound-strength-and-invisibility/",
+      "image": "https://physicsworld.com/wp-content/uploads/2026/12/metamaterials-listings.jpg",
+      "lang": "EN",
+      "source": "physicsworld.com",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "Akustyczne metamateriały: inżynieria fali dźwiękowej, ciszy i niewidzialności",
+      "original_title": "Metamaterials: engineering sound, strength and invisibility",
+      "summary": "Przegląd zaawansowanych struktur metamateriałowych zdolnych do nieliniowej manipulacji propagacją fal akustycznych w przestrzeni. Naukowcy wyjaśniają, jak sztucznie ukształtowana mikrogeometria pozwala na załamywanie dźwięku pod ujemnymi kątami, tworzenie lokalnych stref absolutnej ciszy oraz ukrywanie obiektów przed falami sprężystymi. Tekst łączy fizykę fal z precyzyjnym projektowaniem materiałowym, poszerzając pole nowoczesnej akustyki strukturalnej.",
+      "tags": [
+        "metamateriały",
+        "fizyka fali",
+        "akustyka"
+      ]
+    },
+    {
+      "id": "3386231e0cdb8f",
+      "category": "science",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
+      "lang": "EN",
+      "source": "quantamagazine.org",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "Kwantowa teoria pola i przełom w matematycznym problemie Yanga-Millsa",
+      "original_title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "summary": "Esej w Quanta Magazine opisuje nagły postęp w jednym z problemów milenijnych Clay Mathematics Institute, dotyczącym teorii cechowania Yanga-Millsa i luki masowej. Nowe podejścia analityczne i algorytmiczne pozwoliły na matematyczne uściślenie zachowania cząstek subatomowych w reżimie silnych oddziaływań kwantowych. Tekst dokumentuje fundamentalną transformację w fizyce matematycznej na styku geometrii różniczkowej i kwantowej teorii pola.",
+      "tags": [
+        "kwantowa teoria pola",
+        "teoria Yanga-Millsa",
+        "fizyka matematyczna"
+      ]
+    },
+    {
+      "id": "431578eb7a28b4",
+      "category": "film",
+      "url": "https://www.thedailystar.net/entertainment/tv-film/news/banality-evil-jonathan-glazers-brutal-masterpiece-the-zone-interest-3576826",
+      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/images/2024/03/28/the_zone_of_interest_0.jpg",
+      "lang": "EN",
+      "source": "thedailystar.net",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Banalność zła w brutalnym arcydziele Jonathana Glazera „Strefa interesów”",
+      "original_title": "Banality of evil in Jonathan Glazer's brutal masterpiece ‘The Zone of Interest’ | The Daily Star",
+      "summary": "Artykuł analizuje „Strefę interesów” Jonathana Glazera jako arcydzieło konfrontujące widza z banalnością zła i koszmarem skrytym za ogrodzeniem Auschwitz. Reżyser buduje wstrząsającą dwoistość, kontrastując sielankowe życie rodziny Hössów z bezwzględną machiną zagłady działającą w tle. Tekst precyzyjnie punktuje rolę bezkompromisowego designu dźwiękowego i surowej formy w tworzeniu trwałego śladu w psychice odbiorcy.",
+      "tags": [
+        "Jonathan Glazer",
+        "Strefa interesów",
+        "sound design"
+      ]
+    },
+    {
+      "id": "42d321021e1b03",
+      "category": "film",
+      "url": "https://filmlondon.org.uk/events/histoires-du-cin%C3%A9ma-samsara",
+      "image": "https://film-london.transforms.svdcdn.com/production/The-classic-2.jpg?w=3008&h=2000&q=100&auto=format&fit=crop&dm=1591107401&s=11a01a2709187c1742fceb7e41906491",
+      "lang": "EN",
+      "source": "filmlondon.org.uk",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Histoire(s) du cinéma: Samsara — medytacja o cyklu narodzin i śmierci",
+      "original_title": "Histoire(s) du cinéma: Samsara | Film London",
+      "summary": "Tekst towarzyszący pokazom filmu „Samsara” Loisa Patiño przybliża unikalną strukturę tryptyku, która przeprowadza duszę starszej kobiety z Laosu wprost w ciało kozy na Zanzibarze. Dzieło stanowi głęboką podróż przez granice duchowości i języka filmowego, tworząc transerendentalne doświadczenie kinowe. To bezkompromisowy esej wizualny o nietrwałości istnienia i kontemplacji czasu na taśmie.",
+      "tags": [
+        "Lois Patiño",
+        "slow cinema",
+        "kontemplacja"
+      ]
+    },
     {
       "id": "c2d24d22502355",
       "category": "art",
