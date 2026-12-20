@@ -1,7 +1,313 @@
 {
-  "updated_at": "2026-12-19 20:19 UTC",
+  "updated_at": "2026-12-20 10:47 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "c2d24d22502355",
+      "category": "art",
+      "url": "https://www.japandesign.ne.jp/event/janssense-maisonhermes",
+      "image": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/11/Main-1.jpg",
+      "lang": "JA",
+      "source": "japandesign.ne.jp",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Ann Veronica Janssens w Tokio: dematerializacja, mgła i laboratoryjna percepcja światła",
+      "original_title": "「東京、銀座5丁目4-1」アン・ヴェロニカ・ヤンセン展 - デザイン・アートの展覧会 & イベント情報 | JDN",
+      "summary": "Pierwsza japońska wystawa monograficzna Ann Veronica Janssens w Ginza Maison Hermès skupia się na pracach operujących niematerialnymi mediami: sztuczną mgłą, ułamkami światła i pyłem brokatu. Artystka, nawiązując m.in. do badań w ramach założonego przez siebie Brain Space Laboratory, bada niestabilne granice cielesnej percepcji i ucieczkę od opresji stałej formy rzeźbiarskiej. Ekspozycja stanowi kwintesencję rygorystycznego minimalizmu zorientowanego na zjawiskowość zmysłową i dematerializację przestrzeni.",
+      "tags": [
+        "Ann Veronica Janssens",
+        "instalacje świetlne",
+        "dematerializacja"
+      ]
+    },
+    {
+      "id": "b4d156ec2a6470",
+      "category": "art",
+      "url": "https://deepwiki.com/NousResearch/hermes-official-plugins/5-tool-and-automation-plugins",
+      "image": "",
+      "lang": "EN",
+      "source": "deepwiki.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "TouchDesigner MCP i 404.zero: integracja agentów generatywnych z architekturą węzłową i GLSL",
+      "original_title": "Creative, Audio and 3D Plugins | NousResearch/hermes-official-plugins | DeepWiki",
+      "summary": "Dokumentacja wdrożenia protokołu Model Context Protocol (MCP) dla środowiska TouchDesigner, opartego na infrastrukturze serwerowej znanej z eksperymentów duetu 404.zero. Narzędzie umożliwia bezpośrednią manipulację topologią sieci węzłów czasu rzeczywistego, kodem shaderów GLSL oraz procedurami DAT w procesach audiowizualnych. To kluczowe ogniwo w ewolucji współczesnych systemów generatywnych, przenoszące pracę z kodem wizualnym na poziom zautomatyzowanej interakcji maszynowej.",
+      "tags": [
+        "TouchDesigner",
+        "GLSL shaders",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "ba98fdd02f3cc9",
+      "category": "art",
+      "url": "https://news.columbia.edu/news/summer-exhibitions-campus-take-viewers-global-trip",
+      "image": "",
+      "lang": "EN",
+      "source": "news.columbia.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Przekrój pustki i materii: „Your House” Olafura Eliassona na wystawie w Avery Library",
+      "original_title": "Summer Exhibitions on Campus Take Viewers on a Global Trip | Columbia News",
+      "summary": "Uniwersytet Columbia prezentuje studium architektonicznego przekroju, włączając do ekspozycji ikoniczną książkę artystyczną Olafura Eliassona „Your House” z 2006 roku. Dzieło składa się z 454 wycinanych laserowo kart, z których każda odpowiada milimetrowemu pionowemu cięciu przez strukturę rzeczywistego domu artysty w Kopenhadze. Praca stanowi mistrzowską kontemplację relacji między pełnią a pustką, przekształcając płaską sekwencję w trójwymiarowe, iluzoryczne doświadczenie przestrzenne.",
+      "tags": [
+        "Olafur Eliasson",
+        "książka artystyczna",
+        "architektura światła"
+      ]
+    },
+    {
+      "id": "d3fcd884dfce10",
+      "category": "music",
+      "url": "https://igloomag.com/newswire/markus-guentner-in-moll-reworks-black-knoll-editions",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/markus-guenntner-in-moll-reworks-25th-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "Markus Guentner – In Moll Reworks w Black Knoll Editions",
+      "original_title": "Markus Guentner :: In Moll Reworks (Black Knoll Editions)",
+      "summary": "Markus Guentner powraca do swoich siedmiu oryginalnych kompozycji, badając ich esencję po 25 latach ewolucji praktyki muzycznej. Wydawnictwo nakładem Black Knoll Editions nie jest zwykłym remakiem, lecz głęboką refleksją nad tożsamością dawnych struktur dźwiękowych. Album otwiera nowe ścieżki w obrębie współczesnego ambientu i mikrotonalnej kontemplacji.",
+      "tags": [
+        "ambient",
+        "muzyka elektroniczna",
+        "rework"
+      ]
+    },
+    {
+      "id": "a0af6e267cefb2",
+      "category": "music",
+      "url": "https://cdm.link/fbk-defiance/",
+      "image": "https://cdm.link/app/uploads/2026/12/fbk-crop.jpg",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "FBK – Defiance: technoidalna estetyka przetrwania",
+      "original_title": "On FBK’s new release, the techno sound of endurance",
+      "summary": "Najnowsze wydawnictwo projektu FBK eksploruje surowe oblicze techno jako fizycznego aktu oporu i akustycznej determinacji. Utwory kodują koncepcję przetrwania bezpośrednio w strukturze zniekształconych, gęstych faktur rytmicznych. To bezkompromisowa podróż w głąb surowej materii elektronicznej.",
+      "tags": [
+        "techno",
+        "elektronika",
+        "sound design"
+      ]
+    },
+    {
+      "id": "6b2b5d105a3d6f",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/james-shinra-borough-ghoul-analogical-force",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/james-shinra-borough-ghoul-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "James Shinra – Borough Ghoul w Analogical Force",
+      "original_title": "James Shinra :: Borough Ghoul (Analogical Force)",
+      "summary": "James Shinra prezentuje materiał dla oficyny Analogical Force, osiągając nowy punkt zwrotny w swojej bezkompromisowej karierze elektro-acidowej. Płyta łączy precyzyjną, kunsztowną produkcję IDM z głębokim, ciemnym sub-basem oraz hipnotyczną strukturą rytmiczną. Wydawnictwo stanowi wzorcowy przykład współczesnej, inteligentnej elektroniki klubowej.",
+      "tags": [
+        "IDM",
+        "electro",
+        "analogical force"
+      ]
+    },
+    {
+      "id": "46d3a5ed4c4eed",
+      "category": "literature",
+      "url": "https://unfinishablemap.org/research/introspection-reliability-first-person-2026-01-15",
+      "image": "https://unfinishablemap.org/logo_400x400.jpg",
+      "lang": "EN",
+      "source": "unfinishablemap.org",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Niezawodność introspekcji a metody pierwszoosobowe w badaniach doświadczenia",
+      "original_title": "Research Notes - Introspection Reliability and First-Person Methods | The Unfinishable Map",
+      "summary": "Tekst bada metodologiczne granice introspekcji oraz konfabulacji w oparciu o eksperymenty ze ślepotą wyboru i badania nad medytującymi. Kluczową metodą przezwyciężania tych ograniczeń staje się mikrophenomenologia Claire Petitmengin, wywodząca się z neuropheomenologii Francisco Vareli. Artykuł pokazuje, jak precyzyjne wywiady mogą docierać do przedrefleksyjnych struktur ludzkiego doświadczenia.",
+      "tags": [
+        "mikrofenomenologia",
+        "świadomość",
+        "metodologia"
+      ]
+    },
+    {
+      "id": "0fe861f4a3e822",
+      "category": "literature",
+      "url": "https://febs.onlinelibrary.wiley.com/doi/10.1002/1873-3468.70514?af=R",
+      "image": "",
+      "lang": "EN",
+      "source": "febs.onlinelibrary.wiley.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Sztuka wewnątrz nauki: morfogeneza i merystem w architekturze roślin",
+      "original_title": "Art within science—the <fi>FEBS Letters</fi> 2026 cover contest - Mane - 2026 - FEBS Letters - Wiley Online Library",
+      "summary": "Zwycięska grafika konkursowa 'Il Duomo' autorstwa Vishwadeepa Mane bada matematyczną i fizyczną precyzję, z jaką rośliny formują swoje liście i merystemy wierzchołkowe. Badania łączą genetyczną regulację z mechaniką tkankową, ukazując, jak biologia osiąga symetrię i odporność strukturalną. To fascynujący punkt styków morfogenezy Turinga oraz estetyki form botanicznych.",
+      "tags": [
+        "morfogeneza",
+        "botanika",
+        "estetyka form"
+      ]
+    },
+    {
+      "id": "d69f16d9844f5e",
+      "category": "literature",
+      "url": "https://echogonewrong.com/stereoscopus-ii-matter-and-phenomenology-in-sound-art-at-the-arka-gallery",
+      "image": "https://echogonewrong.com/wp-content/uploads/2026/12/lefteris-krysalis.jpeg",
+      "lang": "EN",
+      "source": "echogonewrong.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Stereoscopus II: Materia i fenomenologia w sztuce dźwięku",
+      "original_title": "STEREOSCOPUS II: matter and phenomenology in sound art at the Arka Gallery - Echo Gone Wrong",
+      "summary": "Sympozjum i wystawa site-specific analizują, w jaki sposób dźwięk staje się materialnym obiektem badań i wystawiennictwa. Wydarzenie stawia pytania o kuratorowanie uwagi w środowiskach cyfrowych oraz o to, jak słuchanie może stać się aktem świadectwa wobec świata pozaludzkiego. Program łączy praktyki spaceru sonicznego z refleksją nad fenomenologią percepcji.",
+      "tags": [
+        "sztuka dźwięku",
+        "fenomenologia",
+        "ekologia akustyczna"
+      ]
+    },
+    {
+      "id": "bbed25677f5864",
+      "category": "literature",
+      "url": "https://www.soundohm.com/product/curran-maritime-rites-4lp",
+      "image": "https://www.soundohm.com/data/products/2026-11/curran-maritime-rites-cover-jpg.jpg",
+      "lang": "EN",
+      "source": "soundohm.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Alvin Curran i Maritime Rites: Teatry muzyczne w naturze",
+      "original_title": "Alvin Curran – Maritime Rites (4LP Box) – Soundohm",
+      "summary": "Monumentalne wydawnictwo 4LP dokumentuje nagrania z wschodniego wybrzeża USA, gdzie Alvin Curran przekształcił naturalne plenery i łodzie w żywe teatry muzyczne. W nagraniach uczestniczyła plejada wybitnych artystów nowej muzyki, w tym John Cage, Pauline Oliveros, Steve Lacy i George Lewis. Album stanowi arcydzieło elektroakustycznej współpracy z brzmieniami środowiskowymi.",
+      "tags": [
+        "muzyka eksperymentalna",
+        "field recording",
+        "awangarda"
+      ]
+    },
+    {
+      "id": "71cabd21b54791",
+      "category": "science",
+      "url": "https://scitechdaily.com/new-experiment-exposes-a-flaw-in-a-125-year-old-theory-of-light",
+      "image": "",
+      "lang": "EN",
+      "source": "scitechdaily.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Zagadka efektu Casimira: fale gasnące obalają 125-letni model przewodnictwa metali Drudego",
+      "original_title": "New Experiment Exposes a Flaw in a 125-Year-Old Theory of Light",
+      "summary": "Eksperyment zespołu Umara Mohideena opublikowany w Physical Review A rzuca nowe światło na tzw. zagadkę Casimira, czyli wieloletnią rozbieżność między pomiarami kwantowego przyciągania nienaładowanych płyt a przewidywaniami elektrodynamiki. Badacze wyizolowali niskoczęstotliwościowe, s-spolaryzowane fale zanikające odbijające się od miedzi, udowadniając empiryczną nieskuteczność klasycznego modelu Drudego z 1900 roku w tym reżimie. Wyniki te mają fundamentalne znaczenie dla precyzyjnego opisu fluktuacji próżni kwantowej oraz zachowania pól elektromagnetycznych w nanoskali.",
+      "tags": [
+        "efekt Casimira",
+        "próżnia kwantowa",
+        "fale zanikające"
+      ]
+    },
+    {
+      "id": "72116c5e12a6d6",
+      "category": "science",
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+      "lang": "EN",
+      "source": "quantamagazine.org",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "Dlaczego natura się rymuje: matematyczne echa i uniwersalizm równań fizyki",
+      "original_title": "Why Does Nature Rhyme?",
+      "summary": "Esej bada zjawisko niezwykłej formalnej zbieżności struktur matematycznych opisujących diametralnie różne zjawiska fizyczne, od dynamiki płynów po teorię pola i grawitację. Analiza wnika w ontologiczną naturę symetrii, zastanawiając się, czy powtarzalność równań wynika z obiektywnej oszczędności praw kosmosu, czy jest artefaktem ludzkiego aparatu poznawczego. Tekst stanowi głęboki namysł nad morfologią praw przyrody, wpisując się w tradycję dociekań Wignera nad niepojętą skutecznością matematyki.",
+      "tags": [
+        "filozofia fizyki",
+        "struktury matematyczne",
+        "teoria pola"
+      ]
+    },
+    {
+      "id": "7eaca61964cf33",
+      "category": "science",
+      "url": "https://www.gizmodo.jp/article/2612-plantleaf-low-cost-ultrasonic-device-for-plants",
+      "image": "https://media.loom-app.com/loom/2026/12/14/e333c3f3-c2cb-4d94-b262-08165bdc24ba/original.png?w=1200&h=630",
+      "lang": "JA",
+      "source": "gizmodo.jp",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "PlantLeaf: niskobudżetowa detekcja fitoakustycznych emisji ultradźwiękowych roślin",
+      "original_title": "高校生3人が作った「植物の声を聞く装置」、2,000ユーロの機材が20ユーロで可能に | ギズモード・ジャパン",
+      "summary": "Projekt nagrodzony na EUCYS demonstruje urządzenie PlantLeaf, które pozwala rejestrować emisje akustyczne zestresowanych roślin w pasmie 20–80 kHz przy ułamku kosztów aparatury laboratoryjnej. Rozwiązanie nawiązuje wprost do przełomowych badań Lilach Hadany z Uniwersytetu w Tel Awiwie, udowadniających wydawanie kliknięć kawitacyjnych w odpowiedzi na suszę i uszkodzenia mechaniczne. Otwarta architektura łączy ultradźwiękowy mikrofon z algorytmami filtracji szumów i pomiarem bioelektrycznym, demokratyzując eksperymentalną fitoakustykę.",
+      "tags": [
+        "fitoakustyka",
+        "komunikacja roślin",
+        "bioelektryczność"
+      ]
+    },
+    {
+      "id": "d85fa0076a4a57",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/qa-how-40-years-of-loo.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "Cztery dekady pętlowej grawitacji kwantowej: dyskretna tkanka czasoprzestrzeni",
+      "original_title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+      "summary": "Wywiad podsumowuje 40-lecie rozwoju pętlowej grawitacji kwantowej (LQG), zapoczątkowanej przez sformułowanie nowych zmiennych przez Abhaya Ashtekara. Teoria ta redefiniuje czasoprzestrzeń jako nieciągłą sieć spinową o elementarnych kwantach pola powierzchni i objętości, eliminując osobliwości Wielkiego Wybuchu na rzecz odbicia kwantowego. Artykuł przybliża obecny stan badań nad unifikacją ogólnej teorii względności z mechaniką kwantową bez konieczności wprowadzania dodatkowych wymiarów.",
+      "tags": [
+        "grawitacja kwantowa",
+        "sieci spinowe",
+        "natura czasu"
+      ]
+    },
+    {
+      "id": "2daf6a14e0a426",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-hidden-polariz.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-20",
+      "title": "Odczyt ukrytych wzorów polaryzacji za pomocą kwantowych wiązek wektorowych",
+      "original_title": "Reading hidden polarization patterns with quantum light",
+      "summary": "Badacze opracowali metodę mapowania złożonych, przestrzennie zmiennych struktur polaryzacji w wiązkach światła przy użyciu korelacji kwantowych. Tak zwane wiązki wektorowe tworzą złożone topologicznie wiry i wzory polaryzacyjne, wykazując unikalne właściwości skupiania i oddziaływania z materią. Osiągnięcie otwiera drogę do ultraprecyzyjnej mikroskopii, zaawansowanej manipulacji optycznej w skali subfalowej oraz gęstego kodowania informacji w stanach fotonowych.",
+      "tags": [
+        "światło kwantowe",
+        "polaryzacja",
+        "optyka falowa"
+      ]
+    },
+    {
+      "id": "197a77bebe939a",
+      "category": "film",
+      "url": "https://www.impulsemagazine.com/articles/scores-and-scripts-public-gallery-london",
+      "image": "https://cdn.prod.website-files.com/69308f400b470c6c45731e6d/6b20b0bc2b48e9aa6b0b0f6a_6b20b05641439e9ce589dd62_scores-scripts-shuang-li-trunk-of-ammunition.webp",
+      "lang": "EN",
+      "source": "impulsemagazine.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Partytury eksperymentalne i moving image: Aura Satz w Public Gallery",
+      "original_title": "\"Scores & Scripts\" at Public Gallery, London",
+      "summary": "Wystawa „Scores & Scripts” w londyńskiej Public Gallery skupia się wokół nowego wideoeseju Aury Satz zatytułowanego „An Auditory Arrow (Danger Music and Other Scores)”. Praca zrealizowana w archiwum Fluxusu (Luigi Bonotto Collection) we Włoszech analizuje historię radykalnej notacji dźwiękowej i eksperymentalnych partytur od lat 50. XX wieku. To fascynujące studium na styku sound artu, typografii i materialności partytury jako narzędzia transformacji percepcji słuchowej.",
+      "tags": [
+        "sound art",
+        "partytury graficzne",
+        "kino eksperymentalne"
+      ]
+    },
+    {
+      "id": "9069fbb1faf8ec",
+      "category": "film",
+      "url": "https://www.facebook.com/wfgcinematheque/posts/join-us-february-28-for-the-films-of-norman-mclaren-a-program-of-the-radical-fil/1794126659379659",
+      "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/958725629_2251363425458321_5357783672243550539_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=uoPyYEH0GS8Q7kNvwEepdFK&_nc_oc=AdpCHISkmTd1sC5VtUlAq6Woj6yC8vvRgXgnEfILmMOwHNvYaoJHTjbJ03WoPJ5bUKo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=fYesQOgUP09VQ7EcIn0gVQ&_nc_ss=7b30f&oh=00_AQWAOx_sf3U327Yp9ek4P__IhPB8EchtE_R7U33sJrymxQ&oe=6B2D803A",
+      "lang": "EN",
+      "source": "facebook.com",
+      "origin": "web_discovery",
+      "date": "2026-12-20",
+      "title": "Norman McLaren: Dźwięk syntetyczny i bezpośrednia materialność taśmy",
+      "original_title": "Dave Barber Cinematheque on Facebook: \"Join us February 28 for The Films of Norman McLaren, a program of the radical filmmaker’s experiment…\"",
+      "summary": "Retrospektywny program w Dave Barber Cinematheque przypomina pionierskie, bezkamerowe miniatury filmowe Normana McLarena, w tym legendarne „Dots” i „Loops”. Twórca tworzył w nich zarówno warstwę wizualną, jak i dźwiękową, rysując piórem i tuszem bezpośrednio na emulsji celuloidu oraz optycznej ścieżce dźwiękowej. Pokaz stanowi rzadką okazję do obcowania z radykalną fuzją syntezy graficzno-akustycznej i fizyczności analogowej taśmy filmowej.",
+      "tags": [
+        "Norman McLaren",
+        "dźwięk optyczny",
+        "animacja bezkamerowa"
+      ]
+    },
     {
       "id": "ff2d211c10d544",
       "category": "art",
