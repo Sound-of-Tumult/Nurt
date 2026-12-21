@@ -1,7 +1,169 @@
 {
-  "updated_at": "2026-12-20 20:37 UTC",
+  "updated_at": "2026-12-21 12:56 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "de53ce8a7f59b1",
+      "category": "art",
+      "url": "https://www.tokyoartsphere.com/en/article/dataland-los-angeles-2026",
+      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/1Va69YKdq7/s-1300x731_v-fms_webp_ae734035-2860-464e-879b-312e7bc672fe.png",
+      "lang": "EN",
+      "source": "tokyoartsphere.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "DATALAND: Muzeum Sztuczek AI i Ekologicznych Danych w Los Angeles",
+      "original_title": "DATALAND, a Museum of AI Arts, Opens in Los Angeles: Inaugural Exhibition Runs Through January 31, 2027, with Tickets from $49 | TOKYO ART SPHERE",
+      "summary": "Nowo otwarta placówka w Los Angeles prezentuje przełomową instalację Refika Anadola pod tytułem „Latent Forest”, opartą na gigantycznej bazie ponad 1,2 miliarda punktów danych ekologicznych z lasów deszczowych. Przestrzeń wykorzystuje 84 zsynchronizowane projektory oraz 200-kanałowy dźwięk przestrzenny, który dynamicznie reaguje na biometryczne odczyty i tętno zwiedzających w czasie rzeczywistym. To monumentalny przykład syntezy sztucznej inteligencji, surowej natury i immersyjnej architektury medialnej.",
+      "tags": [
+        "sztuka generatywna",
+        "dźwięk przestrzenny",
+        "ekologia danych"
+      ]
+    },
+    {
+      "id": "443555413c7bb5",
+      "category": "art",
+      "url": "https://www.pinaultcollection.com/www.pinaultcollection.com/p/press-files/dp_infini_pinault-collection.pdf?VersionId=1797522319.647732",
+      "image": "",
+      "lang": "FR",
+      "source": "pinaultcollection.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Wystawa „Infini” w Bourse de Commerce: Spotkanie sztuki światła i nieskończoności",
+      "original_title": "Pinault Exposition",
+      "summary": "Paryska Bourse de Commerce prezentuje monumentalną wystawę zbiorową „Infini”, w której kluczowe role odgrywają dzieła mistrzów światła, dematerializacji przestrzeni oraz rygorystycznego minimalizmu. Ekspozycja gromadzi prace takich twórców jak Ryoji Ikeda, Ann Veronica Janssens, Dan Flavin czy Enrico Castellani, badając granice ludzkiej percepcji w relacji z czystą przestrzenią. To bezkompromisowa podróż przez pojęcia nieskończoności, widma światła i strukturalnego rytmu.",
+      "tags": [
+        "światło i optyka",
+        "minimalizm",
+        "przestrzeń"
+      ]
+    },
+    {
+      "id": "ef10e9eb7805d8",
+      "category": "art",
+      "url": "https://www.facebook.com/SOEliasson/videos/for-reversed-waterfall-olafur-displaces-a-natural-phenomenon-by-bringing-it-into/1169461415858331",
+      "image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t15.5256-10/975969292_2216353215922504_83770822060139642_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=S83x0TLlmZUQ7kNvwF708Sx&_nc_oc=Ado3o_TngPZxahOHB-XHsm3S-Cg2k3R1y_q-6G5C7XAXOUAZWF236CBUFAVrqUj5sWQ&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=XUAnux-cU1d17eZs52gRYg&_nc_ss=7b30f&oh=00_AQXk10DX98VSsI6IQocDCn4DkA4cqHzuh-QLf2qrMtGpyw&oe=6B2F0D1C",
+      "lang": "EN",
+      "source": "facebook.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Studio Olafur Eliasson: Odwrócony wodospad jako rzeźba kinetyczna",
+      "original_title": "Studio Olafur Eliasson on Facebook: \"For 'Reversed waterfall,’ Olafur displaces a natural phenomenon by bringing it into the gallery – an…\"",
+      "summary": "Olafur Eliasson w swojej słynnej pracy „Reversed waterfall” wyrywa naturalne zjawisko z jego kontekstu i przenosi je do sterylnej przestrzeni białego kubuśu galeria. Woda przepompowywana jest w górę przez sekwencję czterech basenów, tworząc zaskakujące, mechaniczne środowisko pełne surowego szumu i falującej dynamiki. Dzieło dekonstruje nasze codzienne przyzwyczajenia percepcyjne wobec sił grawitacji i natury.",
+      "tags": [
+        "Olafur Eliasson",
+        "instalacja kinetyczna",
+        "fenomenologia"
+      ]
+    },
+    {
+      "id": "9310163071dd8b",
+      "category": "art",
+      "url": "https://magazynszum.pl/wszystkie-kierunki-bladzenia-dziela-z-kolekcji-dolnoslaskiego-towarzystwa-zachety-sztuk-pieknych-w-muzeum-wspolczesnym-wroclaw/",
+      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/konrad-smolenski-guard-2009-wszytkie-kierunki-bladzenia.dziela-z-kolekcji-dtzsp-fot-m.kujda--1440x962.jpg",
+      "lang": "PL",
+      "source": "magazynszum.pl",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "„Wszystkie kierunki błądzenia” w Muzeum Współczesnym Wrocław",
+      "original_title": "„Wszystkie kierunki błądzenia. Dzieła z kolekcji Dolnośląskiego Towarzystwa Zachęty Sztuk Pięknych” w Muzeum Współczesnym Wrocław",
+      "summary": "Wystawa prezentuje wybrane dzieła z kolekcji Dolnośląskiego Towarzystwa Zachęty Sztuk Pięknych, skupiając się na postawach artystycznych eksplorujących błądzenie, procesualność i materię. Wśród eksponatów wyróżniają się realizacje operujące surowym rygorem formalnym, echa sztuki konceptualnej oraz instalacje dźwiękowe i przestrzenne Konrada Smoleńskiego. Ekspozycja stanowi głęboką refleksję nad nieprzewidywalnością ścieżek twórczych i strukturą dzieła.",
+      "tags": [
+        "sztuka polska",
+        "procesualność",
+        "instalacja"
+      ]
+    },
+    {
+      "id": "823c214c1f3c3f",
+      "category": "science",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1946160/full",
+      "image": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/450E9326-0272-405C-B8D614C72BED9F89/52F2110A-1CAA-43C0-BE84F352D8AB0835/WebsiteWebP_XL-FPLS_Main Visual_Green_Website.webp",
+      "lang": "EN",
+      "source": "frontiersin.org",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Kanały mechanosensoryczne OSCA i MSL w percepcji stresu u roślin",
+      "original_title": "Frontiers | OSCA and MSL channels in plant mechanosensing: what the structures establish and what remains inferred",
+      "summary": "Artykuł przeglądowy analizuje dwie kluczowe rodziny kanałów jonowych reagujących na rozciąganie błony komórkowej, które odpowiadają za detekcję stresu osmotycznego i mechanicznego u roślin. Autorzy skupiają się na strukturach atomowych kanałów bramkowanych hiperosmolarnością (OSCA) oraz mechanosesywnych homologów (MSL). Badania te rzucają światło na molekularne mechanizmy biofizycznej sygnalizacji i wczesnej odpowiedzi roślin na bodźce zewnętrzne.",
+      "tags": [
+        "mechanosensor",
+        "kanały jonowe",
+        "biofizyka roślin"
+      ]
+    },
+    {
+      "id": "471bbd3a54c00e",
+      "category": "science",
+      "url": "https://link.springer.com/article/10.1007/s11104-026-09394-7",
+      "image": "",
+      "lang": "EN",
+      "source": "link.springer.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Biochar ze słomy pszennej a sygnalizacja ABA-NO-Ca²⁺ i hydrauliczna regeneracja pszenicy",
+      "original_title": "Wheat-straw biochar is associated with altered root-to-shoot ABA-NO-Ca2⁺ signaling and post-drought hydraulic recovery in wheat | Plant and Soil | Springer Nature Link",
+      "summary": "Badanie pokazuje, że dodatek biocharu do gleby modyfikuje kaskadę sygnałową kwasu abscysynowego (ABA), tlenku azotu (NO) oraz wewnątrzkomórkowych fal jonów wapnia (Ca²⁺) w tkankach pszenicy. Proces ten znacząco poprawia przewodność hydrauliczną oraz tempo regeneracji roślin po okresach dotkliwego suszy. Wyniki te precyzyjnie wiążą dynamikę jonową z adaptacją roślin w warunkach stresu abiotycznego.",
+      "tags": [
+        "sygnalizacja wapniowa",
+        "stres wodny",
+        "fizjologia roślin"
+      ]
+    },
+    {
+      "id": "b3a5691f269fc1",
+      "category": "science",
+      "url": "https://www.youtube.com/watch?v=aADcAz0UgYQ",
+      "image": "https://i.ytimg.com/vi/aADcAz0UgYQ/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2026-12-21",
+      "title": "Jak rośliny przeżywają mróz: mechanizmy sygnalizacji chłodu z udziałem czynników CBF",
+      "original_title": "How Plants Survive Freezing: CBF Cold Signaling Explained",
+      "summary": "Materiał wideo szczegółowo omawia molekularną kaskadę odpowiedzi roślin na gwałtowne spadki temperatur, ze szczególnym uwzględnieniem natychmiastowych pików cytozolowego wapnia. Omówiono rolę transporterów takich jak ANNEXIN1 oraz kinazy OST1 w aktywacji szlaków transkrypcyjnych CBF/DREB1. Prezentacja stanowi doskonałe, oparte na dowodach naukowe kompendium na temat biokomputerowej reakcji roślin na zimno.",
+      "tags": [
+        "sygnalizacja chłodu",
+        "fale wapniowe",
+        "ekspresja genów"
+      ]
+    },
+    {
+      "id": "b243c4578b5b03",
+      "category": "science",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/5k3v-hfsp",
+      "image": "",
+      "lang": "EN",
+      "source": "journals.aps.org",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Energetyczne ograniczenie splątania między kubitami",
+      "original_title": "Physical Review Letters - Accepted Paper: Energetic constraint for qubit-qubit entanglement",
+      "summary": "Praca opublikowana w Physical Review Letters definiuje fundamentalne ograniczenie energetyczne rządzące splątaniem kwantowym układów dwóch kubitów. Autorzy wprowadzają pojęcie deficytu energii koherentnej i wykazują jego ścisłą proporcjonalność do miary splątania (tangle). Odkrycie to ujawnia nową wielkość zachowaną – budżet energii koherentnej – podlegającą redystrybucji podczas dynamiki kwantowej.",
+      "tags": [
+        "mechanika kwantowa",
+        "splątanie kwantowe",
+        "fizyka teoretyczna"
+      ]
+    },
+    {
+      "id": "04b8282599411f",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-discover-a.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Nowa metoda kontroli spinów jądrowych w krzemie dla stabilniejszych kubitów",
+      "original_title": "Physicists discover a new way to control nuclear spins in silicon",
+      "summary": "Naukowcy z Uniwersytetu w Rochester opracowali innowacyjną technikę precyzyjnego sterowania tysiącami magnetycznych spinów jądrowych w chipach krzemowych za pomocą poruszających się elektronów. Podejście to eliminuje potrzebę stosowania zewnętrznych, skomplikowanych pól magnetycznych do bezpośredniej manipulacji, co znacząco zwiększa stabilność i niezawodność przyszłych komputerów kwantowych. Odkrycie otwiera drogę do bardziej zaawansowanej skalowalności architektur krzemowych.",
+      "tags": [
+        "komputery kwantowe",
+        "spiny jądrowe",
+        "fizyka ciała stałego"
+      ]
+    },
     {
       "id": "88444ee2f2686c",
       "category": "art",
