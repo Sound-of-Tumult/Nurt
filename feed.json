@@ -1,7 +1,367 @@
 {
-  "updated_at": "2026-12-21 12:56 UTC",
+  "updated_at": "2026-12-21 23:35 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "cfded0bc81701c",
+      "category": "art",
+      "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes",
+      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/ei_svalbard.jpg",
+      "lang": "EN",
+      "source": "reasonstobecheerful.world",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Dźwiękowa translacja bioelektryczności grzybni na instrumenty akustyczne",
+      "original_title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
+      "summary": "Projekt Jona Rossa i Andy'ego Kidda wykorzystuje czujniki bioelektryczne do rejestrowania subtelnych przepływów płynów i impulsów w tkance grzybów, przekładając je na mechaniczny ruch ramion robotycznych grających na instrumentach perkusyjnych. Zamiast czystej syntezy cyfrowej twórcy decydują się na fizyczną interakcję z handpanem i membranami, tworząc generatywne, akustyczne pejzaże w czasie rzeczywistym. Praca redefiniuje sieci grzybniowe jako aktywnych współkompozytorów, wpisując się w poszukiwania z pogranicza fitoakustyki i posthumanistycznego sound artu.",
+      "tags": [
+        "bio-art",
+        "bioelektryczność grzybni",
+        "sound art"
+      ]
+    },
+    {
+      "id": "b002068ada3836",
+      "category": "art",
+      "url": "https://www.designboom.com/art/top-10-installations-2026",
+      "image": "https://www.designboom.com/twitterimages/uploads/2026/11/top-10-installations-2026-designboom-1200.jpg",
+      "lang": "EN",
+      "source": "designboom.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Przełomowe instalacje przestrzenne: mgła Nakayi i hydroakustyka Boursier-Mougenota",
+      "original_title": "TOP 10 installations of 2026",
+      "summary": "Zestawienie kluczowych instalacji przestrzennych wyróżnia m.in. interwencję pionierki rzeźby z mgły Fujiko Nakayi w rotundzie Tadao Ando w Paryżu oraz hydroakustyczny układ porcelanowych mis Céleste'a Boursier-Mougenota. Obie realizacje operują zjawiskami fali, mikrofalowych zderzeń materii i kontrolowanej losowości, przekształcając monumentalną architekturę w doświadczenie kontemplacyjne. To znakomity wgląd w dzieła dematerializujące bryłę na rzecz światła, pary wodnej i rezonansu akustycznego.",
+      "tags": [
+        "sztuka mgły",
+        "architektura dźwięku",
+        "dematerializacja przestrzeni"
+      ]
+    },
+    {
+      "id": "adadc128c1240a",
+      "category": "art",
+      "url": "https://ahc.leeds.ac.uk/centre-history-philosophy-science/news/article/3147/shortlisted-artists-announced-for-fuam-graduate-art-prize-2026",
+      "image": "",
+      "lang": "EN",
+      "source": "ahc.leeds.ac.uk",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Laura Gooch i projekt MycoLiving: rzeźba z grzybni i adaptacja żywej materii",
+      "original_title": "Shortlisted artists announced for FUAM Graduate Art Prize 2026 | Faculty of Arts, Humanities and Cultures | University of Leeds",
+      "summary": "Praktyka artystyczna Laury Gooch skupia się na zrzeczeniu się autorskiej kontroli na rzecz sprawczości żywego organizmu poprzez zaszczepianie grzybni we włóknach zużytego dżinsu. Cykl rzeźbiarski MycoLiving bada morfogenezę struktur grzybowych i ich adaptacyjną siłę w przekształcaniu odpadów tekstylnych w nowe formy przestrzenne. Projekt stanowi świeży wkład w nurt ekologii materiałowej, odsuwający antropocentryczne schematy projektowe na rzecz symbiozy ze strukturami organicznymi.",
+      "tags": [
+        "bio-art",
+        "rzeźba z grzybni",
+        "ekologia materiałowa"
+      ]
+    },
+    {
+      "id": "bb3f28c0158c71",
+      "category": "art",
+      "url": "https://magazynszum.pl/plenery-i-inne-bajki-widzenie-peryferyjne-w-galerii-bielskiej-bwa/",
+      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/mg-2124-1440x960.jpg",
+      "lang": "PL",
+      "source": "magazynszum.pl",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Widzenie peryferyjne w Galerii Bielskiej BWA: krytyczna dekonstrukcja zwrotu konserwatywnego",
+      "original_title": "Plenery i inne bajki. „Widzenie peryferyjne” w Galerii Bielskiej BWA",
+      "summary": "Esej Karoliny Plinty wnika w mechanizmy 13. Wystawy Kuratorskiej Bielskiej Jesieni, konfrontując prace m.in. Łukasza Stokłosy, Julii Woronowicz i Štěpána Broža z kuratorską tezą o zwrocie peryferyjnym. Autorka poddaje bezkompromisowej wiwisekcji modę na pejzażowość, figurację i retrotopię, demaskując powierzchowne figury interpretacyjne współczesnego dyskursu malarskiego. Tekst stanowi rzadki na rodzimej scenie przykład rygorystycznej krytyki wystawienniczej, badającej autentyczność gestu malarskiego i kondycję polskiej sztuki współczesnej.",
+      "tags": [
+        "krytyka sztuki",
+        "malarstwo współczesne",
+        "Bielska Jesień"
+      ]
+    },
+    {
+      "id": "8c17347d330b6e",
+      "category": "music",
+      "url": "https://thequietus.com/quietus-reviews/kali-malone-burning-song/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Kali Malone: „Burning Song” – monumentalny organowy lament z Lipska",
+      "original_title": "Kali Malone – Burning Song",
+      "summary": "Kali Malone powraca z albumem zarejestrowanym na organach kościoła św. Tomasza w Lipsku, z udziałem wiolonczelistki Lucy Railton i Stephena O’Malleya. Kompozycja „Grieving Figure” destyluje charakterystyczny dla artystki mikrotonalny rygor i gęste rezonanse w skondensowaną, bezsłowną formę żałobną. To bezkompromisowe studium akustyki sakralnej i fizyczności dźwięku, eksplorujące emocjonalny ciężar minimalizmu.",
+      "tags": [
+        "drone organowy",
+        "akustyka sakralna",
+        "minimalizm"
+      ]
+    },
+    {
+      "id": "e1c7e5e39393a2",
+      "category": "music",
+      "url": "https://thequietus.com/news/an-ting-ian-gallagher-heave-beneath-the-waves-for-underwater/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "An-Ting i Ian Gallagher: „Underwater” – bioakustyka głębin i dźwięk wielokanałowy",
+      "original_title": "An-Ting & Ian Gallagher Head Beneath the Waves for Underwater",
+      "summary": "Kompozytorka dr An-Ting Chang oraz fizyk Ian Gallagher zapowiadają projekt „Underwater”, łączący nagrania terenowe morskiego ekosystemu z dźwiękiem przestrzennym i projekcjami immersyjnymi. Artyści przetworzyli odgłosy raf koralowych, jeżowców i waleni z wód Bali, Hawajów i Tajwanu w harmoniczne struktury splecione z ludzkim głosem. To interdyscyplinarne dzieło bada granice bioakustyki oraz zanurzenia percepcyjnego w nieliniowe zjawiska falowe.",
+      "tags": [
+        "bioakustyka",
+        "dźwięk przestrzenny",
+        "field recording"
+      ]
+    },
+    {
+      "id": "98622855352fc9",
+      "category": "music",
+      "url": "https://thequietus.com/news/aphex-twin-biography-selected-ambient-words/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "„Selected Ambient Words” – nadchodzi biografia Aphex Twina pióra Johna Dorana",
+      "original_title": "White Rabbit Announce Hotly Anticipated Aphex Twin Biography for 2027",
+      "summary": "Wydawnictwo White Rabbit zapowiedziało monografię „Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall” autorstwa redaktora naczelnego The Quietus. Książka bada nieuchwytną mitologię Richarda D. Jamesa oraz krajobraz kulturowo-geograficzny Kornwalii, który ukształtował jego rewolucyjne podejście do IDM i mikropolifonii. Publikacja stawia pytania o granice artystycznej mistyfikacji i dziedzictwo najważniejszego dekonstruktora elektroniki lat 90.",
+      "tags": [
+        "Aphex Twin",
+        "IDM",
+        "biografia"
+      ]
+    },
+    {
+      "id": "1fa8182be4174d",
+      "category": "music",
+      "url": "https://thequietus.com/quietus-reviews/kemialliset-ystavat-joskussaaret-review/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Kemialliset Ystävät: „Joskussaaret” – surrealistyczna kartografia fińskiego undergroundu",
+      "original_title": "Kemialliset Ystävät – Joskussaaret",
+      "summary": "Po ośmiu latach przerwy Jan Anderzén powraca z nowym albumem Kemialliset Ystävät, zrealizowanym we współpracy m.in. z Jussim Lehtisalo i Dialectem. Płyta stanowi konceptualną wycieczkę po fikcyjnym archipelagu, przekładając fantomową topografię na gęsty kolaż eksperymentalnego folku, repetycji i przetworzonych faktur akustycznych. To fascynujący przykład muzycznej spekulacji przestrzennej, łączącej osobliwą psychodelię z rygorem dźwiękowego montażu.",
+      "tags": [
+        "awangarda folkowa",
+        "kolaż dźwiękowy",
+        "psychodelia"
+      ]
+    },
+    {
+      "id": "d70f4384978597",
+      "category": "literature",
+      "url": "https://lithub.com/ukrainian-writers-on-navigating-language-in-times-of-war/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/ukraine-CfF.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Pisarze ukraińscy o ocalaniu i transformacji języka w obliczu wojny",
+      "original_title": "Ukrainian Writers on Navigating Language in Times of War",
+      "summary": "Zapis wielogłosu wybitnych autorów ukraińskich – w tym poety Serhija Żadana, Wołodymyra Rafiejenki i Jewgieniji Biełorusec – poświęcony granicom ekspresji literackiej w warunkach katastrofy wojennej. Twórcy badają, w jaki sposób traumatyczne doświadczenie destabilizuje struktury składniowe i wymusza redefinicję relacji między tożsamością a mową. To przejmujący głos o etycznym wymiarze poetyki oraz radykalnej roli literatury w ocalaniu wspólnotowej pamięci.",
+      "tags": [
+        "literatura ukraińska",
+        "filozofia języka",
+        "Serhij Żadan"
+      ]
+    },
+    {
+      "id": "2679b61b658f3b",
+      "category": "literature",
+      "url": "https://lithub.com/searching-for-ernest-hemingway-and-richard-brautigan-in-idahos-lakes/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Ernest-Hemingway-and-Richard-Brautigan.png",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Śladami Richarda Brautigana i Hemingwaya nad wodami Idaho",
+      "original_title": "Searching for Ernest Hemingway and Richard Brautigan in Idaho’s Lakes",
+      "summary": "Esej podróżno-literacki rekonstruujący obecność Richarda Brautigana i Ernesta Hemingwaya w surowym pejzażu zachodnich stanów Ameryki. Autor konfrontuje kontrkulturową, zwichrowaną melancholię Brautigana z mitem Hemingwaya na tle dzikiej hydrografii jezior Idaho. Tekst bada, jak fizyczna przestrzeń i samotność natury kształtują idiom prozy oraz idiomatyczny rytm amerykańskiej literatury kontemplacyjnej.",
+      "tags": [
+        "Richard Brautigan",
+        "esej literacki",
+        "pejzaż"
+      ]
+    },
+    {
+      "id": "f56c9f8ea7a410",
+      "category": "literature",
+      "url": "https://lithub.com/a-short-history-of-feminist-biography/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/woman-writing.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Krótka historia biografistyki feministycznej: archiwum, czas i forma",
+      "original_title": "A Short History of Feminist Biography",
+      "summary": "Esej Megan Marshall analizujący warsztat i ewolucję pisania biografii kobiet na przestrzeni ostatnich czterech dekad. Autorka omawia własną, dwudziestoletnią pracę nad rekonstrukcją losów reformatorek z XIX wieku oraz zmagania z niekompletnymi archiwami. To wnikliwy namysł nad etyką narracji niefikcjonalnej, cierpliwością badawczą i literackim przywracaniem obecności wymazanym postaciom.",
+      "tags": [
+        "biografistyka",
+        "eseistyka",
+        "krytyka literacka"
+      ]
+    },
+    {
+      "id": "ff9ad675a637fd",
+      "category": "science",
+      "url": "https://quantumzeitgeist.com/technische-wien-collective-quantum-effects-eliminate",
+      "image": "https://quantumzeitgeist.com/wp-content/uploads/collective-quantum-effects-eliminate-noise-optical-1200x630.png",
+      "lang": "EN",
+      "source": "quantumzeitgeist.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Kryształy czasu eliminują dyfuzję fazową w zegarach optycznych",
+      "original_title": "Collective Quantum Effects May Eliminate Noise In Optical Clocks",
+      "summary": "Badacze z Uniwersytetu Technicznego w Wiedniu wykazali, że wielociałowe układy kwantowe w formie kryształów czasu mogą całkowicie wyeliminować dyfuzję fazową w układach otwartych. Wykorzystując modele Dickego dla spinu 1/2 oraz modele rydbergowskie dla spinu 1, zaobserwowano wyłanianie się kolektywnych oscylacji odpornych na tłumienie szumu. Odkrycie to otwiera drogę do budowy ultrastabilnych zegarów optycznych nowej generacji opartych na kwantowych stanach materii.",
+      "tags": [
+        "kryształy czasu",
+        "optyka kwantowa",
+        "układy wielociałowe"
+      ]
+    },
+    {
+      "id": "e79daf41655f54",
+      "category": "science",
+      "url": "https://www.thedailystar.net/rising-stars/explained/news/the-impact-noise-plants-explained-4114636",
+      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-02/_MG_9044%20copy.jpg",
+      "lang": "EN",
+      "source": "thedailystar.net",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Fitoakustyka: jak rośliny rejestrują wibracje i emitują ultradźwięki",
+      "original_title": "The impact of noise on plants: Explained | The Daily Star",
+      "summary": "Artykuł syntetyzuje przełomowe badania nad percepcją mechaniczną i akustyczną u flory, kwestionując dawny paradygmat biernego trwania roślin w ciszy. Skupia się na zjawisku emisji ultradźwiękowych kliknięć rejestrowanych podczas stresu wodnego lub mechanicznego, nawiązując do prac zespołu Lilach Hadany. Pokazuje to, że akustyczna warstwa ekosystemu stanowi czynny kanał biofizycznej sygnalizacji i wewnątrzgatunkowej dynamiki.",
+      "tags": [
+        "fitoakustyka",
+        "bioelektryczność",
+        "percepcja roślin"
+      ]
+    },
+    {
+      "id": "214f2c906466f5",
+      "category": "science",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
+      "lang": "EN",
+      "source": "quantamagazine.org",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Obalenie fundamentalnej hipotezy wstrząsa teorią złożoności obliczeniowej",
+      "original_title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "summary": "Najnowszy dowód matematyczny obalił jedno z kluczowych założeń dotyczących wewnętrznej trudności problemów obliczeniowych, blisko powiązane ze słynnym problemem P kontra NP. Wynik ten zmusza informatyków teoretycznych i matematyków do zrewidowania struktur klas złożoności oraz granic algorytmicznej rozwiązywalności. Odkrycie unaocznia, jak głębokie i nieintuicyjne bariery logiczne leżą u podstaw abstrakcyjnego przetwarzania informacji.",
+      "tags": [
+        "teoria złożoności",
+        "matematyka dyskretna",
+        "problem P vs NP"
+      ]
+    },
+    {
+      "id": "61f1fa045254b3",
+      "category": "science",
+      "url": "https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/",
+      "image": "https://physicsworld.com/wp-content/uploads/2026/12/yemilab3-16-12-2026.jpg",
+      "lang": "EN",
+      "source": "physicsworld.com",
+      "origin": "rss_core",
+      "date": "2026-12-21",
+      "title": "Głęboko pod ziemią: laboratorium Yemilab na tropie fizyki poza Modelem Standardowym",
+      "original_title": "Going underground: Korea’s Yemilab bets on long-range strategy in astroparticle physics",
+      "summary": "Wywiad przybliża strategię badawczą południowokoreańskiego ośrodka Yemilab, zlokalizowanego głęboko pod powierzchnią ziemi w celu minimalizacji zakłóceń tła promieniowania kosmicznego. Naukowcy skupiają się na poszukiwaniu cząstek ciemnej materii, badaniu rzadkich rozpadów jądrowych oraz precyzyjnych pomiarach właściwości neutrin. Projekt stanowi kluczowy element globalnych wysiłków na rzecz zdefiniowania ontologii materii i weryfikacji hipotez kosmologicznych.",
+      "tags": [
+        "astrofizyka cząstek",
+        "fizyka fundamentalna",
+        "ciemna materia"
+      ]
+    },
+    {
+      "id": "607f5fd0e0a13a",
+      "category": "film",
+      "url": "https://muckrack.com/vadim-rizov/articles",
+      "image": "",
+      "lang": "EN",
+      "source": "muckrack.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Wędrujący mnich i powolne kino: Tsai Ming-liang na Festiwalu w San Sebastián",
+      "original_title": "Articles by Vadim Rizov's Profile | Freelance Journalist | Muck Rack",
+      "summary": "Omówienie najnowszego rozdziału hipnotycznej serii 'Walker' autorstwa mistrza azjatyckiego art-house'u Tsai Ming-lianga, w którym Lee Kang-sheng wciela się w postać mnicha stawiającego powolne kroki w przestrzeni San Sebastián. Tekst celnie dotyka poetyki kontemplacji czasu, obecnej w azjatyckim kinie metafizycznym. To cenny zapis współczesnych poszukiwań w dziedzinie slow cinema.",
+      "tags": [
+        "slow cinema",
+        "Tsai Ming-liang",
+        "kino metafizyczne"
+      ]
+    },
+    {
+      "id": "2fdc48004f833b",
+      "category": "film",
+      "url": "https://worlddailynewshub.blogspot.com/2026/10/imperium-best-film-70th-bfi-london-film-festival.html",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vh0MJQTvuABNBhtbV3dRgzlgB2M-HLjihI0OmPnhgYp_QcicHrf8511mI2r_S-wTVbgRM6RAeqjGa8t_c_ryLKGaRYePxYJWuYMBC9pX8GRiD1RmROCyUE_qEUgHANXQ=w1200-h630-p-k-no-nu",
+      "lang": "EN",
+      "source": "worlddailynewshub.blogspot.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Imperium z nagrodą główną na 70. BFI London Film Festival a duchowa obecność Apichatponga Weerasethakula",
+      "original_title": "Imperium Wins Best Film at the 70th BFI London Film Festival",
+      "summary": "Analiza sukcesu filmu wyprodukowanego przez Chidgasornpongse przy udziale Apichatponga Weerasethakula, nagrodzonego prestiżową statuetką Sutherland Award. Werdykt jury podkreśla wizualną wybitność, medytacyjny charakter oraz duchową głębię dzieła wpisującego się w tradycję azjatyckiego kina autorskiego. Artykuł akcentuje trwałość autorskich metod produkcji i wrażliwości wywodzącej się z Tajlandii.",
+      "tags": [
+        "Apichatpong Weerasethakul",
+        "kino azjatyckie",
+        "medytacja filmowa"
+      ]
+    },
+    {
+      "id": "b1d74595cf5612",
+      "category": "film",
+      "url": "https://mcadenver.org/shop/product/spirit-house-catalog",
+      "image": "",
+      "lang": "EN",
+      "source": "mcadenver.org",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Katalog Spirit House: Esej Apichatponga Weerasethakula i duchy współczesnej sztuki",
+      "original_title": "Spirit House Catalog",
+      "summary": "Publikacja towarzysząca wystawie w MCA Denver, zawierająca autorski esej czołowego tajskiego reżysera Apichatponga Weerasethakula oraz opowieści o duchach współczesnych artystów. Książka stanowi unikalne połączenie kinematograficznej wrażliwości na niewidzialne z rzeźbą i instalacją. To doskonałe rozszerzenie horyzontów dla miłośników oniryzmu i duchowej materialności obrazu.",
+      "tags": [
+        "Apichatpong Weerasethakul",
+        "esej filmowy",
+        "oniryzm"
+      ]
+    },
+    {
+      "id": "d00de480554eab",
+      "category": "film",
+      "url": "https://mixmag.asia/feature/ctrl-print-vol-5-mutek-jp-2026-tokyo-performances-audiovisual-art-tactile-sound-vision",
+      "image": "https://mixmag.asia/assets/uploads/images/_facebook/mutek-hero1.png",
+      "lang": "EN",
+      "source": "mixmag.asia",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Poza ekranem: Tkalnia dźwięku i wizji na festiwalu MUTEK.JP",
+      "original_title": "CTRL+Print Vol. 5 / Beyond the Screen: Tactile Sound & Vision at MUTEK.JP 2026 - Features - Mixmag Asia",
+      "summary": "Obszerny przegląd instalacji i performansów audiowizualnych prezentowanych w Tokio, skupiający się na dotykowym wymiarze fali dźwiękowej oraz cyfrowych strukturach generatywnych. Artykuł bada relacje między surową polirytmią instrumentów akustycznych a elektroniką na żywo w kontekście nowoczesnej estetyki performatywnej. Tekst rezonuje bezpośrednio z praktykami radykalnego sound designu i elektroakustyki.",
+      "tags": [
+        "sound design",
+        "muzyka elektroakustyczna",
+        "sztuka audiowizualna"
+      ]
+    },
+    {
+      "id": "969a2d44d13f95",
+      "category": "film",
+      "url": "https://www.facebook.com/denisspashkevichofficial/posts/babelectro-2027-international-artist-residency-expanding-the-instrument-electroa/1820509753414151",
+      "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/970393985_1935459654502046_5750642810517953924_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=QmuDsiqGguYQ7kNvwFUnRm4&_nc_oc=AdqyJxBZJ6Fx2zuu-wwE410X1fFAYoD4Y25_tvZ6Ye5BR-598SEM3nqKx3nkRC0gb1M&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=eqxzDLKFQLJNx1MaDqJeow&_nc_ss=7b30f&oh=00_AQV__AK6t_3kfcTUNCoH7BYPU5OMSVY9epq4qUgdBZzvFA&oe=6B2F9D78",
+      "lang": "EN",
+      "source": "facebook.com",
+      "origin": "web_discovery",
+      "date": "2026-12-21",
+      "title": "Rezydencja BABELECTRO 2027: Rozszerzanie instrumentu i improwizacja elektroakustyczna",
+      "original_title": "Deniss Pashkevich on Facebook: \"BABELECTRO 2027 — INTERNATIONAL ARTIST RESIDENCY EXPANDING THE INSTRUMENT Electroacoustic Improvisat…\"",
+      "summary": "Zaproszenie do międzynarodowej rezydencji artystycznej poświęconej syntezie modularnej, improwizacji elektroakustycznej oraz hybrydyzacji instrumentów akustycznych z elektroniką. Program warsztatów i masterclassów celnie trafia w poszukiwania unikalnego języka artystycznego i operowania materią dźwiękową. Stanowi to znakomitą inspirację dla twórców traktujących kino jako partyturę elektroakustyczną.",
+      "tags": [
+        "elektroakustyka",
+        "synteza dźwięku",
+        "awangarda"
+      ]
+    },
     {
       "id": "de53ce8a7f59b1",
       "category": "art",
