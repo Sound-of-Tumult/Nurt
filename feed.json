@@ -1,7 +1,385 @@
 {
-  "updated_at": "2026-12-21 23:35 UTC",
+  "updated_at": "2026-12-22 12:54 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "df626a80a0a174",
+      "category": "art",
+      "url": "https://www.frieze.com/article/ambienti-environments-women-artists-maxxi-2024-review",
+      "image": "",
+      "lang": "EN",
+      "source": "frieze.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Immersyjne środowiska artystek w rzymskim MAXXI: Od rzeźby po pole elektromagnetyczne",
+      "original_title": "MAXXI Hosts Transformative Environments by Women Artists | Frieze",
+      "summary": "Wystawa w rzymskim muzeum MAXXI bada ewolucję przestrzeni immersyjnych tworzonych przez artystki w latach 1956–2010. Kluczowym punktem ekspozycji jest pionierska instalacja dźwiękowa Christiny Kubisch „The Bird Tree” z 1987 roku, w której fale elektromagnetyczne i kable audio tworzą figuratywną formę rzeźbiarską. To znakomite studium narodzin sound artu i materializacji niewidzialnych fal w przestrzeni galerii.",
+      "tags": [
+        "Christina Kubisch",
+        "sound art",
+        "instalacja immersyjna"
+      ]
+    },
+    {
+      "id": "985e7476b8658f",
+      "category": "art",
+      "url": "https://www.soundohm.com/editorial-field-notes?nota=715ea4a3",
+      "image": "https://www.soundohm.com/static/soundohm.png",
+      "lang": "EN",
+      "source": "soundohm.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Ryoji Ikeda w CERN: Od mechaniki kwantowej do 40 projektorów supersymetrii",
+      "original_title": "Editorial: Field Notes – Soundohm",
+      "summary": "Esej Soundohm przybliża proces powstawania monumentalnej instalacji „supersymmetry” Ryojiego Ikedy, będącej bezpośrednim owocem jego rezydencji naukowej w CERN po zdobyciu Prix Ars Electronica. Artysta przekłada teorię cząstek elementarnych i fizykę fali na matematycznie rygorystyczny układ 40 projektorów i 41 jednostek obliczeniowych zsynchronizowanych w Yamaguchi (YCAM). Tekst doskonale naświetla punkt styku między fizyką subatomową, surową kompozycją cyfrową a architekturą dźwięku.",
+      "tags": [
+        "Ryoji Ikeda",
+        "Arts at CERN",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "08e0477333b26f",
+      "category": "art",
+      "url": "https://www.tokyoartsphere.com/en/article/media-art-guide",
+      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/1Va69YKdq7/s-1500x1000_v-fms_webp_773abd03-0ced-4dfc-902b-f6e80b896e41.jpg",
+      "lang": "EN",
+      "source": "tokyoartsphere.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Archeologia i estetyka japońskiego media artu: Od Paika do Ikedy, YCAM i ICC",
+      "original_title": "What Is Media Art? From Nam June Paik to Ryoji Ikeda and teamLab: Its History and Where to See It | TOKYO ART SPHERE",
+      "summary": "Przekrojowe opracowanie śledzi historię sztuki nowych mediów w Japonii, skupiając się na kluczowych instytucjach takich jak NTT ICC i YCAM. Autorzy analizują specyfikę metody Ryojiego Ikedy, traktującego dźwięk i światło z matematyczną precyzją jako czyste zjawiska fizyczne podlegające kodowaniu. To wartościowy przewodnik po instytucjonalnych i technologicznych fundamentach wschodnioazjatyckiego minimalizmu cyfrowego.",
+      "tags": [
+        "sztuka nowych mediów",
+        "Ryoji Ikeda",
+        "YCAM"
+      ]
+    },
+    {
+      "id": "0014f45565a8a5",
+      "category": "art",
+      "url": "https://elekktronaut.com",
+      "image": "https://www.elekktronaut.com/e_logo_main.jpg",
+      "lang": "EN",
+      "source": "elekktronaut.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Generatywne systemy wizualne i programowanie proceduralne w TouchDesignerze",
+      "original_title": "elekktronaut · audiovisual & generative art",
+      "summary": "Projekt elekktronaut dokumentuje autorskie narzędzia, procedury cząsteczkowe (Trace POP, Ray POP) oraz instalacje audiowizualne tworzone w środowisku czasu rzeczywistego TouchDesigner. Autor łączy performanse live VJ w przestrzeniach klubowych i galeryjnych z dogłębnym badaniem alchemii algorytmicznej i dynamiki symulacji fali. Stanowi to cenne, niszowe źródło wiedzy technicznej i artystycznej dla twórców poszukujących rygoru generatywnego.",
+      "tags": [
+        "TouchDesigner",
+        "sztuka generatywna",
+        "architektura dźwięku"
+      ]
+    },
+    {
+      "id": "577998f8212507",
+      "category": "art",
+      "url": "https://magazynszum.pl/second-life-piotra-lutynskiego-w-galerii-entropia/",
+      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/19.-piotr-lutynski-second-lifa-galeria-entropia-2026-fot.-alicja-kielan-1440x960.jpg",
+      "lang": "PL",
+      "source": "magazynszum.pl",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Piotr Lutyński w Galerii Entropia: Biologiczny biotop, rzeźba i surowa materia",
+      "original_title": "„Second Life” Piotra Lutyńskiego w Galerii Entropia",
+      "summary": "Wystawa „Second Life” Piotra Lutyńskiego we wrocławskiej Galerii Entropia kontynuuje unikalny dla tego artysty dialog między surową materią, odpadkami cywilizacji a żywym organizmem. Lutyński od lat buduje instalacje na pograniczu Arte Povera, bio-artu i muzyki eksperymentalnej, włączając do przestrzeni sztuki naturalne ekosystemy i zjawiska wibracyjne. Ekspozycja stanowi bezkompromisowy pokaz polskiej sztuki poszukującej, badającej granice symbiozy między obiektem a środowiskiem.",
+      "tags": [
+        "bio-art",
+        "Arte Povera",
+        "Galeria Entropia"
+      ]
+    },
+    {
+      "id": "da2e29583bb386",
+      "category": "music",
+      "url": "https://thequietus.com/quietus-reviews/folk-music-reviews/new-experimental-folk-music-review-tanz-mein-herz-tresque-milkweed/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Radykalny tradycjonalizm: poszukujący folk na przesilenie zimowe",
+      "original_title": "Radical Traditional: Folk Music for Winter, by Patrick Clarke",
+      "summary": "Esej Patricka Clarke’a bada zjawisko nowej fali eksperymentalnego folku, w którym tradycyjne instrumentarium i pieśni zderzają się z radykalną dekonstrukcją formy. Autor analizuje twórczość takich projektów jak Milkweed czy Tanz Mein Herz, pytając o żywotność i ewolucję współczesnych mikro-scen muzycznych. To ważny przegląd niszowych wydawnictw z pogranicza psychodelii, surowego minimalizmu i tradycji wokalnych.",
+      "tags": [
+        "awangardowy folk",
+        "tradycjonalizm",
+        "the quietus"
+      ]
+    },
+    {
+      "id": "5f6ecb88bc7d1a",
+      "category": "music",
+      "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Qasu – Serpent Of The Invisible: dekonstrukcja ekstremy w stronę swobodnej improwizacji",
+      "original_title": "Qasu – Serpent Of The Invisible",
+      "summary": "Recenzja najnowszego wydawnictwa tria Qasu na łamach The Quietus prezentuje album przekraczający granice eksperymentalnego black metalu. Zespół rozbija monolityczne struktury stylistyczne, wprowadzając do kompozycji elementy swobodnej improwizacji oraz rygor współczesnej kameralistyki. Płyta stanowi bezkompromisowy przykład fuzji mrocznej estetyki z poszukiwaniami na polu formy dźwiękowej.",
+      "tags": [
+        "muzyka eksperymentalna",
+        "free improvisation",
+        "awangarda"
+      ]
+    },
+    {
+      "id": "ffbdbc9452265d",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/nuan-sonar-apathy-mania-glitch-cool",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/nuan-sonar-apathy-mania-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Nuan Sonar – Apathy Mania: precyzyjna dekonstrukcja glitchu i nowa elektronika",
+      "original_title": "Nuan Sonar :: Apathy Mania (glitch.cool)",
+      "summary": "Wydany nakładem glitch.cool album 'Apathy Mania' to bezkompromisowa eksploracja mikroakustyki, modularnej syntezy i nowoczesnego IDM. Recenzja w Igloo Magazine podkreśla niezwykłą precyzję kompozycyjną oraz głębokie zrozumienie tradycji muzyki elektronicznej. Dzieło operuje chirurgicznym cięciem rytmicznym i frapującą architekturą faktur, wyznaczając świeży kierunek dla estetyki glitch.",
+      "tags": [
+        "glitch",
+        "IDM",
+        "elektronika eksperymentalna"
+      ]
+    },
+    {
+      "id": "3ff9ce4bd47c0c",
+      "category": "music",
+      "url": "https://rhubiqs.substack.com/p/2026-my-favourite-records",
+      "image": "",
+      "lang": "EN",
+      "source": "rhubiqs.substack.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Lawrence English i mroczna architektonika dźwięku w Room40",
+      "original_title": "2026: My Favourite Records - rhubiqs",
+      "summary": "Wpis poświęcony albumowi 'The Rest Is My Ghost' Lawrence'a Englisha, szefa kultowej oficyny Room40, skupia się na gęstym, posępnym sound designie. Autor zwraca uwagę na produkcyjny rygor i przestrzenne operowanie ciemnymi, dronowymi pasmami oraz mikrohałasem. To wartościowy zapis refleksji nad najnowszą odsłoną kontemplacyjnego ambientu spod znaku australijskiej wytwórni.",
+      "tags": [
+        "Lawrence English",
+        "Room40",
+        "dark ambient"
+      ]
+    },
+    {
+      "id": "daf03c066ac00b",
+      "category": "music",
+      "url": "https://igloomag.com/newswire/nonima-compiled-ii",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/comp-iled-ii-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Nonima – COMP:ILED [II]: dekada eksploracji gęstych struktur dźwiękowych",
+      "original_title": "Nonima :: COMP:ILED [II] (Self Released)",
+      "summary": "Kompilacja 'COMP:ILED [II]' podsumowuje ponad dekadę poszukiwań szkockiego producenta Nonima w rejonach gęstego, atmosferycznego IDM i post-industrialu. Wydawnictwo prezentuje precyzyjną pracę z sub-basem, wielowarstwową preparacją rytmiczną oraz mroczną, filmową przestrzenią akustyczną. To obowiązkowa pozycja dla słuchaczy ceniących chłodne pejzaże dźwiękowe i bezkompromisową rzeźbę brzmienia.",
+      "tags": [
+        "IDM",
+        "sound design",
+        "elektronika"
+      ]
+    },
+    {
+      "id": "c97e1862e20789",
+      "category": "literature",
+      "url": "https://lithub.com/the-most-popular-lit-hub-stories-of-2026/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/popular-lit-hub.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Najpopularniejsze eseje i formy literackie na Lit Hub w 2026 roku",
+      "original_title": "The Most Popular Lit Hub Stories of 2026",
+      "summary": "Literary Hub podsumowuje rok, zbierając najważniejsze eseje, fragmenty prozy oraz autorskie teksty krytycznoliterackie, które poruszyły czytelników na całym świecie. Zestawienie stanowi doskonały przewodnik po współczesnej wrażliwości literackiej, niszowych nurtach oraz głosach pisarskich o najwyższej próbie artystycznej. To esencjonalny przegląd tekstów redagowanych w całości przez ludzi, strzegących głębokiego namysłu nad słowem.",
+      "tags": [
+        "esej",
+        "krytyka literacka",
+        "Lit Hub"
+      ]
+    },
+    {
+      "id": "3148391309eebb",
+      "category": "literature",
+      "url": "https://www.liverpooluniversitypress.co.uk/doi/pdf/10.20314/als.d6c3a8190f?download=true",
+      "image": "",
+      "lang": "EN",
+      "source": "liverpooluniversitypress.co.uk",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Planetarność od podszewki: dekolonialna ekopoetyka migracja i diaspor",
+      "original_title": "Review of Planetarity from Below: Decolonial Ecopoetics of Migration and Diaspora by Emily Yu Zong | Australian Literary Studies",
+      "summary": "Omówienie książki Emily Yu Zong bada powiązania między ekopoetyką, doświadczeniem diasporycznym a nowym odczytaniem relacji człowieka z planetarnymi biotopami. Autorka analizuje, w jaki sposób współczesna liryka i proza transnarodowa redefiniują pojęcie habitatu oraz zakorzenienia w erze kryzysu środowiskowego. Tekst poszerza horyzonty tradycyjnej ekokrytyki o wrażliwość postkolonialną i uważne słuchanie głosów marginesu.",
+      "tags": [
+        "ekopoetyka",
+        "dekolonializm",
+        "poezja współczesna"
+      ]
+    },
+    {
+      "id": "a6ceb7bd975c3b",
+      "category": "literature",
+      "url": "https://arts.columbia.edu/news/our-word-hosts-reading-and-conversation-author-mariana-enriquez",
+      "image": "",
+      "lang": "EN",
+      "source": "arts.columbia.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Mroczna metafizyka i opór materii: spotkanie z Marianą Enríquez",
+      "original_title": "Our Word Hosts Reading and Conversation with Author Mariana Enriquez | School of the Arts",
+      "summary": "Zapis rozmowy z Marianą Enríquez odsłania kulisy powstawania jej unikalnej prozy, w której makabra splata się z realizmem społecznym i mroczną specyfiką Ameryki Południowej. Jej twórczość rezonuje z tradycją weird fiction oraz groteski, dotykając głębokich lęków współczesnego podmiotu. To przenikliwa lekcja o pisaniu na styku gatunków, gdzie horror staje się narzędziem głębokiej refleksji egzystencjalnej.",
+      "tags": [
+        "weird fiction",
+        "proza współczesna",
+        "metafizyka"
+      ]
+    },
+    {
+      "id": "49924aa41d4261",
+      "category": "literature",
+      "url": "https://www.thedailystar.net/books-literature/news/poetry-our-times-and-poets-new-frontier-3611191",
+      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/images/2024/05/16/kaiser-haq.jpg",
+      "lang": "EN",
+      "source": "thedailystar.net",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Poezja naszych czasów wobec nowej granicy antropocenu",
+      "original_title": "Poetry for our times and a poet’s new frontier | The Daily Star",
+      "summary": "Esej krytyczny analizuje poemat „The New Frontier”, stawiając czoła wyzwaniom, jakie kryzys klimatyczny stawia przed współczesną liryką. Autor bada, w jaki sposób poeci próbują nazwać zniszczenie biosfery, nie popadając przy tym w publicystyczny, płaski patos. Tekst dotyka samej istoty ekopoetyki, szukając w wierszu narzędzia trwałego oporu i kontemplacji straty.",
+      "tags": [
+        "ekopoetyka",
+        "poezja",
+        "antropocen"
+      ]
+    },
+    {
+      "id": "c775cd7b53c4a8",
+      "category": "science",
+      "url": "https://unfinishablemap.org/research/plant-cognition-and-the-plant-neurobiology-debate-2026-07-08",
+      "image": "https://unfinishablemap.org/logo_400x400.jpg",
+      "lang": "EN",
+      "source": "unfinishablemap.org",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Poznanie roślin a debata o neurobiologii roślin",
+      "original_title": "Research Notes - Plant Cognition and the Plant-Neurobiology Debate | The Unfinishable Map",
+      "summary": "Artykuł analizuje kluczowe stanowiska w trwającej od dwóch dekad debacie nad statusem poznawczym roślin, zainicjowanej przez badaczy takich jak Mancuso i Baluška. Przygląda się dowodom na integrację informacji środowiskowej poprzez sygnały bioelektryczne oraz transport auksyn. Tekst stanowi rzetelne podsumowanie kontrowersji wokół przypisywania roślinom procesów uczyć i zachowań inteligentnych.",
+      "tags": [
+        "poznanie roślin",
+        "neurobiologia roślin",
+        "bioelektryczność"
+      ]
+    },
+    {
+      "id": "cfa37d62f71ef5",
+      "category": "science",
+      "url": "https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.71840",
+      "image": "",
+      "lang": "EN",
+      "source": "nph.onlinelibrary.wiley.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Komplementarność cech a wybór partnera w symbiozach roślinno-mikoryzowych",
+      "original_title": "Trait complementarity and partner selection in plant–mycorrhizal symbioses - Ramana - New Phytologist - Wiley Online Library",
+      "summary": "Praca w New Phytologist bada zróżnicowanie funkcjonalne arbuskularnych grzybów mikoryzowych oraz ich specyficzne interakcje z roślinami gospodarzami. Autor analizują dane z bazy GlobalAMFungi, rzucając nowe światło na efektywność transportu składników odżywczych z dala od strefy korzeniowej. Odkrycia te pogłębiają naszą wiedzę o podziemnych sieciach ekologicznych i mechanizmach koewolucyjnych.",
+      "tags": [
+        "sieci mikoryzowe",
+        "ekologia roślin",
+        "symbioza"
+      ]
+    },
+    {
+      "id": "426f5ff275a5f3",
+      "category": "science",
+      "url": "https://custommapposter.com/article/unraveling-the-mystery-testing-indefinite-causal-order-in-quantum-mechanics/13565",
+      "image": "https://i0.wp.com/cdn.arstechnica.net/wp-content/uploads/sites/3/2015/10/ligo-laser.jpg",
+      "lang": "EN",
+      "source": "custommapposter.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Rozwikłanie kwantowej zagadki: Testowanie nieokreślonego porządku przyczynowego w mechanice kwantowej",
+      "original_title": "Unraveling the Mystery: Testing Indefinite Causal Order in Quantum Mechanics (2026)",
+      "summary": "Eksperymenty nad superpozycją porządku temporalnego dostarczają fascynujących dowodów na to, że przyczyna i skutek mogą nie mieć charakteru wyłącznie liniowego. Wyniki te, odbiegające znacząco od przewidywań twierdzenia Bella, kwestionują nasze fundamentalne intuicje dotyczące natury czasu. Artykuł omawia metodologię tych badań oraz wyzwania związane z lukami pomiarowymi w fizyce kwantowej.",
+      "tags": [
+        "mechanika kwantowa",
+        "nieokreślony porządek przyczynowy",
+        "splątanie"
+      ]
+    },
+    {
+      "id": "18747be0358994",
+      "category": "science",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/rjdm-yh13",
+      "image": "",
+      "lang": "EN",
+      "source": "journals.aps.org",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Holograficzne nitki bitowe z diagramowo-strunowego przepływu informacji kwantowej",
+      "original_title": "Physical Review Letters - Accepted Paper: Holographic bit threads from string-diagrammatic quantum information flow",
+      "summary": "Zaakceptowana w Physical Review Letters praca teoretyczna bada strukturę nitek bitowych będących dualnym odpowiednikiem minimalnych powierzchni dla holograficznej entropii splątania. Autorzy analizują nieliniowe trajektorie tych struktur w masie czasoprzestrzeni w kontekście interpretacji opartych na parach Bella. Badanie to stanowi istotny krok w zrozumieniu geometrii informacji kwantowej i grawitacji kwantowej.",
+      "tags": [
+        "fizyka kwantowa",
+        "holografia",
+        "entropia splątania"
+      ]
+    },
+    {
+      "id": "823d03df03fcb4",
+      "category": "science",
+      "url": "https://cmns.umd.edu/news-events/news/ions-sync-worlds-first-time-crystal",
+      "image": "https://cmns.umd.edu/sites/default/files/images/news/time_crystals_thumbnail.jpg",
+      "lang": "EN",
+      "source": "cmns.umd.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Jony synchronizują się w pierwszy na świecie kryształ czasu",
+      "original_title": "Ions Sync Up into World’s First Time Crystal | College of Computer, Mathematical, and Natural Sciences | University of Maryland",
+      "summary": "Zespół fizyków z University of Maryland i UC Berkeley stworzył nową fazę materii – kryształ czasu – manipulując jonami atomowymi za pomocą precyzyjnych impulsów laserowych. Układ ten odpowiada z częstotliwością dwukrotnie wolniejszą niż wymuszający go rytm zewnętrzny, przełamując dyskretną symetrię translacji w czasie. To przełomowe osiągnięcie otwiera drogę do badania nietrywialnych stanów nierównowagowych w fizyce ciała stałego.",
+      "tags": [
+        "kryształy czasu",
+        "fazy materii",
+        "fizyka kwantowa"
+      ]
+    },
+    {
+      "id": "5ec89626d68540",
+      "category": "film",
+      "url": "https://jonathanrosenbaum.substack.com/p/the-importance-of-being-sarcastic",
+      "image": "",
+      "lang": "EN",
+      "source": "jonathanrosenbaum.substack.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Waga sarkazmu: Jonathan Rosenbaum o „Szatańskim tangu” Béli Tarra",
+      "original_title": "The Importance of Being Sarcastic [SATANTANGO]",
+      "summary": "Legendarny esej krytyczny Jonathana Rosenbauma analizujący monumentalne arcydzieło Béli Tarra i László Krasznahorkai jako redefinicję reguł kina autorskiego. Autor bada specyfikę węgierskiego pejzażu, wisielczy humor oraz fizyczną, haptyczną gęstość ścieżki dźwiękowej, która w całości została wykreowana i zrekonstruowana post factum w studiu. Tekst stanowi bezcenny wgląd w ontologię długich ujęć i rygor formalny radykalnego slow cinema.",
+      "tags": [
+        "Béla Tarr",
+        "slow cinema",
+        "architektura dźwięku"
+      ]
+    },
+    {
+      "id": "d93b643183a600",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/hell-without-limits",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11717/cache-11717-1796922959/images-w1280.jpg",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Piekło bez granic: Retrospektywa Ulricha Seidla w Eye Filmmuseum",
+      "original_title": "Hell without Limits",
+      "summary": "Wnikliwy esej z MUBI Notebook poświęcony przekrojowej wystawie i retrospektywie Ulricha Seidla przygotowanej przez Jaapa Guldemonda w amsterdamskim Eye Filmmuseum. Tekst sytuuje bezkompromisowy, chłodny formalizm austriackiego reżysera w jednym rzędzie z twórczością Chantal Akerman, Andrieja Tarkowskiego i Michelangelo Antonioniego. To głęboka wiwisekcja estetyki Seidla, który traktuje ramy kadru i ludzką cielesność jako bezlitosny poligon metafizyczny i społeczny.",
+      "tags": [
+        "Ulrich Seidl",
+        "kino autorskie",
+        "retrospektywa"
+      ]
+    },
     {
       "id": "cfded0bc81701c",
       "category": "art",
