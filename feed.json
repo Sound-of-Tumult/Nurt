@@ -1,7 +1,385 @@
 {
-  "updated_at": "2026-12-22 12:54 UTC",
+  "updated_at": "2026-12-22 21:57 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "5cac7a0fb9ab71",
+      "category": "art",
+      "url": "https://www.tum.de/en/news-and-events/events/details/special-exhibition-light-and-matter",
+      "image": "",
+      "lang": "EN",
+      "source": "tum.de",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Światło i materia: Ewolucja optyki i fizyki fali w Deutsches Museum",
+      "original_title": "Special exhibition \"Light and Matter\" - TUM",
+      "summary": "Wystawa przygotowana we współpracy z klastrem doskonałości MCQST bada stuletnią ewolucję wiedzy o relacji między promieniowaniem świetlnym a strukturą materii. Ekspozycja przechodzi od klasycznej optyki geometrycznej i falowej ku zjawiskom kwantowym, dematerializacji oraz współczesnym technologiom fotonicznym. To propozycja kluczowa dla artystów i badaczy zafascynowanych ontologią światła, przestrzenią i fizycznymi fundamentami percepcji.",
+      "tags": [
+        "fizyka fali",
+        "optyka kwantowa",
+        "światło"
+      ]
+    },
+    {
+      "id": "67813a5559161b",
+      "category": "art",
+      "url": "https://www.instagram.com/reel/DhJnyWgoITn",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/970707840_18477434059185249_9035731538222628430_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_xilb2xLkiMQ7kNvwGUmOK-&_nc_oc=Adr1Ul8NzoY7ND9tGtBHdY6C9--sA2b7FDl7QtZSW3pgjuALp3gJmVAxGOxedcx7_A8&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=mpm-xo5tDh8AsazNbtCmQQ&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVT5RQFx5WokTIpoFVZc6Qe5uhs8OOMsMkWRkh5SCBwuA&oe=6B30D5A6",
+      "lang": "EN",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Rytuał piany i szkła: Interaktywny pejzaż audiowizualny w TouchDesignerze i VCV Rack",
+      "original_title": "TouchDesigner on Instagram: \"repost @pepepepebrick 🧱 2026/12/08 • What If a Car Wash Became a Performance? 🧽🫧 【如果洗車也能變成一場演出？】 • T…\"",
+      "summary": "Projekt autorstwa pepepepebrick przekształca prozaiczną czynność mycia samochodu w wielopoziomowy audiowizualny performance czasu rzeczywistego. Za pomocą śledzenia ruchu oraz analizy wideo w TouchDesignerze dynamika spływającej piany i gesty czyszczenia powierzchni sterują parametrami syntezy modularnej w VCV Rack. Praca stanowi inspirujące studium translacji mikromaterii i płynów na wielokanałową architekturę dźwiękową.",
+      "tags": [
+        "TouchDesigner",
+        "VCV Rack",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "848f0cadea8a29",
+      "category": "art",
+      "url": "https://www.instagram.com/p/DhK8KRWlCtx",
+      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958292133_18118412279127560_4482161306541816626_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ElRn7YMN-sEQ7kNvwE5a6p0&_nc_oc=Adq6Z1ZRllOorGsNM0bqTdbLbnBKBa1fdjm54l0ZQ4m-O8t3KzqMSmSwO65ubgibbYg&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=hcC7HbCAcbuFh4F3_kqqHw&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQU0ptCUfyCoS_IRQ7ucczBn8jNyFKKL9IoXlyECaSgu3Q&oe=6B30C065",
+      "lang": "EN",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Somatyczna kontrola przestrzeni dźwiękowej: Integracja OSC i VCV Rack",
+      "original_title": "Gelatinkind on Instagram: \"What my hands are doing 👋 1. Waving → moving sound left and right 2. Making a fist → holding the sou…\"",
+      "summary": "Eksperyment pracowni Gelatinkind demonstruje bezdotykową kontrolę syntezy modularnej za pomocą śledzenia gestów dłoni w środowisku TouchDesigner. Poprzez protokół OSC ruchy falowania i zaciskania dłoni przekładają się bezpośrednio na panoramowanie przestrzenne oraz modulację parametrów fali dźwiękowej. Projekt dotyka minimalistycznego wymiaru performowania dźwięku w czasie rzeczywistym i haptycznego rygoru w sztuce nowych mediów.",
+      "tags": [
+        "TouchDesigner",
+        "architektura dźwięku",
+        "interakcja"
+      ]
+    },
+    {
+      "id": "982967cc0bcbae",
+      "category": "art",
+      "url": "https://magazynszum.pl/hem-anny-baumgart-w-centrum-sztuki-wspolczesnej-zamek-ujazdowski/",
+      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/hem-dokumentacja-fot.zuzanna-wudarska-internet-01-1440x960.jpg",
+      "lang": "PL",
+      "source": "magazynszum.pl",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Anna Baumgart: Wystawa „HEM” w CSW Zamek Ujazdowski",
+      "original_title": "„HEM” Anny Baumgart w Centrum Sztuki Współczesnej Zamek Ujazdowski",
+      "summary": "Indywidualna prezentacja rzeźbiarsko-wideoartystycznych poszukiwań Anny Baumgart, kuratorowana przez Michała Jachułę w warszawskim Zamku Ujazdowskim. Ekspozycja bada pamięć materii, cielesność i historyczne nawarstwienia w surowych formach instalacyjnych. Stanowi istotny punkt odniesienia dla polskiej sceny sztuki współczesnej operującej gęstym, materialnym i kontemplacyjnym językiem wyrazu.",
+      "tags": [
+        "rzeźba",
+        "instalacja",
+        "sztuka konceptualna"
+      ]
+    },
+    {
+      "id": "6a5d6a69163465",
+      "category": "art",
+      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition/",
+      "image": "",
+      "lang": "EN",
+      "source": "dezeen.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Anupama Kundoo: Budowanie wiedzy i surowa ekologia materii",
+      "original_title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "summary": "Wywiad towarzyszący retrospektywnej wystawie indyjskiej architektki w Museo ICO, prezentującej 35 lat bezkompromisowej praktyki opartej na surowcach naturalnych i rzemiośle. Kundoo odrzuca powierzchowny żargon korporacyjnej zrównoważoności na rzecz głębokiego zrozumienia lokalnej materii, biotopu oraz społecznego wymiaru przestrzeni. To wartościowa lekcja ekologii materiałowej i rygoru formalnego, bliska poszukiwaniom Neri Oxman czy twórców Land Artu.",
+      "tags": [
+        "ekologia materii",
+        "architektura",
+        "retrospektywa"
+      ]
+    },
+    {
+      "id": "5fe4486fbb8259",
+      "category": "music",
+      "url": "http://www.freejazzblog.org/2026/12/the-axial-light-trio-bestiary-of.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoDpBuWwzFIH201hueEPBJHxDZlNqQOgDs1Z7Dr14505odDZTxqV3JAI4GSzP6AxOimQypyohP8pB4OPmWUQVF1-Wlvs3SYvlFJDqRj6r7dbyhJRiNN6hNLnBSBmNUPiD7Ziw-fiYC8LvHdw0YWyYP3gO7ONhFENDMTVBdWQSrUYBUlnT54PMxo7WExbLb/s72-c/axial.jpg",
+      "lang": "EN",
+      "source": "freejazzblog.org",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "The Axial Light Trio: „Bestiary Of Luminous Beings” – świetlisty free jazz i radykalna improwizacja",
+      "original_title": "The Axial Light Trio -  Bestiary Of Luminous Beings (Sail Cabin Records, 2026)",
+      "summary": "Album tria tworzonego przez pianistkę Lisę Ullén, perkusistkę Sofię Borges oraz saksofonistkę Elin Forkelid to porywający pokaz skandynawskiej awangardy improwizowanej. Zespół łączy surową energię free jazzu z precyzyjną, niemal mikroskopijną dbałością o barwę dźwięku i przestrzeń akustyczną. Wydawnictwo oficyny Sail Cabin Records stanowi jedno z najbardziej bezkompromisowych i hipnotyzujących dokonań współczesnej sceny poszukującej.",
+      "tags": [
+        "free jazz",
+        "improwizacja",
+        "awangarda"
+      ]
+    },
+    {
+      "id": "268f03acb04a2d",
+      "category": "music",
+      "url": "https://thequietus.com/news/c2c-p5f-festivals-unveil-collaboration/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "C2C i platforma P5F łączą siły w Tokio: nowa przestrzeń dla dźwięku immersyjnego",
+      "original_title": "C2C & P5F Festivals Unveil Collaboration",
+      "summary": "Turyński festiwal muzyki eksperymentalnej i elektronicznej C2C nawiązał współpracę z japońską platformą ekspresji przestrzennej P5F (Point 5 Floor). Celem wspólnego projektu w Tokio jest wspieranie artystów tworzących na styku kompozycji, dźwięku przestrzennego oraz nowatorskiej scenografii. Inicjatywa stwarza rzadki most instytucjonalny między europejską sceną poszukującą a rygorystycznym japońskim podejściem do akustyki wielokanałowej.",
+      "tags": [
+        "dźwięk przestrzenny",
+        "muzyka eksperymentalna",
+        "sztuka dźwiękowa"
+      ]
+    },
+    {
+      "id": "99e560371b9ceb",
+      "category": "music",
+      "url": "https://cdm.link/evieve-library-for-max/",
+      "image": "https://cdm.link/app/uploads/2026/12/CleanShot-2026-12-22-at-12.31.07.png",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Biblioteka evieve dla środowiska Max: precyzyjne nieliniowe DSP i filtracja",
+      "original_title": "Unsexy, but amazing: evieve library just makes Max sound better, easily",
+      "summary": "Pete Dowling (Stkr) udostępnił bezpłatną bibliotekę evieve, zaprojektowaną w celu fundamentalnej poprawy jakości przetwarzania sygnałów w środowisku Max/MSP. Pakiet dostarcza zaawansowane algorytmy wygładzania sygnałów, nasycenia oraz nieliniowe modelowanie fizyczne klasycznych filtrów analogowych. To niezbędne narzędzie dla kompozytorów elektroakustycznych poszukujących organicznej głębi i precyzyjnej dynamiki w cyfrowej syntezie.",
+      "tags": [
+        "Max MSP",
+        "DSP",
+        "synteza dźwięku"
+      ]
+    },
+    {
+      "id": "5b51cbe685fe02",
+      "category": "music",
+      "url": "https://cdm.link/vision-for-max/",
+      "image": "https://cdm.link/app/uploads/2026/12/iambecomecat.jpg",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Vision dla Max: zaawansowane śledzenie ruchu i gestów w instalacjach interaktywnych",
+      "original_title": "Vision is a free, one-stop shop for tracking and gesture recognition in Max",
+      "summary": "Nowe rozszerzenie Vision wprowadza do środowiska Max/MSP wszechstronny zestaw narzędzi analizy wizyjnej i rozpoznawania gestów ciała oraz dłoni. Rozwiązanie integruje techniki widzenia komputerowego bezpośrednio z silnikiem audio-wizualnym, oferując stabilne wsparcie na systemach macOS i Windows. Stanowi to potężne ułatwienie dla twórców instalacji biofizycznych, immersyjnych oraz wykonawców łączących gest z generatywnym dźwiękiem.",
+      "tags": [
+        "instalacje interaktywne",
+        "Max MSP",
+        "gest w muzyce"
+      ]
+    },
+    {
+      "id": "438d09ba31401e",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/wonks-ody553y-clean-error",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/wonks-ody553y-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "WONKS: „Ødy553y” – dekonstrukcja rytmu i abstrakcyjna elektronika w Clean Error",
+      "original_title": "WONKS :: Ødy553y (Clean Error)",
+      "summary": "Płyta „Ødy553y” projektu WONKS to gęste studium abstrakcyjnej łączności elektronicznej, oscylujące wokół połamanych podziałów i nieprzewidywalnych struktur mikrotonalnych. Materiał unika schematów IDM, stawiając na ciągłe przeobrażenia faktury dźwiękowej, repetycje i surową architekturę pasm. Wydawnictwo oficyny Clean Error reprezentuje radykalną, bezkompromisową gałąź współczesnej elektroniki eksperymentalnej.",
+      "tags": [
+        "IDM",
+        "glitch",
+        "elektronika eksperymentalna"
+      ]
+    },
+    {
+      "id": "6bb4a0d132343e",
+      "category": "literature",
+      "url": "https://blog.pensoft.net/2026/12/18/why-protecting-plants-is-about-more-than-biology",
+      "image": "https://blog.pensoft.net/wp-content/uploads/2026/12/16_9-Journal-comms-11-1.png",
+      "lang": "EN",
+      "source": "blog.pensoft.net",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Ochrona roślin to coś więcej niż biologia: Humanistyczny wymiar botaniki",
+      "original_title": "Why Protecting Plants Is About More Than Biology | Blog",
+      "summary": "Artykuł analizuje trzy dekady badań nad ochroną flory, ujawniając głęboki „biologiczny bias” i marginalizację wiedzy rdzennej oraz wartości kulturowych. Badacze postulują przezwyciężenie technokratycznego redukcjonizmu na rzecz relacyjnej humanistyki środowiskowej i etyki troski. Tekst stanowi istotny przyczynek do debaty o konieczności łączenia nauk przyrodniczych z filozofią roślin.",
+      "tags": [
+        "humanistyka roślinna",
+        "ochrona przyrody",
+        "epistemologia"
+      ]
+    },
+    {
+      "id": "830ee38fa4e67a",
+      "category": "literature",
+      "url": "https://www.nordbayern.de/service/buchtipps/neue-bucher-im-dezember-2026-die-winter-highlights-unter-den-neuerscheinungen-rep-6-1.15347217",
+      "image": "https://images.nordbayern.de/image/contentid/policy:1.15347218:1797674478/Woman_reads_while_sitting_on_a_mountain_of_books_C.jpg?f=2%3A1&h=630&m=FIT&w=1260&%24p%24f%24h%24m%24w=87ada0d",
+      "lang": "DE",
+      "source": "nordbayern.de",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "„Vaim. Das Hotel”: Kontemplacyjna proza Jona Fossego w nowej odsłonie",
+      "original_title": "Neue Bücher im Dezember 2026: Die Winter-Highlights unter den Neuerscheinungen",
+      "summary": "Omówienie drugiej części nowej trylogii noblisty Jona Fossego, której akcja rozgrywa się w wyludnionym hotelu w tajemniczym miasteczku nad fiordem. Pisarz rozwija w niej charakterystyczną, hipnotyczną narrację o radykalnej utracie tożsamości, dobytku oraz zacieraniu się granic między czasem a pamięcią. To esencja oszczędnej, rytmicznej prozy Fossego badającej metafizyczny niepokój istnienia.",
+      "tags": [
+        "Jon Fosse",
+        "proza kontemplacyjna",
+        "literatura skandynawska"
+      ]
+    },
+    {
+      "id": "906a589293080b",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/12/pozegnanie-adekwatnosci/",
+      "image": "https://malyformat.com/wp-content/uploads/2026/12/StronkTWardoch_Przybysz-744x419.jpg",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Pożegnanie adekwatności: Krytyczna dekonstrukcja prozy Szczepana Twardocha",
+      "original_title": "Pożegnanie adekwatności",
+      "summary": "Esej krytycznoliteracki z magazynu „Mały Format” biorący na warsztat powieść „Waldkauz” oraz mechanizmy jej odbioru przez aspirującą klasę średnią. Autor analizuje literackie strategie pozorowania głębi i to, jak koniunkturalna proza formatuje wyobraźnię współczesnego czytelnika. Artykuł jest bezkompromisowym głosem na temat socjologii polskiego pola literackiego i kryzysu krytyki.",
+      "tags": [
+        "krytyka literacka",
+        "Mały Format",
+        "socjologia literatury"
+      ]
+    },
+    {
+      "id": "b85845b83459a6",
+      "category": "literature",
+      "url": "https://lithub.com/all-our-feasts-in-praise-of-writing-about-food-and-hunger/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/restaurant-dish-meal-food-produce-breakfast-83837-pxhere.com-1.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Wszystkie nasze uczty: Pochwała literackiego pisania o głodzie i pokarmie",
+      "original_title": "All Our Feasts: In Praise of Writing About Food and Hunger",
+      "summary": "Esej bada zmysłowy, pamięciowy i egzystencjalny wymiar obecności jedzenia oraz braku pokarmu na kartach literatury. Autor analizuje, jak prosty akt konsumpcji urasta w wielkiej prozie do rangi rytuału, intymnego świadectwa przetrwania i metafizycznego doświadczenia cielesności. Tekst ucieka od powierzchownej publicystyki kulinarnej, sięgając do korzeni ludzkiego pragnienia i narracji zmysłów.",
+      "tags": [
+        "esej literacki",
+        "cielesność",
+        "LitHub"
+      ]
+    },
+    {
+      "id": "d4ea2f90d8fc7c",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tailoring-diamond-surf.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Precyzyjne dostrajanie defektów kwantowych w diamencie za pomocą światła laserowego",
+      "original_title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
+      "summary": "Fizycy z Uniwersytetu w Bazylei wykazali, że naświetlanie powierzchni diamentu laserem pozwala trwale modyfikować jej właściwości chemiczne i kontrolować osadzone pod nią centra barwne. Odkrycie rozwiązuje kluczowy problem niestabilności kwantowych defektów punktowych, takich jak centra NV, znajdujących się w bezpośrednim sąsiedztwie granicy faz. Praca stanowi istotny krok w stronę budowy wysoce czułych nanoczujników kwantowych oraz skalowalnych kubitów w ciele stałym.",
+      "tags": [
+        "optyka kwantowa",
+        "centra azot-wakans",
+        "inżynieria kwantowa"
+      ]
+    },
+    {
+      "id": "0c79b8811363f3",
+      "category": "science",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+      "lang": "EN",
+      "source": "quantamagazine.org",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Zagadka ultraszybkich rotatorów: asteroidy przekraczające granice mechanicznej spójności",
+      "original_title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "summary": "Odkrycie grupy planetoid wirujących z prędkościami znacznie przewyższającymi teoretyczną barierę rozpadu odśrodkowego zmusza astrofizyków do rewizji modeli mechaniki ciał niebieskich. Obiekty te, tradycyjnie uważane za luźne skupiska gruzu utrzymywane jedynie przez grawitację, wykazują niespodziewaną kohezję wewnętrzną wynikającą z sił van der Waalsa i specyficznej mikrostruktury ziaren. Zjawisko to otwiera nowe pytania o fizykę materii ziarnistej w ekstremalnych warunkach mikrograwitacji i rotacji.",
+      "tags": [
+        "astrofizyka",
+        "materia ziarnista",
+        "mechanika nieba"
+      ]
+    },
+    {
+      "id": "9d73ea33551d4b",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
+      "image": "",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "web_discovery",
+      "date": "2026-12-22",
+      "title": "Biofizyka transportu cukrów we floemie jako klucz do wydajności i odporności roślin",
+      "original_title": "Sugar transport in plants is key to crop yields and plant protection",
+      "summary": "Międzynarodowy zespół badawczy opublikował w „Nature Plants” syntezę mechanizmów kontrolujących przepływ asymilatów w tkankach przewodzących roślin, wskazując na nadrzędną rolę kanałów jonowych. Modyfikacje ekspresji genów kanałów potasowych w wiązkach naczyniowych pozwalają na radykalne zwiększenie efektywności translokacji sacharozy oraz jednoczesne podniesienie tolerancji na deficyt wody. Praca podkreśla, jak precyzyjna regulacja elektrochemiczna na poziomie komórek sitowych dyktuje makroskopową architekturę i odporność całego organizmu roślinnego.",
+      "tags": [
+        "fizjologia roślin",
+        "transport floemowy",
+        "kanały jonowe"
+      ]
+    },
+    {
+      "id": "cd5a860d97dd7d",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-simple-neural-ants-zigzag-monkeys.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-neural-ring-to-rule.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Pierścieniowe atraktory neuronowe: uniwersalny mechanizm nawigacji od mrówek po naczelne",
+      "original_title": "A simple neural ring model could explain why ants zigzag and monkeys make sudden turns",
+      "summary": "Badacze opracowali uproszczony model obwodów neuronowych o topologii pierścienia, który matematycznie odwzorowuje strategie podejmowania decyzji przestrzennych u ewolucyjnie odległych taksonów. Układ ten wyjaśnia, w jaki sposób dynamiczne sprzężenia hamujące generują zarówno chaotyczne trajektorie eksploracji otoczenia, jak i nagłe korekty kursu podczas nawigacji do celu. Wyniki dowodzą, że złożone zachowania kognitywne mogą wyłaniać się z prostych, uniwersalnych zasad nieliniowej dynamiki sieci neuronowych.",
+      "tags": [
+        "biologia obliczeniowa",
+        "atraktory neuronowe",
+        "kognitywistyka"
+      ]
+    },
+    {
+      "id": "71002d68f09e44",
+      "category": "science",
+      "url": "https://www.botany.one/could-a-tiny-liverwort-transform-the-future-of-textile-dyes/",
+      "image": "https://storage.ghost.io/c/2e/eb/2eeb2fa9-78ad-4718-9c6b-8b5b05545bf6/content/images/2026/12/compressed-1_1-q95-1796477281838.jpg",
+      "lang": "EN",
+      "source": "botany.one",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Fitochemia wątrobowców: inżynieria szlaków metabolicznych bazalnych roślin lądowych",
+      "original_title": "Could a Tiny Liverwort Transform the Future of Textile Dyes?",
+      "summary": "Artykuł omawia badania nad modyfikacją biosyntezy unikalnych barwników u wątrobowców – prastarej linii roślin charakteryzującej się specyficznym metabolizmem wtórnym. Przekierowanie enzymatycznych szlaków komórkowych u tych organizmów rzuca nowe światło na ewolucyjną plastyczność aparatów syntezy polifenoli i innych metabolitów ochronnych. Badania te stanowią most między ekologiczną biochemią wczesnych roślin lądowych a zrównoważoną biosyntezą zaawansowanych związków organicznych.",
+      "tags": [
+        "fitochemia",
+        "wątrobowce",
+        "metabolity wtórne"
+      ]
+    },
+    {
+      "id": "35d77960e21161",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/the-best-movie-posters-of-2026",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11723/cache-11723-1797344538/images-w1280.jpg",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Sztuka afisza filmowego w epoce syntetycznych obrazów: Najlepsze plakaty 2026 roku",
+      "original_title": "The Best Movie Posters of 2026",
+      "summary": "Autorskie podsumowanie MUBI Notebook analizujące najciekawsze plakaty filmowe roku pod kątem dyscypliny typograficznej, kompozycji i wizualnej prowokacji. Esej wkracza w gorącą debatę wokół ekspansji generatywnej sztucznej inteligencji w projektowaniu graficznym i przeciwstawia jej bezkompromisowe rzemiosło projektantów. To wnikliwy wgląd w materialną tożsamość kina artystycznego, w której plakat pozostaje autonomicznym dziełem sztuki wizualnej.",
+      "tags": [
+        "plakat filmowy",
+        "estetyka wizualna",
+        "MUBI Notebook"
+      ]
+    },
+    {
+      "id": "b4d3b31cbd8446",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/mubi-podcast-truth-vs-putin-julia-loktev-s-my-undesirable-friends",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11725/cache-11725-1797433059/images-w1280.jpg",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-22",
+      "title": "Kino pod presją totalitaryzmu: Julia Loktev o dokumencie „My Undesirable Friends”",
+      "original_title": "MUBI Podcast | Truth vs. Putin: Julia Loktev’s “My Undesirable Friends”",
+      "summary": "Odcinek podcastu MUBI skupiony wokół nowego dokumentu Julii Loktev, rejestrującego w czasie rzeczywistym losy niezależnych twórców i dziennikarzy w obliczu represji państwowych. Reżyserka analizuje formalne oraz etyczne wyzwania realizowania radykalnego kina faktu w warunkach permanentnej inwigilacji i emigracji. Rozmowa otwiera szerszy cykl poświęcony twórcom, którzy wbrew brutalnej opresji politycznej nie ugięli się przed cenzurą formy i przekazu.",
+      "tags": [
+        "film dokumentalny",
+        "kino autorskie",
+        "MUBI"
+      ]
+    },
     {
       "id": "df626a80a0a174",
       "category": "art",
@@ -4122,384 +4500,6 @@
         "efekt Casimira",
         "próżnia kwantowa",
         "model Drudego"
-      ]
-    },
-    {
-      "id": "5e863bab2f93d4",
-      "category": "science",
-      "url": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
-      "lang": "EN",
-      "source": "phys.org",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Kwantowe obrazowanie fantomowe: mikroskopia elektronowa bez bezpośredniego kontaktu cząstek",
-      "original_title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
-      "summary": "Fizycy z TU Wien zrealizowali eksperyment mikroskopii elektronowej, w którym obraz obiektu jest rejestrowany przez elektrony niemające z nim bezpośredniego kontaktu fizycznego. Wykorzystanie zjawiska splątania kwantowego pozwala na bezinwazyjną analizę próbek niezwykle wrażliwych na uszkodzenia radiacyjne. Wynik ten przesuwa granice nielokalnych pomiarów kwantowych z optyki do wiązek cząstek obdarzonych masą.",
-      "tags": [
-        "splątanie kwantowe",
-        "obrazowanie fantomowe",
-        "mikroskopia kwantowa"
-      ]
-    },
-    {
-      "id": "48f699a4c7bd8d",
-      "category": "film",
-      "url": "https://mubi.com/en/notebook/posts/in-praise-of-imperfection-lav-diaz-on-let-us-through-dear-ancestors",
-      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11693/cache-11693-1794348216/images-w1280.jpg",
-      "lang": "EN",
-      "source": "mubi.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Pochwała niedoskonałości: Lav Diaz o filmie „Let Us Through, Dear Ancestors”",
-      "original_title": "In Praise of Imperfection: Lav Diaz on “Let Us Through, Dear Ancestors”",
-      "summary": "Tekst analizuje najnowszy film filipińskiego mistrza slow cinema Lava Diaza w kontekście jego wieloletniej filmowej genealogii przemocy kolonialnej. Twórca omawia formalne pęknięcia w swojej estetyce – odejście od charakterystycznej czerni i bieli oraz eksperymenty z czasem trwania. To wnikliwy wgląd w warsztat radykalnego reżysera redefiniującego granice kina kontemplacyjnego.",
-      "tags": [
-        "Lav Diaz",
-        "slow cinema",
-        "kino autorskie"
-      ]
-    },
-    {
-      "id": "530a943b516c5c",
-      "category": "film",
-      "url": "https://pelnasala.pl/wszystko-na-sprzedaz-wajda-re-wizje/",
-      "image": "https://pelnasala.pl/wp-content/uploads/2026/12/wszystko-na-sprzedaz.jpg",
-      "lang": "PL",
-      "source": "pelnasala.pl",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Kronika nieobecności: dekonstrukcja mitu we „Wszystko na sprzedaż”",
-      "original_title": "Kronika nieobecności – o „Wszystko na sprzedaż” – WAJDA: re-wizje",
-      "summary": "Esej bada przełomowe, autotematyczne dzieło Andrzeja Wajdy jako bezkompromisowy rozrachunek ze śmiercią Zbyszka Cybulskiego i kryzysem klasycznej narracji filmowej. Autor wskazuje na głębokie związki filmu z malarstwem Andrzeja Wróblewskiego oraz narodzinami modernistycznej pustki w polskim kinie lat 60. To studium żałoby przekutej w bezlitosną analizę mechanizmów filmowej iluzji.",
-      "tags": [
-        "modernizm filmowy",
-        "kino polskie",
-        "autotematyzm"
-      ]
-    },
-    {
-      "id": "48f0a2095a6945",
-      "category": "film",
-      "url": "https://pelnasala.pl/kto-otrzyma-wielka-sale-podsumowanie-20-festiwalu-piec-smakow-wg-gridu-pelnej-sali/",
-      "image": "https://pelnasala.pl/wp-content/uploads/2026/09/PS2026-1200x660-1.png",
-      "lang": "PL",
-      "source": "pelnasala.pl",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Kino Azji poza schematem: podsumowanie 20. Festiwalu Pięć Smaków",
-      "original_title": "Kto otrzyma Wielką Salę? – podsumowanie 20. festiwalu Pięć Smaków wg gridu Pełnej Sali",
-      "summary": "Zestawienie krytyczne podsumowujące najważniejsze odkrycia jubileuszowej edycji warszawskiego festiwalu kina azjatyckiego. Wyróżnienie dzieł reżyserów takich jak SABU, Zhang Lü oraz przypomnienie monumentalnej, kontemplacyjnej klasyki „Eureka” Shinjiego Aoyamy podkreśla aktualność kina poszukującego z tego regionu. Tekst stanowi rzetelny przewodnik po niszowych narracjach Dalekiego Wschodu.",
-      "tags": [
-        "kino azjatyckie",
-        "Shinji Aoyama",
-        "festiwale filmowe"
-      ]
-    },
-    {
-      "id": "1a7731fd234be3",
-      "category": "film",
-      "url": "https://mubi.com/en/notebook/posts/a-ringmaster-a-psychiatrist-a-referee-robert-aldrich-at-the-viennale",
-      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11716/cache-11716-1796759580/images-w1280.jpg",
-      "lang": "EN",
-      "source": "mubi.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Moralna szarość i filmowy brutalizm: Robert Aldrich na Viennale",
-      "original_title": "A Ringmaster, a Psychiatrist, & a Referee: Robert Aldrich at the Viennale",
-      "summary": "Esej poświęcony retrospektywie Roberta Aldricha na wiedeńskim festiwalu, skupiający się na jego bezkompromisowych, dusznych obrazach z lat 70., w tym filmie „Hustle”. Autor analizuje specyficzny, chropowaty styl reżysera, dekonstruujący amerykańskie mity za pomocą gęstej atmosfery i antybohaterów. To znakomite spojrzenie na kino autorskie funkcjonujące na obrzeżach konwencji gatunkowych.",
-      "tags": [
-        "Viennale",
-        "esej filmowy",
-        "kino autorskie"
-      ]
-    },
-    {
-      "id": "8c508c650b05bc",
-      "category": "film",
-      "url": "https://www.artsy.net/news",
-      "image": "",
-      "lang": "EN",
-      "source": "artsy.net",
-      "origin": "web_discovery",
-      "date": "2026-12-16",
-      "title": "Dziedzictwo Dream House: odejście La Monte Younga i akustyka przestrzeni",
-      "original_title": "News | Artsy",
-      "summary": "Wiadomość podsumowuje śmierć pioniera minimalizmu i muzyki dronowej La Monte Younga, przypominając radykalną koncepcję instalacji „Dream House”. Projekt ten łączył wielokanałowe fale sinusoidalne i światło, redefiniując fizyczne doświadczenie dźwięku w czasie i przestrzeni. Dzieło to pozostaje kluczową inspiracją dla współczesnych kompozytorów filmowych operujących radykalną mikrotonowością i rezonansem.",
-      "tags": [
-        "La Monte Young",
-        "akustyka przestrzeni",
-        "awangarda dźwiękowa"
-      ]
-    },
-    {
-      "id": "19a70b2443a47f",
-      "category": "art",
-      "url": "https://secession.at/podcast_bernhard_leitner_jeanette_pacher_en",
-      "image": "https://secession.at/en/items/frontend/img/Scession_OGImage_1500x1000.jpeg",
-      "lang": "EN",
-      "source": "secession.at",
-      "origin": "web_discovery",
-      "date": "2026-12-15",
-      "title": "Architektura dźwięku i fizyczność fali: Bernhard Leitner w Secession Podcast",
-      "original_title": "Secession - Secession Podcast Artists: Bernhard Leitner in conversation with Jeanette Pacher",
-      "summary": "Rozmowa Jeanette Pacher z Bernhardem Leitnerem, pionierem sound artu i rzeźby akustycznej, eksplorująca przestrzenny wymiar dźwięku traktowanego jako namacalny budulec. Artysta omawia relację między ludzkim ciałem a ruchem fal akustycznych rozchodzących się w zdefiniowanej architekturze. To kluczowy dokument przybliżający metodologię twórcy, który jako jeden z pierwszych powiązał fizykę fal ze strukturą przestrzenną.",
-      "tags": [
-        "sound art",
-        "architektura dźwięku",
-        "Bernhard Leitner"
-      ]
-    },
-    {
-      "id": "2a2f05994633ae",
-      "category": "art",
-      "url": "https://ars.electronica.art/aeblog/en/2026/11/17/heidi-grundmann-18-juli-1938-27-oktober-2026/",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "Heidi Grundmann: Dziedzictwo pionierki radio artu i przestrzeni falowej",
-      "original_title": "Heidi Grundmann (18. Juli 1938 – 27. Oktober 2026)",
-      "summary": "Esej pożegnalny poświęcony Heidi Grundmann, legendarnej kuratorce i inicjatorce pasma „Kunstradio – Radiokunst” w austriackim radiu Ö1. Tekst przybliża jej fundamentalny wkład w rozumienie eteru i transmisji radiowej jako żywego medium rzeźbiarskiego oraz przestrzeni interaktywnej sztuki dźwięku. Grundmann wywarła trwały wpływ na środowisko Ars Electronica, otwierając drogę do telematycznych i akustycznych eksperymentów w sztuce mediów.",
-      "tags": [
-        "radio art",
-        "Kunstradio",
-        "Ars Electronica"
-      ]
-    },
-    {
-      "id": "635c2577472864",
-      "category": "art",
-      "url": "https://magazynszum.pl/godzina-szumu-180-daniel-muzyczuk-wilhelm-sasnal-natalia-slabon/",
-      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/wilhelm-sasnal-krowa-swinia-len-2-1440x885.jpg",
-      "lang": "PL",
-      "source": "magazynszum.pl",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "Ciągłość powidoków: Daniel Muzyczuk i Wilhelm Sasnal o „Teorii widzenia” Strzemińskiego",
-      "original_title": "Godzina Szumu #180 Daniel Muzyczuk, Wilhelm Sasnal, Natalia Słaboń",
-      "summary": "Dyskusja wokół czteroodcinkowego projektu filmowego reinterpretującego kanoniczny traktat Władysława Strzemińskiego o ewolucji percepcji wzrokowej. Kurator Daniel Muzyczuk oraz artyści Wilhelm Sasnal i Natalia Słaboń analizują fizjologiczne oraz optyczne mechanizmy powstawania obrazu i powidoku. Rozmowa stanowi głęboki namysł nad dematerializacją widzenia, optyką i materialnością medium filmowego we współczesnym rygorze formalnym.",
-      "tags": [
-        "teoria widzenia",
-        "optyka i percepcja",
-        "powidoki"
-      ]
-    },
-    {
-      "id": "f785b31eba1b3d",
-      "category": "art",
-      "url": "https://we-make-money-not-art.com/rixc-climate-imagination-multispecies-conviviality/",
-      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/11/0Brakfesten-invigning-16.jpg",
-      "lang": "EN",
-      "source": "we-make-money-not-art.com",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "RIXC: Międzygatunkowe współistnienie i sensoryczne ekologie w sztuce nowych mediów",
-      "original_title": "RIXC. Climate Imagination: multispecies conviviality",
-      "summary": "Relacja z festiwalu RIXC w Rydze, skupiona wokół wyobraźni klimatycznej oraz relacji człowieka z nieludzkimi formami życia w dobie transformacji biosfery. Prezentowane projekty łączą bio-art, fitosensorykę i zaawansowane czujniki środowiskowe w celu zmysłowego odczytania procesów ekosystemowych. Przegląd ukazuje rygorystyczne formalnie instalacje oparte na badaniach terenowych, bioelektryczności i posthumanistycznym dialogu z materią organiczną.",
-      "tags": [
-        "bio-art",
-        "ekologia dźwiękowa",
-        "festiwal RIXC"
-      ]
-    },
-    {
-      "id": "7a4d09f613993f",
-      "category": "art",
-      "url": "https://ars.electronica.art/aeblog/en/2026/12/03/cutting-edge-from-object-to-subject/",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "Od przedmiotu do podmiotu: Ryota Kuwakubo i animistyczna sprawczość w sztuce mediów",
-      "original_title": "Cutting Edge: From Object to Subject",
-      "summary": "Esej analizuje instalację „Nicodama” Ryoty Kuwakubo w kontekście obdarzania obiektów technologicznych podmiotowością i afektem. Tekst śledzi granicę, w której mechaniczny układ przestaje być biernym artefaktem, a staje się autonomicznym aktorem w przestrzeni instalacji immersyjnej. To wnikliwy esej łączący tradycję technologii kinetycznej z filozofią relacji człowiek–maszyna, stale obecną w dyskursie Ars Electronica.",
-      "tags": [
-        "sztuka kinetyczna",
-        "sztuka mediów",
-        "Ars Electronica"
-      ]
-    },
-    {
-      "id": "36ab2f1656ae6f",
-      "category": "music",
-      "url": "https://electrocd.com/fr/album/6828-roxanne-turcotte-sillages",
-      "image": "https://res.electrocd.com/image.php/couv/i/imed_26202.jpg?width=n12&def=couverture_par_defaut",
-      "lang": "FR",
-      "source": "electrocd.com",
-      "origin": "web_discovery",
-      "date": "2026-12-15",
-      "title": "Roxanne Turcotte: Sillages — elektroakustyczne wykopaliska dźwiękowe w empreintes DIGITALes",
-      "original_title": "Sillages — Roxanne Turcotte — empreintes DIGITALes — electrocd — La boutique électroacoustique",
-      "summary": "Autorski album kanadyjskiej kompozytorki wydany przez czołową oficynę akusmatyki empreintes DIGITALes, badający dialektykę między materią organiczną a cyfrowym przetworzeniem. Utwory łączą preparowane instrumentarium dęte (w tym procesor Sampo i flety etniczne) ze skomplikowanymi fakturami studyjnymi i nagraniami konkretnymi. Płyta traktuje dźwięki niczym archeologiczne artefakty, oferując głębokie, rygorystyczne formalnie słuchowisko akusmatyczne.",
-      "tags": [
-        "akusmatyka",
-        "empreintes DIGITALes",
-        "elektroakustyka"
-      ]
-    },
-    {
-      "id": "a73c814e31d6a7",
-      "category": "music",
-      "url": "https://acloserlisten.com/2026/12/15/acl-2026-top-ten-field-recording-soundscape/",
-      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/yoichi.jpg?fit=1200%2C1200&ssl=1",
-      "lang": "EN",
-      "source": "acloserlisten.com",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "A Closer Listen: Dziesięć najważniejszych albumów field recordingu i pejzażu dźwiękowego",
-      "original_title": "ACL 2026 ~ Top Ten Field Recording & Soundscape",
-      "summary": "Kuratorkie podsumowanie roku prezentujące najbardziej poruszające wydawnictwa z zakresu nagrań terenowych i audialnej ekologii. Wyselekcjonowane dzieła dokumentują zarówno zanikające biotopy naturalne i bioakustykę fauny, jak i zantropogenizowane środowiska podziemnej infrastruktury. Zestawienie stanowi bezcenny przewodnik po sztuce głębokiego słuchania oraz współczesnych relacjach między akustyką Ziemi a zmianami klimatycznymi.",
-      "tags": [
-        "field recording",
-        "soundscape",
-        "bioakustyka"
-      ]
-    },
-    {
-      "id": "9f7c19da7ff8c2",
-      "category": "music",
-      "url": "https://acloserlisten.com/2026/12/12/acl-2026-top-ten-drone/",
-      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/cb.jpg?fit=1200%2C1200&ssl=1",
-      "lang": "EN",
-      "source": "acloserlisten.com",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "A Closer Listen: Najwybitniejsze wydawnictwa muzyki dronowej roku",
-      "original_title": "ACL 2026 ~ Top Ten Drone",
-      "summary": "Przegląd dziesięciu bezkompromisowych pozycji z kręgu minimalistycznego i mrocznego drone'u, operujących rezonansem, gęstym sub-basem oraz ewolucją barwy. Zgromadzone albumy wykorzystują powolne procesy spektralne i akustyczne sprzężenia do budowania hipnotycznych, monolitycznych ścian dźwięku o wyraźnym ciężarze egzystencjalnym. Doskonały punkt odniesienia dla miłośników ciemnej materii dźwiękowej spod znaku Subtext czy Room40.",
-      "tags": [
-        "drone",
-        "dark ambient",
-        "sub-bas"
-      ]
-    },
-    {
-      "id": "9abd923be78c6d",
-      "category": "music",
-      "url": "https://acloserlisten.com/2026/12/14/acl-2026-top-ten-experimental/",
-      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/urn.jpg?fit=1200%2C1200&ssl=1",
-      "lang": "EN",
-      "source": "acloserlisten.com",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "A Closer Listen: Dziesięć przełomowych płyt muzyki eksperymentalnej",
-      "original_title": "ACL 2026 ~ Top Ten Experimental",
-      "summary": "Wyselekcjonowana lista najbardziej intrygujących wydawnictw poszukujących, odrzucających utarte konwencje formalne na rzecz radykalnej dźwiękowej eksploracji. Prezentowani artyści redefiniują pojęcie kompozycji i improwizacji, wykorzystując preparowane instrumenty, elektroakustyczny montaż oraz surowy minimalizm. Przegląd oferuje wybitną panoramę zjawisk wykraczających poza granice akademickiej awangardy i muzyki improwizowanej.",
-      "tags": [
-        "muzyka eksperymentalna",
-        "awangarda",
-        "improwizacja"
-      ]
-    },
-    {
-      "id": "58621312a2c41d",
-      "category": "music",
-      "url": "https://headphonecommute.com/2026/11/21/arovane-electroacoustic-mix/",
-      "image": "https://headphonecommute.com/app/uploads/2026/11/img-6424.jpeg",
-      "lang": "EN",
-      "source": "headphonecommute.com",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "Arovane: Elektroakustyczna podróż w architekturę dźwięku",
-      "original_title": "Arovane – Electroacoustic",
-      "summary": "Kuratorska kompilacja przygotowana przez Uwe Zahna (Arovane) dla Headphone Commute, skupiająca się na kontemplacyjnych strukturach muzyki elektroakustycznej. Zestawione kompozycje badają mikrostruktury timbru, rezonanse przestrzenne oraz granice między syntezą modularną a żywym instrumentarium akustycznym. To fascynujący wgląd w estetyczne terytoria artysty zawieszonego między rygorystycznym IDM a kameralną muzyką poszukującą.",
-      "tags": [
-        "Arovane",
-        "elektroakustyka",
-        "kameralna elektronika"
-      ]
-    },
-    {
-      "id": "f794b04cd06994",
-      "category": "science",
-      "url": "https://phys.org/news/2026-12-year-theory-metals.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-experiment-challen.jpg",
-      "lang": "EN",
-      "source": "phys.org",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "Rozwiązanie zagadki Casimira: rewizja 125-letniej teorii odbicia światła",
-      "original_title": "New experiment challenges 125-year-old theory of how light reflects off metals",
-      "summary": "Eksperyment zespołu Umara Mohideena opublikowany w Physical Review A dowodzi, że klasyczne formuły opisujące odbicie światła od metali zawodzą w specyficznych warunkach granicznych. Odkrycie to dostarcza długo poszukiwanego wyjaśnienia tzw. zagadki Casimira, czyli rozbieżności między pomiarami kwantowych sił próżni a przewidywaniami teoretycznymi. Praca koryguje fundamentalne rozumienie fluktuacji elektrodynamicznych w skali submikronowej i ma bezpośrednie implikacje dla mikroukładów optomechanicznych.",
-      "tags": [
-        "efekt Casimira",
-        "fluktuacje próżni",
-        "elektrodynamika kwantowa"
-      ]
-    },
-    {
-      "id": "6045ca93055917",
-      "category": "science",
-      "url": "https://arxiv.org/html/2607.15132v4",
-      "image": "",
-      "lang": "EN",
-      "source": "arxiv.org",
-      "origin": "web_discovery",
-      "date": "2026-12-15",
-      "title": "Blizny kwantowe i orbity periodyczne w całkowalnych łańcuchach spinowych",
-      "original_title": "Periodic orbits and quantum many-body scars in integrable spin chains",
-      "summary": "Praca analizuje zjawisko wielociałowych blizn kwantowych (quantum scars), które stanowią fundamentalny wyłom w ergodyczności i hipotezie termalizacji stanów własnych (ETH). Autorzy łączą powstawanie nienakładających się, periodycznych orbit ze ścisłymi konstrukcjami algebraicznymi w układach całkowalnych. Badanie rzuca nowe światło na mechanizmy długotrwałego zachowywania koherencji i pamięci o stanie początkowym w silnie skorelowanych układach kwantowych.",
-      "tags": [
-        "blizny kwantowe",
-        "chaos kwantowy",
-        "termalizacja"
-      ]
-    },
-    {
-      "id": "0f8e521d36d885",
-      "category": "science",
-      "url": "https://arxiv.org/html/2611.10615",
-      "image": "",
-      "lang": "EN",
-      "source": "arxiv.org",
-      "origin": "web_discovery",
-      "date": "2026-12-15",
-      "title": "Granice symulacji kwantowego przełącznika i nieokreślonego porządku przyczynowego",
-      "original_title": "Simulating the quantum switch and Stinespring dilation with quantum circuits is too inefficient to be possible",
-      "summary": "Artykuł bada kwantowy przełącznik (quantum switch) – superpozycję alternatywnych sekwencji zdarzeń generującą nieokreślony porządek przyczynowy (indefinite causal order). Autorzy wykazują fundamentalne ograniczenia złożonościowe i niemożność efektywnej symulacji tego procesu za pomocą standardowych obwodów kwantowych o ustalonym kierunku czasu. Wyniki te precyzują ontologiczne i obliczeniowe różnice między procesami o sztywnym i dynamicznym reżimie czasoprzestrzennym.",
-      "tags": [
-        "nieokreślony porządek przyczynowy",
-        "kwantowy przełącznik",
-        "retrokauzalność"
-      ]
-    },
-    {
-      "id": "11d6aa6853fb38",
-      "category": "science",
-      "url": "https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.71808",
-      "image": "",
-      "lang": "EN",
-      "source": "nph.onlinelibrary.wiley.com",
-      "origin": "web_discovery",
-      "date": "2026-12-15",
-      "title": "Brakujący strumień: podziemna alokacja węgla i ekonomia mikoryzowa",
-      "original_title": "The missing flux: reconciling ecosystem carbon budgets through belowground allocation - Tumber‐Dávila - New Phytologist - Wiley Online Library",
-      "summary": "Praca przeglądowa z New Phytologist rekonceptualizuje dynamikę przepływu węgla asymilowanego przez rośliny do strefy ryzosfery i sieci mikoryzowych. Autorzy syntetyzują procesy podziemnej alokacji, wskazując na kluczową rolę wysięków korzeniowych oraz symbiotycznej wymiany mineralnej w długoterminowej stabilizacji biogeochemicznej. Publikacja dostarcza rygorystycznego wglądu w podziemne sprzężenia decyzyjne między korzeniami a grzybnią w obliczu stresu środowiskowego.",
-      "tags": [
-        "sieci mikoryzowe",
-        "ryzosfera",
-        "New Phytologist"
-      ]
-    },
-    {
-      "id": "01724bd0bb0caa",
-      "category": "science",
-      "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chaotic-quantum-system.jpg",
-      "lang": "EN",
-      "source": "phys.org",
-      "origin": "rss_core",
-      "date": "2026-12-15",
-      "title": "Kwantowy chaos jako fundament ultrazegarów",
-      "original_title": "Chaotic quantum systems could make the most precise stopwatches",
-      "summary": "Badania nad wielociałowym chaosem kwantowym ujawniają, że szybkie rozpraszanie informacji (scrambling) może służyć do precyzyjnego odmierzania upływu czasu. Odpowiednio dobrany podukład wewnatrz chaotycznego układu wielu cząstek ewoluuje w sposób umożliwiający jednoznaczne rozróżnienie kolejnych momentów bez utraty koherencji pomiarowej. Wyniki te łączą mechanikę kwantową z termodynamiczną strzałką czasu i otwierają drogę ku nowej klasie kwantowych wzorców częstotliwości.",
-      "tags": [
-        "chaos kwantowy",
-        "natura czasu",
-        "scrambling"
       ]
     }
   ]
