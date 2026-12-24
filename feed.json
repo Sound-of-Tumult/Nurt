@@ -1,7 +1,313 @@
 {
-  "updated_at": "2026-12-23 21:58 UTC",
+  "updated_at": "2026-12-24 12:30 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "628be31f84a252",
+      "category": "art",
+      "url": "https://www.scadmoa.org/exhibitions/hysteresis",
+      "image": "",
+      "lang": "EN",
+      "source": "scadmoa.org",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Hysteresis – materia jako aktywny uczestnik zjawisk fizykochemicznych",
+      "original_title": "Hysteresis | SCAD Museum of Art",
+      "summary": "Wystawa bada sprawczość materii poza językiem, traktując ją jako autonomiczny podmiot ujawniający się poprzez optykę, dynamikę płynów i procesy mineralogiczne. Prezentowane instalacje kinetyczne oraz układy cieczowe operują autorskimi substancjami generującymi organiczne wzory i ruch bez udziału cyfrowych symulacji. To bezkompromisowa eksploracja procesów fizykochemicznych, wpisująca się w tradycję surowej materii i zjawisk falowych.",
+      "tags": [
+        "dynamika płynów",
+        "instalacja kinetyczna",
+        "fizykochemia sztuki"
+      ]
+    },
+    {
+      "id": "60b35f76a4c2a5",
+      "category": "art",
+      "url": "https://arts.columbia.edu/news/visual-arts-student-sasha-fishman-solo-show-below-grand-gallery",
+      "image": "",
+      "lang": "EN",
+      "source": "arts.columbia.edu",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Sasha Fishman: Implosion Paradigm Incoming – hydrauliczne biotopy z grzybni i bioplastiku",
+      "original_title": "Visual Arts Student Sasha Fishman in Solo Show at Below Grand Gallery | School of the Arts",
+      "summary": "Indywidualna wystawa Sashy Fishman w nowojorskiej Below Grand Gallery łączy laboratoryjne manipulacje biomateriałami z rzeźbą procesualną kierującą przepływem wody. Artystka wykorzystuje grzybnię lakownicy lśniącej (reishi) oraz wydzieliny śluzic przetwarzane na biotworzywa, badając napięcie między kruchą organicznością a syntetyczną odpornością. Ekspozycja rozwija nurt bio-artu poszukującego form wyrazu na styku mokrej i suchej inteligencji materii.",
+      "tags": [
+        "bio-art",
+        "grzybnia reishi",
+        "rzeźba hydrauliczna"
+      ]
+    },
+    {
+      "id": "d445587894391b",
+      "category": "art",
+      "url": "https://magazynszum.pl/ukryte-parametry-w-instytucie-polskim-w-dusseldorfie/",
+      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/verborgene-parameter-39-1440x960.jpg",
+      "lang": "PL",
+      "source": "magazynszum.pl",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "„Ukryte parametry” w Düsseldorfie – procesualność, systemy i biologia w polskiej sztuce",
+      "original_title": "„Ukryte parametry” w Instytucie Polskim w Düsseldorfie",
+      "summary": "Wystawa pod kuratelą Marty Lisok bada punkty styku surowej materii, systemów biologicznych i algorytmicznego rygoru w pracach takich twórców jak Iza Tarasewicz, duet Milczyńska / Bartkowski czy Paweł Szeibel. Prace skupiają się na niewidzialnych siłach, parametrach fizycznych i relacjach symbiotycznych kształtujących strukturę obiektów. Projekt znakomicie rezonuje z tradycją Arte Povera, zjawiskami biologicznymi oraz sztuką opartą na danych.",
+      "tags": [
+        "Iza Tarasewicz",
+        "sztuka procesualna",
+        "materia i technologia"
+      ]
+    },
+    {
+      "id": "648507fb3334e6",
+      "category": "art",
+      "url": "https://we-make-money-not-art.com/rixc-climate-imagination-pests-ugly-ai-and-zones-of-transition/",
+      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/11/5moche8a5deeacf_c.jpg",
+      "lang": "EN",
+      "source": "we-make-money-not-art.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "RIXC: Climate Imagination – strefy przejścia, hybrydy i ekologie krytyczne",
+      "original_title": "RIXC. Climate Imagination: pests, ugly AI and zones of transition",
+      "summary": "Kuratorki przegląd projektów z festiwalu RIXC w Rydze skupia się na morskich strefach granicznych i ekosystemach poddanych presji antropocenu. Artyści zestawiają tam badania terenowe, nieludzkie podmiotowości biotopów oraz narzędzia sztucznej inteligencji, analizując krajobrazy w stanie transformacji. To rzetelny wgląd w zaangażowany bio-art i ekologię mediów, odrzucający powierzchowne wizualizacje na rzecz głębokiej analizy środowiskowej.",
+      "tags": [
+        "RIXC",
+        "bio-art",
+        "ekologia mediów"
+      ]
+    },
+    {
+      "id": "0b9e02a7868314",
+      "category": "art",
+      "url": "https://derivative.ca/community-post/tutorial/organic-creature-touchdesigner-tutorial-37/75941",
+      "image": "https://derivative.ca/sites/default/files/styles/og_image/public/field/image/t37_Organic_Creature.jpg",
+      "lang": "EN",
+      "source": "derivative.ca",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Proceduralna morfologia form organicznych i symulacja cząstek w TouchDesignerze",
+      "original_title": "ORGANIC CREATURE - TOUCHDESIGNER TUTORIAL [37] | Derivative",
+      "summary": "Zaawansowany samouczek skupiony na generowaniu w czasie rzeczywistym autonomicznie dryfujących, organicznych bytów za pomocą operatorów TouchDesignera. Autor rozkłada na czynniki pierwsze dynamikę zniekształceń geometrii, integrację zawieszonych w przestrzeni cząstek pyłu oraz optyczny post-processing tworzący wrażenie gęstej atmosfery. To precyzyjne studium cyfrowej morfogenezy i rygoru proceduralnego w tworzeniu immersyjnych środowisk wizualnych.",
+      "tags": [
+        "TouchDesigner",
+        "sztuka generatywna",
+        "morfogeneza"
+      ]
+    },
+    {
+      "id": "8f7ca53410df13",
+      "category": "music",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026?ui_context=featured_editorial",
+      "image": "https://f4.bcbits.com/img/0049234776_171.jpg",
+      "lang": "EN",
+      "source": "daily.bandcamp.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Przegląd współczesnej klasyki: Jürg Frey, Wandelweiser i zjawiska psychoakustyczne",
+      "original_title": "The Best Contemporary Classical Music of 2026 | Bandcamp Daily",
+      "summary": "Zestawienie kluczowych wydawnictw muzyki współczesnej, na czele z kwintetem klarnetowym Jürga Freya wyrosłym z radykalnego redukcjonizmu kolektywu Wandelweiser. Omówiono również mikrotonalne i psychoakustyczne interakcje skrzypiec Marco Fusiego z elektroniką Chiyoko Szlavnics oraz minimalistyczne formy Eda Coopera. Publikacja stanowi precyzyjny przewodnik po nagraniach operujących ciszą, zredukowanym gestem i fizjologią ludzkiej percepcji słuchowej.",
+      "tags": [
+        "Wandelweiser",
+        "muzyka współczesna",
+        "psychoakustyka"
+      ]
+    },
+    {
+      "id": "c868b3de428bdf",
+      "category": "music",
+      "url": "https://thequietus.com/culture/books/lingua-ignota-shaman/",
+      "image": "",
+      "lang": "EN",
+      "source": "thequietus.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Szamańskie korzenie ekstremalnego performansu: przypadek Lingua Ignota",
+      "original_title": "Sounds from the Underground: a Shamanic Journey via the Music of Kristin Hayter",
+      "summary": "Esej i fragment książki Davida Bramwella analizujący archetyp szamana oraz rytuał transgresji w twórczości Kristin Hayter (Lingua Ignota). Autor bada, jak bezkompromisowa ekspresja wokalna, brzmieniowy rygor i soniczny terror stają się przestrzenią współczesnego katharsis oraz transformacji. Tekst dostarcza głębokiego wglądu w antropologiczne i ezoteryczne korzenie radykalnej awangardy dźwiękowej.",
+      "tags": [
+        "awangarda wokalna",
+        "rytuał",
+        "kultura alternatywna"
+      ]
+    },
+    {
+      "id": "2ccfdd8445d820",
+      "category": "music",
+      "url": "https://headphonecommute.com/2026/11/25/conversations-with-arovane/",
+      "image": "https://headphonecommute.com/app/uploads/2023/03/arovane.jpg.l.webp",
+      "lang": "EN",
+      "source": "headphonecommute.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Rozmowy z Arovanem: architektura brzmienia i ewolucja IDM",
+      "original_title": "Conversations with Arovane",
+      "summary": "Pogłębiony wywiad z Uwe Zahnem (Arovane), jedną z najbardziej wpływowych postaci niemieckiej sceny melodyjnego IDM i mikrotonalnego ambientu. Artysta przybliża swój warsztat kompozytorski, filozofię modulacji modularnej oraz dążenie do organicznej głębi w chłodnych, syntetycznych fakturach. To cenna lektura dokumentująca proces twórczy producenta zorientowanego na precyzję detalu akustycznego.",
+      "tags": [
+        "IDM",
+        "ambient",
+        "sound design"
+      ]
+    },
+    {
+      "id": "d3bd91e85af08e",
+      "category": "music",
+      "url": "https://headphonecommute.com/2026/10/04/interview-with-asc/",
+      "image": "https://headphonecommute.com/app/uploads/2026/10/asc-sync-start.webp.l.webp",
+      "lang": "EN",
+      "source": "headphonecommute.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "ASC i estetyka Grey Area: między ambientem a surowym pulsem",
+      "original_title": "Interview with ASC",
+      "summary": "Rozmowa z Jamesem Clementsem (ASC), twórcą i kluczowym przedstawicielem nurtu Grey Area, łączącego zredukowane tempo z głębokimi teksturami dronowymi. Producent omawia proces dekonstrukcji schematów rytmicznych na rzecz mrocznych, przestrzennych pejzaży nasyconych sub-basem. Wywiad stanowi wnikliwe studium kompozycyjne dla słuchaczy poszukujących powolnej, hipnotycznej i wyrafinowanej elektroniki.",
+      "tags": [
+        "grey area",
+        "ambient",
+        "sub-bas"
+      ]
+    },
+    {
+      "id": "ceab8479e8b0f8",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/exm-ceq",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/exm-ceq-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "exm – ceq: złożone spektrum abstrakcyjnej elektroniki i IDM",
+      "original_title": "exm :: ceq (Self Released)",
+      "summary": "Recenzja albumu projektu exm, eksplorującego zawiłe, mikroskopijne formy cyfrowego sound designu i abstrakcyjnej narracji sonicznej. Płyta łączy rygorystyczne glitchowe dekonstrukcje z przestrzennym, niemal kosmicznym prowadzeniem barwy syntetycznej. Pozycja obowiązkowa dla entuzjastów poszukującej elektroniki spod znaku wczesnego Autechre i katalogu wytwórni Raster czy Editions Mego.",
+      "tags": [
+        "IDM",
+        "sound design",
+        "elektronika eksperymentalna"
+      ]
+    },
+    {
+      "id": "7a2041f947d47e",
+      "category": "literature",
+      "url": "https://www.kmib.co.kr/en/article/20261217502010",
+      "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217502154.jpg",
+      "lang": "EN",
+      "source": "kmib.co.kr",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Bliższe spojrzenie na rośliny ujawnia ludzkie życie",
+      "original_title": "A Closer Look at Plants Reveals Human Life - The Kukmin Daily",
+      "summary": "Artykuł analizuje japońską książkę 'Shokubutsuko' (Kontemplując rośliny), rzucając wyzwanie antropocentrycznemu myśleniu o świecie. Autorka dowodzi, że rośliny wcale nie są nieruchome, a ludzkie egzystencja jest całkowicie zależna od flory. Tekst skłania do porzucenia arogancji gatunkowej na rzecz uważnej refleksji nad formą życia, bez której nie przetrwamy ani chwili.",
+      "tags": [
+        "humanistyka roślin",
+        "ekofizjologia",
+        "kontemplacja"
+      ]
+    },
+    {
+      "id": "110ef5bd6586c2",
+      "category": "literature",
+      "url": "https://www.themarginalian.org/2026/12/19/roots",
+      "image": "https://www.themarginalian.org/wp-content/uploads/2026/03/roots0.jpg?fit=1200%2C630&ssl=1",
+      "lang": "EN",
+      "source": "themarginalian.org",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Korzenie a sens życia",
+      "original_title": "Roots and the Meaning of Life – The Marginalian",
+      "summary": "Maria Popova powraca do pionierskich, stuletnich badań ekologa Johna Weavera nad systemami korzeniowymi roślin prerii. Tekst bada matematyczny język korzeni, fraktale i sekwencje Fibonacciego ukryte pod ziemią jako formę przetrwania. To głęboka, poetycka refleksja nad tym, jak życie zakorzenia się w fizycznej materii i substracie istnienia.",
+      "tags": [
+        "morfogeneza",
+        "ekologia korzeni",
+        "filozofia natury"
+      ]
+    },
+    {
+      "id": "feed325bdc14b9",
+      "category": "literature",
+      "url": "https://www.sup.org/books/literary-studies-and-literature/american-romanticism-and-evolutionary-idea/excerpt",
+      "image": "",
+      "lang": "EN",
+      "source": "sup.org",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Amerykański romantyzm a idea ewolucyjna",
+      "original_title": "American Romanticism and the Evolutionary Idea: Introduction | Stanford University Press",
+      "summary": "Fragment książki Stanford University Press bada fascynację Henry'ego Davida Thoreau botaniką oraz jej zbieżność z ideami Alexandra von Humboldta. Autor analizuje, jak Thoreau dostrzegał w zmienności form roślinnych zapowiedź nowego rodzaju historii naturalnej. Publikacja rzuca światło na korzenie ekologicznego myślenia i pre-darwinowską spekulację biologiczną.",
+      "tags": [
+        "Thoreau",
+        "historia naturalna",
+        "romantyzm"
+      ]
+    },
+    {
+      "id": "44a3f5b64c8fca",
+      "category": "literature",
+      "url": "https://www.researchgate.net/publication/419537103_Truths_Writtenon_the_Skins_of_Our_Fellow_Creatures_Poetic_Witness_in_Jewish_American_Poetry_as_an_Ethical_Strategy_Against_Animal_Exploitation",
+      "image": "",
+      "lang": "EN",
+      "source": "researchgate.net",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Poezja jako świadectwo etyczne przeciwko wyzyskowi",
+      "original_title": "(PDF) “Truths Written/on the Skins of Our Fellow Creatures”: Poetic Witness in Jewish American Poetry as an Ethical Strategy Against Animal Exploitation",
+      "summary": "Artykuł akademicki bada strategię amerykańskiej poezji ekokrytycznej, która przekształca czytelnika z biernego konsumenta w zaangażowanego świadka. Przez analizę wierszy m.in. Maxine Kumin autorki dowodzą, że liryka może bezpośrednio reprezentować świat pozaludzki i interweniować w relacje z naturą. Tekst wpisuje się w nurt biocentrycznej refleksji nad etyką literatury.",
+      "tags": [
+        "ekopoetyka",
+        "etyka biocentryczna",
+        "poezja współczesna"
+      ]
+    },
+    {
+      "id": "2188eb4bc02598",
+      "category": "literature",
+      "url": "https://literariness.org/2026/12/23/call-for-papers-literariness-journal-4",
+      "image": "",
+      "lang": "EN",
+      "source": "literariness.org",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Zaproszenie do nadsyłania tekstów: Humanistyka środowiskowa i posthumanizm",
+      "original_title": "Call for Papers Literariness Journal – Literary Theory and Criticism",
+      "summary": "Najnowszy call for papers czasopisma Literariness koncentruje się na studiach nad nieludzkimi podmiotowościami, ekologią afektu i kryzysie klimatycznym. Publikacja otwiera przestrzeń dla nowych, niszowych głosów w dziedzinie ekokrytyki i studiów nad przestrzenią. Stanowi cenny przegląd aktualnych nurtów teoretycznych w humanistyce postnaturalnej.",
+      "tags": [
+        "teoria literatury",
+        "posthumanizm",
+        "ekokrytyka"
+      ]
+    },
+    {
+      "id": "86427b2def69cb",
+      "category": "film",
+      "url": "https://hubemag.com/between-sound-and-silence-ryuichi-sakamotos-immersive-art-worlds",
+      "image": "https://hubemag.com/wp-content/uploads/2026/12/ryuichi-sakamoto-async-immersion-hamburger-bahnhof_xl.jpg",
+      "lang": "EN",
+      "source": "hubemag.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Pomiędzy dźwiękiem a ciszą: Imersyjne światy Ryuichiego Sakamoto i Apichatponga Weerasethakula",
+      "original_title": "Between sound and silence: Ryuichi Sakamoto’s immersive art worlds - hube magazine",
+      "summary": "Esej analizuje instalacje i projekty audiowizualne Ryuichiego Sakamoto, zrealizowane m.in. we współpracy z Apichatpongiem Weerasethakulem, Carstenem Nicolaiem oraz Shiro Takatanim. Przestrzenne środowiska dźwiękowe wyprowadzają słuchacza poza salę koncertową, przekształcając audiopoetykę w medytację nad pamięcią i czasem. Istotnym punktem refleksji jest obecność prac Weerasethakula (w tym filmu „Durmiente” z Tildą Swinton), badających stan uśpienia i kruche granice percepcji.",
+      "tags": [
+        "Ryuichi Sakamoto",
+        "Apichatpong Weerasethakul",
+        "sound art"
+      ]
+    },
+    {
+      "id": "41cdbff3d114bc",
+      "category": "film",
+      "url": "https://maktoobmedia.com/post?id=117183&slug=the-landscape-became-a-condition-that-determined-how-the-characters-lived-ridham-janve-on-making-hunters-moon",
+      "image": "https://maktoobmedia.com/og/8a2b0095543646290f1308807733135a51324358.jpg",
+      "lang": "EN",
+      "source": "maktoobmedia.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Krajobraz jako warunek ontologiczny: Ridham Janve o akustyce i ciszy w „Hunter’s Moon”",
+      "original_title": "Maktoob - “The landscape became a condition that determined how the characters lived”: Ridham Janve on making Hunter’s Moon",
+      "summary": "Rozmowa z reżyserem Ridhamem Janve poświęcona jest roli środowiska naturalnego oraz akustyki w budowaniu narracji jego filmu „Hunter’s Moon”. Twórca wyjaśnia, jak dźwięki pozakadrowe i audiosfera lasu konstytuują przestrzeń niedostępną wzrokowi, niosąc kluczowe dla utworu napięcie metafizyczne. Wywiad bada również fenomen ciszy jako kompozycyjnego podłoża oraz dekonstrukcję konwencjonalnego, idyllicznego postrzegania pejzażu dźwiękowego natury.",
+      "tags": [
+        "audiosfera",
+        "slow cinema",
+        "ekologia dźwięku"
+      ]
+    },
     {
       "id": "eef11dd70e171f",
       "category": "art",
@@ -4194,312 +4500,6 @@
         "archeologia mediów",
         "krytyka algorytmów",
         "teoria mediów"
-      ]
-    },
-    {
-      "id": "02d03f06e03bff",
-      "category": "art",
-      "url": "https://ars.electronica.art/aeblog/en/2026/11/23/cutting-edge-when-machines-step-out-of-line/",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Kiedy maszyny wyłamują się z szeregu: Estetyka błędu i sprawczość aparatów",
-      "original_title": "Cutting Edge: When Machines Step Out of Line",
-      "summary": "Esej podejmuje zjawisko maszyn i urządzeń codziennych, które poprzez niesubordynację i błędy operacyjne zyskują pozór własnej podmiotowości i woli. W nawiązaniu do wieloletnich tradycji Ars Electronica tekst bada, jak artyści wykorzystują usterki oraz nieposłuszeństwo technologiczne do podważania naszych oczekiwań wobec funkcjonalności systemów. To przenikliwa refleksja nad estetyką glitchu, granicami kontroli oraz relacją człowieka z autonomicznym aparatem.",
-      "tags": [
-        "Ars Electronica",
-        "glitch art",
-        "filozofia technologii"
-      ]
-    },
-    {
-      "id": "7dba9b04bb4e9d",
-      "category": "art",
-      "url": "https://ars.electronica.art/mediaservice/en/2026/12/10/esa-rome",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "web_discovery",
-      "date": "2026-12-16",
-      "title": "Ars Electronica Solutions i ESA: Telemetria satelitarna jako przestrzeń interaktywna",
-      "original_title": "Ars Electronica Solutions realizes two new ESA projects in Rome – Ars Electronica Mediaservice",
-      "summary": "Projekt zrealizowany we współpracy Ars Electronica Solutions z Europejską Agencją Kosmiczną w Rzymie materializuje obserwacje Ziemi w architektonicznych instalacjach site-specific. Wykorzystując autorskie technologie dotykowe i wielkoformatowe wizualizacje danych naukowych, ekspozycja rekonfiguruje surowy strumień danych telemetrycznych w doświadczenie zmysłowe. To przykład precyzyjnego dialogu sztuki mediów z nauką, daleki od powierzchownej dekoracyjności komercyjnych immersji.",
-      "tags": [
-        "Ars Electronica",
-        "sztuka generatywna",
-        "wizualizacja danych"
-      ]
-    },
-    {
-      "id": "49c4b6e605b482",
-      "category": "music",
-      "url": "https://cdm.link/remembering-la-monte-young/",
-      "image": "https://cdm.link/app/uploads/2026/12/La-Monte-Young-feature.jpg",
-      "lang": "EN",
-      "source": "cdm.link",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "W stronę nieskończonego tonu: Pożegnanie La Monte Younga",
-      "original_title": "Remembering La Monte Young – Drone, Repetition, and Inner Being",
-      "summary": "Wspomnienie zmarłego pioniera minimalizmu, mikroskopijnych fluktuacji i muzyki drone'owej, którego bezkompromisowa estetyka trwale przekształciła XX-wieczną awangardę. Tekst analizuje jego koncepcję nieskończonego rezonansu, intonacji czystej (just intonation) oraz głębokiej relacji między fizyką fali a percepcją czasu. To istotna lektura przypominająca o korzeniach radykalnego redukcjonizmu, kontemplacji dźwięku i fundamentalnych eksperymentów Theatre of Eternal Music.",
-      "tags": [
-        "drone music",
-        "awangarda",
-        "minimalizm"
-      ]
-    },
-    {
-      "id": "7143b69de6e3c0",
-      "category": "music",
-      "url": "https://daily.bandcamp.com/best-of-2026/the-best-ambient-music-of-2026",
-      "image": "https://f4.bcbits.com/img/0049139335_171.jpg",
-      "lang": "EN",
-      "source": "daily.bandcamp.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Przegląd najważniejszych płyt ambientowych według Bandcamp Daily",
-      "original_title": "The Best Ambient Music of 2026",
-      "summary": "Zestawienie kluczowych wydawnictw z kręgu eksperymentalnego ambientu, muzyki kontemplacyjnej i elektroakustyki, które wyróżniły się rygorem formalnym na scenie niezależnej. Selekcja odrzuca generyczną muzykę tła na rzecz wielowarstwowych kompozycji operujących preparowanym instrumentarium, mikrotonalnością i autonomiczną przestrzenią. Stanowi wartościowy przewodnik po niszowych oficynach i artystach rozwijających tradycję głębokiego słuchania.",
-      "tags": [
-        "ambient",
-        "muzyka eksperymentalna",
-        "soundscape"
-      ]
-    },
-    {
-      "id": "b1d538f88d60df",
-      "category": "music",
-      "url": "https://igloomag.com/reviews/ruaridh-law-territory-iii-highpoint-lowlife",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/ruaridh-law-territory-iii-feat.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Ruaridh Law: „Territory III” – spiralna dekonstrukcja miejsca i dźwięku",
-      "original_title": "Ruaridh Law :: Territory III (Highpoint Lowlife)",
-      "summary": "Recenzja konceptualnego albumu Ruaridha Lawa dla wytwórni Highpoint Lowlife, badającego psychogeografię oraz materialne ograniczenia nośnika winylowego. Artysta splata mikrostruktury dźwiękowe, surowe nagrania terenowe i gęste drony w geometrycznie zaciskającą się spiralę znaczeń. To wyrafinowany przykład współczesnej elektroakustyki, w której relacja między akustycznym genius loci a pamięcią dźwiękową gra pierwszoplanową rolę.",
-      "tags": [
-        "elektroakustyka",
-        "psychogeografia",
-        "sound art"
-      ]
-    },
-    {
-      "id": "d1eafe280f995b",
-      "category": "music",
-      "url": "https://cdm.link/dots-do-rhythms-with-pam/",
-      "image": "https://cdm.link/app/uploads/2026/12/workout-video.jpg",
-      "lang": "EN",
-      "source": "cdm.link",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Geometria pulsu: Rytmy euklidesowe i synteza modularna w wykonaniu Dots",
-      "original_title": "Unexpected joys of Euclidean rhythms and Pam’s Pro Workout, with Dots",
-      "summary": "Analiza warsztatu brytyjskiego duetu Dots, który dekonstruuje algorytmiczne właściwości rytmów euklidesowych za pomocą modułu Pamela’s Pro Workout. Artykuł prezentuje podejście do generowania nieliniowych struktur perkusyjnych, przesuwając ciężar z technologicznego fetyszyzmu sprzętu na matematyczną dyscyplinę kompozycji. To inspirujące studium formalne dla twórców poszukujących rygorystycznych, generatywnych polirytmii w muzyce elektronicznej.",
-      "tags": [
-        "synteza modularna",
-        "rytm euklidesowy",
-        "kompozycja algorytmiczna"
-      ]
-    },
-    {
-      "id": "c278470ec4d7ab",
-      "category": "music",
-      "url": "https://igloomag.com/reviews/john-cohen-one-space-between-murder-channel",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/john-cohen-one-space-between-feat.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "John Cohen: „One Space Between” – mikroskopowa elegancja downtempo i IDM",
-      "original_title": "John Cohen :: One Space Between EP (Murder Channel)",
-      "summary": "Omówienie minialbumu Johna Cohena wydanego nakładem oficyny Murder Channel, sytuującego się w przestrzeni intymnego, zniuansowanego brzmieniowo IDM. Materiał przywołuje precyzję formalną i melodyczną delikatność znaną z dokonań Susumu Yokoty czy duetu ISAN, unikając schematycznej powtarzalności. To wyważona propozycja kameralnej elektroniki, w której drobiazgowy mikromontaż harmonijnie współistnieje z organiczną fakturą dźwiękową.",
-      "tags": [
-        "IDM",
-        "kameralna elektronika",
-        "downtempo"
-      ]
-    },
-    {
-      "id": "165886e170cc73",
-      "category": "literature",
-      "url": "https://magazynwizje.pl/bartczak-cztery-wiersze-2/?utm_source=rss&utm_medium=rss&utm_campaign=bartczak-cztery-wiersze-2",
-      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/Bartczak_Lubaszko-scaled-e1714762845682.jpg",
-      "lang": "PL",
-      "source": "magazynwizje.pl",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Kacper Bartczak: Cztery wiersze",
-      "original_title": "Cztery wiersze",
-      "summary": "Zestaw czterech wierszy Kacpra Bartczaka, jednego z najciekawszych polskich poetów poszukujących i tłumaczy awangardowej poezji amerykańskiej. Teksty eksplorują somatyczną obecność, rozpadające się relacje i materię języka na styku pór roku oraz stanów chorobowych. Prezentacja stanowi znakomity przykład rygorystycznej dykcji poetyckiej łączącej intelektualny namysł z cielesną zmysłowością.",
-      "tags": [
-        "poezja polska",
-        "awangarda",
-        "somatyka"
-      ]
-    },
-    {
-      "id": "3e31885ccbdc29",
-      "category": "literature",
-      "url": "https://magazynwizje.pl/freudenthaler-sowinska-2024/?utm_source=rss&utm_medium=rss&utm_campaign=freudenthaler-sowinska-2024",
-      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/Freudenthaler_Kwiczor-768x512.png",
-      "lang": "PL",
-      "source": "magazynwizje.pl",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Verena Freudenthaler: Najgorętsze lato (przekład Agnieszka Sowińska)",
-      "original_title": "Najgorętsze lato",
-      "summary": "Przekład minimalistycznej prozy austriackiej pisarki Vereny Freudenthaler w tłumaczeniu Agnieszki Sowińskiej. Utwór bada doświadczenie granicznego upału, milczenia i alienacji jednostki w opresyjnym, przegrzanym pejzażu współczesności. Tekst wyróżnia się powściągliwością formalną, kontemplacyjnym rytmem i ekologicznym podskórnym niepokojem.",
-      "tags": [
-        "proza współczesna",
-        "przekład",
-        "klimat"
-      ]
-    },
-    {
-      "id": "6620a6a9f4f3ee",
-      "category": "literature",
-      "url": "https://malyformat.com/2026/11/negatywy-dominacji/",
-      "image": "https://malyformat.com/wp-content/uploads/2026/11/Stronk-744x837.png",
-      "lang": "PL",
-      "source": "malyformat.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Negatywy dominacji: Ziny i kultura niezależna w dobie polskiej transformacji",
-      "original_title": "Negatywy dominacji",
-      "summary": "Esej Rafała Stronka poświęcony wystawie druków niezależnych i zinów z lat polskiej transformacji ustrojowej w warszawskim Muzeum Karykatury. Autor analizuje marginalia debaty publicznej oraz podziemną poligrafię jako materialne świadectwo lęków i oporu wobec dominujących narracji społeczno-politycznych. To wnikliwe spojrzenie na materialność tekstu, estetykę kserografu i kontrkulturową samoorganizację.",
-      "tags": [
-        "esej krytyczny",
-        "ziny",
-        "kultura niezależna"
-      ]
-    },
-    {
-      "id": "2e703527009c7b",
-      "category": "literature",
-      "url": "https://magazynwizje.pl/bak-linia-zmiany-czasu/?utm_source=rss&utm_medium=rss&utm_campaign=bak-linia-zmiany-czasu",
-      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/BĄK_SZCZEPANIAK-e1714763253584.jpg",
-      "lang": "PL",
-      "source": "magazynwizje.pl",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Linia zmiany czasu: Poetyckie dekonstrukcje obrazu i pamięci",
-      "original_title": "Linia zmiany czasu",
-      "summary": "Zestaw poetycki eksplorujący cyfrową ziarnistość percepcji, manipulację kadrów i czasowość zapośredniczoną przez ekrany. Autor wierszy łączy poetykę usterki i podkradania pikseli z namysłem nad zanikającą definicją rzeczywistości w dobie wysokich rozdzielczości. To propozycja dla czytelników ceniących poezję eksperymentalną, która bada ontologiczny status obrazu.",
-      "tags": [
-        "poezja współczesna",
-        "obraz cyfrowy",
-        "percepcja"
-      ]
-    },
-    {
-      "id": "0e3c84d9aed28a",
-      "category": "literature",
-      "url": "https://magazynwizje.pl/mcclanahan-opowiadania/?utm_source=rss&utm_medium=rss&utm_campaign=mcclanahan-opowiadania",
-      "image": "https://magazynwizje.pl/wp-content/uploads/2024/05/Mcclanahan_Janczak-1500x1000.jpg",
-      "lang": "PL",
-      "source": "magazynwizje.pl",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Scott McClanahan: Dwa opowiadania o prowincjonalnym obłędzie",
-      "original_title": "Dwa opowiadania",
-      "summary": "Przekład krótkich form prozatorskich Scotta McClanahana, amerykańskiego mistrza brudnego realizmu i literackiego weird fiction z Appalachów. Opowiadania zderzają autoagresję, małomiasteczkową psychozę i konsumpcyjne rekwizyty z surową empatią narracyjną. To bezkompromisowa literatura transgresyjna, rozbijająca konwencjonalną strukturę autobiograficznego eseju.",
-      "tags": [
-        "proza amerykańska",
-        "weird fiction",
-        "przekład"
-      ]
-    },
-    {
-      "id": "e2410f7bf87a2c",
-      "category": "science",
-      "url": "https://arxiv.org/html/2603.12319v3",
-      "image": "",
-      "lang": "EN",
-      "source": "arxiv.org",
-      "origin": "web_discovery",
-      "date": "2026-12-16",
-      "title": "Kwantowe sygnatury topologii kosmicznej: jak reakcja próżni Casimira przenosi naruszenie izotropii",
-      "original_title": "Quantum Signatures of Cosmic Topology: How Casimir Backreaction Transmits Isotropy Violation",
-      "summary": "Praca bada wpływ fluktuacji kwantowej próżni i energii Casimira w przestrzeniach o nietrywialnej, zwartej topologii na ewolucję wczesnego Wszechświata. Pokazuje, jak selekcja modów pól kwantowych na zwartej rozmaitości bez brzegów generuje anizotropowe ciśnienie próżni, które trwale odciska się na geometrii czasoprzestrzeni. Artykuł łączy mechanikę kwantową z kosmologią relatywistyczną, wskazując potencjalną drogę do empirycznego testowania globalnego kształtu kosmosu.",
-      "tags": [
-        "efekt Casimira",
-        "topologia kosmiczna",
-        "próżnia kwantowa"
-      ]
-    },
-    {
-      "id": "ba8c8f2e862563",
-      "category": "science",
-      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
-      "lang": "EN",
-      "source": "quantamagazine.org",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Czego uczy nas paradoks mózgów Boltzmanna na krańcach termodynamicznego czasu?",
-      "original_title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-      "summary": "Esej analizuje słynny paradoks mechaniki statystycznej i kosmologii kwantowej, w którym chaotyczne fluktuacje próżni termicznej częściej generują pojedynczą, izolowaną świadomość niż cały uporządkowany Wszechświat. Autorzy wskazują, że absurdalność wniosku o mózgach Boltzmanna służy współczesnym fizykom jako rygorystyczne kryterium eliminacji wadliwych modeli inflacji kosmologicznej i rozpadu fałszywej próżni. Tekst stawia fundamentalne pytania o naturę strzałki czasu, fluktuacje kwantowe oraz granice opisu obserwatora w kosmologii.",
-      "tags": [
-        "mózgi Boltzmanna",
-        "strzałka czasu",
-        "kosmologia kwantowa"
-      ]
-    },
-    {
-      "id": "ad72b0f2bf3f55",
-      "category": "science",
-      "url": "https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/",
-      "image": "https://physicsworld.com/wp-content/uploads/2026/12/space-stars-nebula-157639696-istock-sololos.jpg",
-      "lang": "EN",
-      "source": "physicsworld.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Geneza pól magnetycznych we wszechświecie: sekwencyjna samoorganizacja plazmy",
-      "original_title": "Closing the gap in cosmic magnetogenesis",
-      "summary": "Badanie modeluje proces powstawania pierwszych pól magnetycznych z pierwotnie niezmagnetyzowanej, turbulentnej plazmy kosmicznej. Symulacje ujawniają, że elektrony i cięższe jony działają w precyzyjnie zsynchronizowanej kaskadzie nieliniowej, inicjując mikroskopijne zaburzenia, które następnie turbulencja potęguje do skali galaktycznej. Odkrycie rozwiązuje wieloletnią zagadkę kosmologii dotyczącą magnetyzmu materii ekstremalnej przed narodzinami pierwszych gwiazd.",
-      "tags": [
-        "magnetogeneza",
-        "plazma kosmiczna",
-        "astrofizyka ekstremalna"
-      ]
-    },
-    {
-      "id": "5a2a30b1430ee1",
-      "category": "science",
-      "url": "https://physicsworld.com/a/the-kondo-effect-how-an-impossible-prediction-reshaped-modern-physics/",
-      "image": "https://physicsworld.com/wp-content/uploads/2026/12/2026-12-shreshtha-part2-frontis-final.png",
-      "lang": "EN",
-      "source": "physicsworld.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Efekt Kondo: jak niemożliwa predykcja przedefiniowała pojęcie skali w fizyce",
-      "original_title": "The Kondo effect: how an impossible prediction reshaped modern physics",
-      "summary": "Artykuł przypomina historię teoretycznego przewrotu wywołanego przez równanie Juna Kondo, które ujawniło logarytmiczny wzrost oporu elektrycznego metali w skrajnie niskich temperaturach na skutek oddziaływania ze spinami magnetycznymi domieszek. Przełamanie pozornej osobliwości tego modelu utorowało drogę grupie renormalizacji i nowoczesnemu rozumieniu silnie skorelowanych układów elektronowych. To głęboka refleksja nad emergencją nowych praw fizyki na styku mechaniki kwantowej i fizyki materii skondensowanej.",
-      "tags": [
-        "efekt Kondo",
-        "materia skondensowana",
-        "grupa renormalizacji"
-      ]
-    },
-    {
-      "id": "d7505a5742a5ea",
-      "category": "science",
-      "url": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-clear-up-tw.jpg",
-      "lang": "EN",
-      "source": "phys.org",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Spiralna struktura światła: rozwikłanie natury orbitalnego momentu pędu fotonów",
-      "original_title": "Scientists clear up the twisted history of corkscrew light",
-      "summary": "Tekst rekonstruuje historię i współczesne implikacje odkrycia wiązek światła o helikalnym froncie falowym i orbitalnym momencie pędu (OAM). Tego rodzaju fale elektromagnetyczne niosą dyskretny moment pędu powiązany nie z polaryzacją spinową, lecz z przestrzenną topologią samej fali, co otwiera nowe ścieżki w mikromanipulacji materią i spektroskopii kwantowej. Opracowanie rzuca nowe światło na fundamentalną mechanikę falową i geometrię promieniowania elektromagnetycznego.",
-      "tags": [
-        "optyka nieliniowa",
-        "orbitalny moment pędu",
-        "fizyka fali"
       ]
     }
   ]
