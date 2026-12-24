@@ -1,7 +1,331 @@
 {
-  "updated_at": "2026-12-24 12:30 UTC",
+  "updated_at": "2026-12-24 22:05 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "9b56206886b9d8",
+      "category": "art",
+      "url": "https://ars.electronica.art/negotiatinghumanity/en/view/synthetic-spirits-39e38ddb450c81178441fe16eb8078e1",
+      "image": "https://ars.electronica.art/negotiatinghumanity/files/2026/08/m_synthetic-spirits-iloveyoucustomerakartsat_02.jpg",
+      "lang": "EN",
+      "source": "ars.electronica.art",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Synthetic Spirits: technologia jako rytuał i cyfrowy animizm w Ars Electronica",
+      "original_title": "Synthetic Spirits | Ars Electronica Festival 2026: Negotiating Humanity",
+      "summary": "Prezentowane w ramach Ars Electronica immersyjne instalacje VR eksplorują moment, w którym maszyny zaczynają przetwarzać ludzkie emocje, zapachy i ślady życia. Prace te zacierają granicę między bezduszną ekstrakcją danych a cyfrowym animizmem, przekształcając technologię w nowoczesne medium rytualne. To fascynujący głos w dyskusji o cyfrowej duchowości i nowych formach czułości wobec systemów sztucznej inteligencji.",
+      "tags": [
+        "sztuka mediów",
+        "VR",
+        "Ars Electronica"
+      ]
+    },
+    {
+      "id": "235c76267b1042",
+      "category": "art",
+      "url": "https://ars.electronica.art/aeblog/en/2026/11/26/das-feld/",
+      "image": "",
+      "lang": "EN",
+      "source": "ars.electronica.art",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Das Feld: partycypacyjna architektonika pamięci i przestrzeni od Ars Electronica Futurelab",
+      "original_title": "Das Feld",
+      "summary": "Ars Electronica Futurelab zapowiada monumentalną, partycypacyjną instalację architektoniczną w Monachium, która połączy wymiar przeszły z autonomiczną przyszłością miejsca. Projekt bada, w jaki sposób przestrzeń miejska może rezonować z historią dzięki subtelnym interwencjom fali światła i struktury. Jest to znakomity przykład materializacji pamięci za pomocą rygorystycznych środków formalnych i architektonicznych.",
+      "tags": [
+        "architektura",
+        "przestrzeń",
+        "Futurelab"
+      ]
+    },
+    {
+      "id": "02d03f06e03bff",
+      "category": "art",
+      "url": "https://ars.electronica.art/aeblog/en/2026/11/23/cutting-edge-when-machines-step-out-of-line/",
+      "image": "",
+      "lang": "EN",
+      "source": "ars.electronica.art",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Cutting Edge: gdy codzienne maszyny zyskują własną wolicję",
+      "original_title": "Cutting Edge: When Machines Step Out of Line",
+      "summary": "Eksperymentalny esej badawczy z kręgu Ars Electronica stawia pytanie o moment, w którym urządzenia technologiczne zaczynają działać wbrew algorytmicznym oczekiwaniom użytkowników. Autorka analizuje zaskakujące spotkania z autonomicznymi systemami, traktując glitch i błąd jako przejaw technologicznej autonomii. Tekst rezonuje z tradycją archeologii mediów i poszukiwaniem nowego języka dla nieludzkich agencji.",
+      "tags": [
+        "archeologia mediów",
+        "glitch",
+        "autonomia maszyn"
+      ]
+    },
+    {
+      "id": "bf14a975ab6373",
+      "category": "art",
+      "url": "https://www.uni-weimar.de/de/universitaet/fakultaeten/kunst-und-gestaltung/professuren/interface-design/talks-lectures",
+      "image": "",
+      "lang": "DE",
+      "source": "uni-weimar.de",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Wykłady z dziedziny Interface Design: fizyka fali, światło i generatywna architektura",
+      "original_title": "Bauhaus-Universität Weimar: Talks + Lectures",
+      "summary": "Seria wykładów na Uniwersytecie Bauhaus w Weimarze dotyka fundamentów percepcji, fizyki fali oraz powiązań między architekturą generatywną a czasem. Prelegenci, tacy jak twórcy z 1024 Architecture, analizują parametryczne narzędzia modelujące i dynamikę zjawisk optycznych w czasie rzeczywistym. To doskonałe źródło wiedzy o rygorze formalnym na styku przestrzeni, dźwięku i kodu.",
+      "tags": [
+        "architektura generatywna",
+        "światło",
+        "TouchDesigner"
+      ]
+    },
+    {
+      "id": "053276827284d8",
+      "category": "art",
+      "url": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
+      "image": "",
+      "lang": "EN",
+      "source": "dezeen.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Sun Rock MVRDV: fotowoltaiczna skóra i surowa materializacja energii w architekturze",
+      "original_title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
+      "summary": "Holenderskie studio MVRDV zrealizowało w Tajwanie budynek pokryty ponad dwoma tysiącami paneli słonecznych, redefiniując pojęcie samowystarczalnej struktury architektonicznej. Projekt przekształca tradycyjną fasadę w dynamiczny, generujący energię organizm o unikalnej topografii. Praca ta poszerza pole refleksji nad relacją surowej materii budowlanej a ekologicznym rygorem współczesnej formy.",
+      "tags": [
+        "architektura",
+        "ekologia",
+        "materialność"
+      ]
+    },
+    {
+      "id": "0b3a9b9ca07ff1",
+      "category": "music",
+      "url": "https://linkedin.com/in/louis-dufort-6b661b28",
+      "image": "",
+      "lang": "EN",
+      "source": "linkedin.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Louis Dufort – cyfrowa muzyka i sztuka wizualna w Montrealu",
+      "original_title": "Louis Dufort",
+      "summary": "Profil artysty elektroakustycznego i dyrektora artystycznego festiwalu Akousma, poświęconego wciągającej muzyce cyfrowej. Dufort od ponad dwóch dekad bada interakcje między dźwiękiem, technologią a percepcją w kompozycjach na fixed-media oraz formach audiowizualnych. Postać kluczowa dla kanadyjskiej sceny akusmatycznej i powiązań z estetyką empreintes DIGITALes.",
+      "tags": [
+        "akusmatyka",
+        "elektroakustyka",
+        "muzyka cyfrowa"
+      ]
+    },
+    {
+      "id": "f7ca4903570b4c",
+      "category": "music",
+      "url": "https://www.wyntonsnotes.com/p/the-expressive-possibilities-of-new",
+      "image": "https://substackcdn.com/image/fetch/$s_!OmM3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd23de16e-3314-44ff-8ca5-435af3a60d26_1586x992.png",
+      "lang": "EN",
+      "source": "wyntonsnotes.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Ekspresyjne możliwości nowej muzyki: spektralizm i awangarda",
+      "original_title": "The Expressive Possibilities of New Music",
+      "summary": "Dogłębna esejowa refleksja nad spuścizną m.in. Gérarda Griseya, Fausto Romitellego oraz Salvatore Sciarrino w kontekście rozwoju spektralizmu. Tekst analizuje, jak właściwości akustyczne dźwięku i szereg harmoniczny otworzyły drzwi do radykalnych badań strukturalnych w muzyce współczesnej. Stanowi to doskonałą mapę pojęciową dla poszukiwaczy rygoru formalnego i surowej materii akustycznej.",
+      "tags": [
+        "spektralizm",
+        "nowa muzyka",
+        "awangarda"
+      ]
+    },
+    {
+      "id": "5e585ede1fcbb4",
+      "category": "music",
+      "url": "https://acloserlisten.com/2026/12/16/acl-2026-top-ten-modern-composition/",
+      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/opening.jpg?fit=1200%2C1200&ssl=1",
+      "lang": "EN",
+      "source": "acloserlisten.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Najlepsze kompozycje współczesne: podsumowanie roku",
+      "original_title": "ACL 2026 ~ Top Ten Modern Composition",
+      "summary": "Zestawienie wybitnych dokonań w dziedzinie nowoczesnej kompozycji instrumentalnej i elektroakustycznej, celebrujące elegancję fortepianu, smyczków oraz pełnej orkiestry. Prezentowane wydawnictwa budują pomost między historyczną tradycją awangardową a świeżym, kontemplacyjnym podejściem do formy. Selekcja wyróżnia albumy o dużej gęstości emocjonalnej i niezaprzeczalnej trwałości akustycznej.",
+      "tags": [
+        "klasyka współczesna",
+        "kompozycja",
+        "podsumowanie"
+      ]
+    },
+    {
+      "id": "3fd05be5210c5e",
+      "category": "music",
+      "url": "https://igloomag.com/reviews/breathe-kahvi-collective",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/breathe-kahvi-collective-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Kompilacja 'Breathe' nakładem Kahvi Collective",
+      "original_title": "V/A :: Breathe (Kahvi Collective)",
+      "summary": "Antologia ambientu i glitchowej elektroniki, która skupia niszowych twórców wokół idei uważnego słuchania i dźwiękowego oddechu. Wydawnictwo eksploruje subtelne faktury mikrodźwiękowe oraz organiczne przetwarzanie sygnałów elektronicznych w duchu głębokiego relaksu poznawczego. To doskonały przykład niezależnej dystrybucji mikro-kolektywów budujących alternatywę dla mainstreamu.",
+      "tags": [
+        "ambient",
+        "glitch",
+        "elektronika"
+      ]
+    },
+    {
+      "id": "37a4be343b7a09",
+      "category": "music",
+      "url": "https://igloomag.com/newswire/mostra-2027",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/Mostra-2027-feat-x.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Mostra Barcelona 2027: manifest oporu i tożsamości muzycznej",
+      "original_title": "Mostra Barcelona 2027 unveils its full line-up as a manifesto of resistance and musical identity",
+      "summary": "Szósta edycja festiwalowego ekosystemu Mostra w Barcelonie ukazuje się jako radykalna alternatywa dla komercyjnej standaryzacji masowych wydarzeń. Program w pełni skupia się na uważnym słuchaniu, bezkompromisowej eksperymentacji dźwiękowej oraz niszowych brzmieniach klubowych i elektroakustycznych. To unikalne zjawisko curatorskie na mapie współczesnej europejskiej awangardy dźwiękowej.",
+      "tags": [
+        "festiwal",
+        "eksperyment",
+        "muzyka elektroniczna"
+      ]
+    },
+    {
+      "id": "d9743cc566517b",
+      "category": "science",
+      "url": "https://www.clevelandjewishnews.com/jns/tau-researchers-discover-first-evidence-of-auditory-interaction-between-plants-and-animals/article_e777b77e-1a02-518e-a0eb-28622356db78.html",
+      "image": "",
+      "lang": "EN",
+      "source": "clevelandjewishnews.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Dowód na interakcję akustyczną roślin ze zwierzętami: owady reagują na ultradźwięki stresu",
+      "original_title": "TAU researchers discover first evidence of auditory interaction between plants and animals | JNS | clevelandjewishnews.com",
+      "summary": "Zespół profesor Lilach Hadany z Uniwersytetu w Tel Awiwie opublikował w czasopiśmie „eLife” pionierskie badania dowodzące, że emitowane przez rośliny ultradźwięki wpływają bezpośrednio na zachowanie owadów. Samice ciem wykorzystują akustyczne sygnały odwodnienia i stresu roślinnego do podejmowania decyzji o wyborze optymalnego siedliska do złożenia jaj. Odkrycie to stanowi pierwszy empiryczny dowód na istnienie fonicznego kanału komunikacji między królestwem flory a fauny.",
+      "tags": [
+        "fitoakustyka",
+        "Lilach Hadany",
+        "komunikacja międzygatunkowa"
+      ]
+    },
+    {
+      "id": "6316268dfd3d3a",
+      "category": "science",
+      "url": "https://www.techtimes.com/articles/332884/20261222/physicists-publish-test-indefinite-causal-order-classical-models-pass-it-only-paradoxes.htm",
+      "image": "https://d.techtimes.com/en/full/480226/pexels-steve-12891176.jpg",
+      "lang": "EN",
+      "source": "techtimes.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Nowy test nieokreślonego porządku przyczynowego: kwantowa antynomiczność bez założeń o czasie",
+      "original_title": "Physicists Publish Test for Indefinite Causal Order; Classical Models Pass It Only With Paradoxes",
+      "summary": "Fizycy Ravi Kunjwal i Ognyan Oreshkov opublikowali w periodyku „Quantum” metodę testowania nieokreślonego porządku przyczynowego typu Bella, niezależną od stosowanych urządzeń pomiarowych. Wprowadzona przez badaczy koncepcja antynomiczności pozwala wykazać nieklasyczne zachowanie zjawisk bez z góry narzuconej chronologii zdarzeń, gdzie klasyczne modele załamują się w paradoksach. Praca rzuca nowe światło na fundamentalną naturę czasu i relacji przyczynowo-skutkowych na styku grawitacji oraz mechaniki kwantowej.",
+      "tags": [
+        "nieokreślony porządek przyczynowy",
+        "fundamenty kwantowe",
+        "struktura czasu"
+      ]
+    },
+    {
+      "id": "617ad1c77a8012",
+      "category": "science",
+      "url": "https://www.youtube.com/watch?v=9SdS7MQU748",
+      "image": "https://i.ytimg.com/vi/9SdS7MQU748/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2026-12-24",
+      "title": "Zegar jądrowy na torze-229: krystaliczny przełom w pomiarze fundamentalnego czasu",
+      "original_title": "Thorium-229 Clock: The 2026 Physics Breakthrough",
+      "summary": "Trzy niezależne zespoły badawcze zsynchronizowały lasery próżniowego ultrafioletu z kryształami fluorku wapnia domieszkowanymi torem-229, realizując pierwszy działający optyczny zegar jądrowy. Układ w ciele stałym przewyższa tradycyjne zegary atomowe odpornością na zakłócenia elektromagnetyczne i pozwala na ciągłą pracę przez dziesiątki godzin. Technologia ta otwiera bezprecedensowe możliwości testowania stałości podstawowych stałych fizycznych oraz badania natury czasoprzestrzeni.",
+      "tags": [
+        "zegar jądrowy",
+        "tor-229",
+        "fizyka fundamentalna"
+      ]
+    },
+    {
+      "id": "6c286c9197f7c3",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-the-color-of.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-24",
+      "title": "Kwantowe sterowanie emisją elektronów: manipulacja falą materii za pomocą barwy światła",
+      "original_title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+      "summary": "Fizycy z Uniwersytetu Shizuoka i instytutu RIKEN opracowali metodę precyzyjnego kontrolowania trajektorii ucieczki elektronów z pojedynczej cząsteczki wyłącznie poprzez zmianę długości fali lasera. Subtelna zmiana barwy światła bez przemieszczania wiązki transformuje obserwowany wzór interferencyjny elektronów z owalnego pierścienia w dwa odrębne płaty. Badanie opublikowane w „Nature Communications” demonstruje kwantową koherentną kontrolę fal materii w nanoskali bez ingerencji mechanicznej.",
+      "tags": [
+        "fale materii",
+        "mechanika kwantowa",
+        "optyka nieliniowa"
+      ]
+    },
+    {
+      "id": "871aa825ea67b0",
+      "category": "science",
+      "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71854",
+      "image": "",
+      "lang": "EN",
+      "source": "nph.onlinelibrary.wiley.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "TropiRAD w New Phytologist: architektura podziemna i plastyczność korzeni w warunkach zaburzeń",
+      "original_title": "<fc>TropiRAD</fc>: a database of tropical and subtropical root characteristics across disturbance contexts - Cordeiro - New Phytologist - Wiley Online Library",
+      "summary": "W czasopiśmie „New Phytologist” ukazała się globalna baza danych TropiRAD dokumentująca morfologię i funkcjonalną dynamikę korzeni drobnych w strefie tropikalnej i subtropikalnej. Zestawienie integruje empiryczne pomiary podziemnych sieci korzeniowych poddanych działaniu różnorodnych gradientów stresowych i zaburzeń środowiskowych. Opracowanie stanowi kluczowe narzędzie do badania podziemnych sieci decyzyjnych oraz fizjologicznej adaptacji roślin na poziomie rizosfery.",
+      "tags": [
+        "New Phytologist",
+        "architektura korzeni",
+        "ekofizjologia"
+      ]
+    },
+    {
+      "id": "07fb6bf1fc384a",
+      "category": "film",
+      "url": "https://80.lv/articles/inside-the-making-of-stop-motion-inspired-3d-animated-circus-short",
+      "image": "https://cdn.80.lv/api/upload/meta/51538/images/6b2506c68d141/contain_1200x630.jpg",
+      "lang": "EN",
+      "source": "80.lv",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Tworzenie cyrkowego krótkometrażowego filmu 3D inspirowanego stop-motion",
+      "original_title": "FOOL: Creating Circus-Themed 3D Animation With Stop-Motion Feel",
+      "summary": "Artykuł analizuje proces produkcji animacji, której celem było odtworzenie unikalnej, namacalnej materii oraz niedoskonałości tradycyjnego stop-motion w środowisku cyfrowym. Twórcy skupili się na budowaniu niepokojącej atmosfery i traktowaniu każdego kadrów jak starannie skomponowanego obrazu malarskiego. Tekst rzuca światło na wyzwania związane ze storyboardzowaniem i przekładaniem języka filmowego na formę o silnym walorze plastycznym.",
+      "tags": [
+        "animacja materii",
+        "stop-motion",
+        "estetyka wizualna"
+      ]
+    },
+    {
+      "id": "135e4c38d7b226",
+      "category": "film",
+      "url": "https://artemperor.tw/focus/7530",
+      "image": "https://d3d9mb8xdsbq52.cloudfront.net/s3/261218/105743eav.jpg",
+      "lang": "ZH",
+      "source": "artemperor.tw",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Tai Kwun Contemporary ogłasza program na 2027 rok z klasyką Švankmajera",
+      "original_title": "香港大館當代美術館公布 2027 年展覽計畫，8 場展覽、全新放映系列與公共計畫 - 非池中藝術網",
+      "summary": "Prestiżowy hongkoński ośrodek sztuki współczesnej zaprezentował ambitny plan wystawienniczy na 2027 rok, badający ewolucję i załamanie ludzkiego języka w erze algorytmów i cyfryzacji. W ramach przeglądu zaprezentowano m.in. fundamentalne, awangardowe dzieło Jana Švankmajera „Wymiary dialogu” z 1982 roku. Wydarzenie łączy refleksję nad mediatyzacją kultury z surową, mechaniczną materią animacji czeskiego mistrza.",
+      "tags": [
+        "Jan Švankmajer",
+        "animacja materii",
+        "sztuka współczesna"
+      ]
+    },
+    {
+      "id": "58b23a9f4c5aea",
+      "category": "film",
+      "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/361931-the-quay-brothers-at-forum-des-images-4-gothic-animated-short-films",
+      "image": "https://cdn.sortiraparis.com/images/80/69688/1356689-les-freres-quay-au-forum-des-images-4-courts-metrages-d-animation-gothique.jpg",
+      "lang": "EN",
+      "source": "sortiraparis.com",
+      "origin": "web_discovery",
+      "date": "2026-12-24",
+      "title": "Bracia Quay w Forum des images: cztery gotyckie miniatury animowane",
+      "original_title": "The Quay Brothers at the Forum des images: 4 Gothic animated short films - Sortiraparis.com",
+      "summary": "Paryski Forum des images dedykuje specjalny pokaz twórczości braci Quay, skupiając się na motywach mistycyzmu, duchów i literackich inspiracjach Schulzem oraz Kafką. Retrospektywa wydobywa unikalny, lalkowy oniryzm oraz rzemieślniczą precyzję autorskiego kina animowanego duetu. To rzadka okazja do obcowania z mroczną metafizyką i materialnością taśmy w kinie artystycznym.",
+      "tags": [
+        "Bracia Quay",
+        "oniryzm",
+        "animacja lalek"
+      ]
+    },
     {
       "id": "628be31f84a252",
       "category": "art",
@@ -4176,330 +4500,6 @@
         "humanistyka roślinna",
         "botanika kulturowa",
         "Umwelt"
-      ]
-    },
-    {
-      "id": "6fb5676594184f",
-      "category": "literature",
-      "url": "https://forfatterweb.dk/oversigt/christensen-inger/verden-onsker-se-selv",
-      "image": "https://forfatterweb.dk/api/i/uploads/christensen_inger_forfatterweb_19960923_163644_pf_1000x794we_5a221ed443.jpg",
-      "lang": "DA",
-      "source": "forfatterweb.dk",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Architektura języka i biologii: Poetyka systemowa Inger Christensen",
-      "original_title": "Inger Christensen | Forfatterweb",
-      "summary": "Esej monograficzny poświęcony twórczości Inger Christensen analizuje jej mistrzowskie łączenie matematycznych struktur formalnych (takich jak ciąg Fibonacciego) ze zmysłowością świata biologicznego. Autorka ukazuje, jak w poezji i prozie duńskiej pisarki mowa ludzka staje się bezpośrednim przedłużeniem procesów organicznych i sposobem, w jaki natura artykułuje samą siebie. Tekst stanowi wnikliwy przewodnik po fundamentach jednej z najważniejszych postaci europejskiej poezji kontemplacyjnej.",
-      "tags": [
-        "Inger Christensen",
-        "poezja systemowa",
-        "filozofia języka"
-      ]
-    },
-    {
-      "id": "4564e5feef87e7",
-      "category": "literature",
-      "url": "https://malyformat.com/2026/11/odpowiedzialny-harcerz-nie-przesiaduje-w-kawiarni/",
-      "image": "https://malyformat.com/wp-content/uploads/2026/11/Wrobel_Tyminska-744x837.jpg",
-      "lang": "PL",
-      "source": "malyformat.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Moralna dyscyplina i przestrzeń kawiarni: Ewolucja powojennej prozy młodzieżowej",
-      "original_title": "Odpowiedzialny harcerz nie przesiaduje w kawiarni",
-      "summary": "Szkic krytyczny opublikowany w „Małym Formacie” bada przesunięcia ideologiczne w polskiej literaturze młodzieżowej po 1956 roku. Autor analizuje proces odchodzenia od stalinowskiego modelu „nowego człowieka” na rzecz subtelniejszej formacji etycznej, przeciwstawiającej trud samorozwoju miejskiemu eskapizmowi i kawiarnianej bezczynności. Artykuł rzuca ciekawe światło na socjologię literatury PRL oraz literackie strategie kształtowania powojennego habitusu.",
-      "tags": [
-        "Mały Format",
-        "socjologia literatury",
-        "proza polska"
-      ]
-    },
-    {
-      "id": "223f8bee2ed535",
-      "category": "science",
-      "url": "https://physicsworld.com/a/could-spacetime-behave-like-a-quantum-fluid/",
-      "image": "https://physicsworld.com/wp-content/uploads/2026/12/quantum-gravity-concept-2447965301-shutterstock-vink-fan-1.jpg",
-      "lang": "EN",
-      "source": "physicsworld.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Czy czasoprzestrzeń może zachowywać się jak płyn kwantowy?",
-      "original_title": "Could spacetime behave like a quantum fluid?",
-      "summary": "Artykuł analizuje hipotezę, według której czasoprzestrzeń nie jest ciągłym tłem, lecz emergentnym stanem wynikającym z oddziaływań dyskretnych kwantowych „atomów geometrii”. Zgodnie z tym modelem kolektywne wzbudzenia takiego płynu kwantowego modulują ekspansję wczesnego Wszechświata, oferując nowe spojrzenie na problem kosmologicznej osobliwości. To fundamentalny krok w kierunku unifikacji grawitacji z mechaniką kwantową poza klasyczną geometrią relatywistyczną.",
-      "tags": [
-        "grawitacja kwantowa",
-        "emergencja czasoprzestrzeni",
-        "kosmologia kwantowa"
-      ]
-    },
-    {
-      "id": "8fabfe5ae8edc3",
-      "category": "science",
-      "url": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-contextuality.jpg",
-      "lang": "EN",
-      "source": "phys.org",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Kontekstualność kwantowa zaobserwowana w skali makroskopowej",
-      "original_title": "New research shows quantum contextuality on large scale",
-      "summary": "Badacze przeprowadzili eksperyment dowodzący występowania kontekstualności kwantowej w układach o niespotykanej dotąd skali wielkości. Zjawisko to ostatecznie neguje klasyczny realizm i koncepcję, jakoby mierzalne właściwości fizyczne istniały obiektywnie przed aktem pomiaru. Odkrycie przesuwa granicę między światem mikro- a makroskopowym, redefiniując ontologiczne fundamenty fizyki.",
-      "tags": [
-        "kontekstualność kwantowa",
-        "fundamenty mechaniki kwantowej",
-        "realizm kwantowy"
-      ]
-    },
-    {
-      "id": "d46ab152faf5af",
-      "category": "science",
-      "url": "https://quantumzeitgeist.com/rydberg-technologies-slow-scars-machine-learning",
-      "image": "https://quantumzeitgeist.com/wp-content/uploads/machine-learning-slow-scars-rydberg-arrays-1200x630.jpg",
-      "lang": "EN",
-      "source": "quantumzeitgeist.com",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Odkrycie powolnych blizn kwantowych w łańcuchach atomów Rydberga",
-      "original_title": "Machine Learning Reveals Slow Scars In Rydberg Arrays",
-      "summary": "Zastosowanie uczenia maszynowego w analizie dynamiki macierzy rydbergowskich doprowadziło do wykrycia nowego reżimu powolnych, wysoce koherentnych blizn kwantowych (quantum scars). Zjawisko to zapobiega termalizacji układu poprzez specyficzny transfer informacji między podsieciami łańcucha atomowego. Praca otwiera nowe drogi badania chaosu kwantowego oraz nietermicznych, chronionych stanów materii.",
-      "tags": [
-        "blizny kwantowe",
-        "atomy Rydberga",
-        "chaos kwantowy"
-      ]
-    },
-    {
-      "id": "639e2c43a01dac",
-      "category": "science",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "image": "https://www.sciencedaily.com/images/1920/alarm-clock-dissolving-flow-of-time.webp",
-      "lang": "EN",
-      "source": "sciencedaily.com",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Nieodwracalna fluktuacja czasu: fundamentalny limit precyzji zegarów",
-      "original_title": "Time itself may have a tiny flaw that no clock can escape | ScienceDaily",
-      "summary": "Fizycy teoretyczni wykazali, że czas sam w sobie może podlegać fundamentalnej nieoznaczoności spowodowanej mikroskopijnymi fluktuacjami samej czasoprzestrzeni. Zjawisko to nakłada ostateczną, nieprzekraczalną granicę dokładności na dowolny zegar, niezależnie od stopnia jego technologicznej doskonałości. Stanowi to namacalny, testowalny pomost łączący mechanikę kwantową z ogólną teorią względności i grawitacją.",
-      "tags": [
-        "natura czasu",
-        "fluktuacje próżni",
-        "zegary kwantowe"
-      ]
-    },
-    {
-      "id": "341a6f0fddf478",
-      "category": "science",
-      "url": "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/",
-      "image": "https://physicsworld.com/wp-content/uploads/2026/12/17-12-2026-pw-breakthrough-oty-featured-2026.png",
-      "lang": "EN",
-      "source": "physicsworld.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Narodziny zegarów jądrowych i testowanie stałych fundamentalnych",
-      "original_title": "Builders of the first nuclear clocks share the Physics World 2026 Breakthrough of the Year",
-      "summary": "Uhonorowanie pionierów pierwszego zegara jądrowego opartego na przejściach w jądrze toru-229 wyznacza nową erę w metrologii kwantowej. W przeciwieństwie do zegarów optycznych mierzących stany elektronowe, rezonans wewnątrzjądrowy wykazuje bezprecedensową odporność na zakłócenia zewnętrzne. Konstrukcja ta umożliwia bezpośrednie badanie ewentualnej zmienności fundamentalnych stałych fizycznych w czasie.",
-      "tags": [
-        "zegar jądrowy",
-        "tor-229",
-        "metrologia kwantowa"
-      ]
-    },
-    {
-      "id": "922baedaa9232b",
-      "category": "film",
-      "url": "https://www.thelab.org/projects/2026/12/10/flaming-creatures-the-films-of-jack-smith",
-      "image": "http://static1.squarespace.com/static/556101b3e4b0c18afa3f0a0f/55610dcce4b08f92bdb39c35/6ad7036ca12de7652cca3016/1796323401472/Smith-Jack-Flaming-Creatures-1962-still-1.jpeg?format=1500w",
-      "lang": "EN",
-      "source": "thelab.org",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Materialność taśmy i analogowy montaż dźwięku w filmach Jacka Smitha",
-      "original_title": "Flaming Creatures: The Films of Jack Smith — The Lab",
-      "summary": "Wydarzenie poświęcone twórczości Jacka Smitha przypomina o radykalnych korzeniach nowojorskiego undergroundu lat 60. i filmie „Flaming Creatures”. Pokaz koncentruje się na rzeźbiarskim traktowaniu taśmy 16 mm, klejonej ręcznie i projektowanej na żywo wraz z improwizowaną oprawą z porysowanych płyt szelakowych 78 RPM. To bezkompromisowe przypomnienie o kinie jako fizycznym performansie i surowym artefakcie audiowizualnym.",
-      "tags": [
-        "awangarda filmowa",
-        "taśma 16mm",
-        "kino eksperymentalne"
-      ]
-    },
-    {
-      "id": "18faf6172b8d27",
-      "category": "film",
-      "url": "https://mubi.com/en/notebook/posts/under-the-volcano-marine-atlan-on-la-gradiva",
-      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11719/cache-11719-1796924131/images-w1280.jpg",
-      "lang": "EN",
-      "source": "mubi.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Anatomia chodu i archeologia pragnienia: Marine Atlan o filmie „La Gradiva”",
-      "original_title": "Under the Volcano: Marine Atlan on “La Gradiva”",
-      "summary": "Esej i rozmowa z reżyserką Marine Atlan przybliżają kulisy jej poetyckiego dzieła „La Gradiva”, inspirowanego nowelą Wilhelma Jensena oraz archeologiczną obsesją na punkcie antycznego płaskorzeźbionego chodu. Tekst analizuje napięcie między realizmem a fantazją, badając sposób, w jaki kamera rejestruje zmysłowy detal i niewytłumaczalny magnetyzm ludzkiego gestu. To intymny wgląd w kino kontemplacyjne, w którym obraz i rytm stają się wehikułem melancholii.",
-      "tags": [
-        "kino poetyckie",
-        "archeologia obrazu",
-        "esej filmowy"
-      ]
-    },
-    {
-      "id": "a4338a77ee1dc0",
-      "category": "film",
-      "url": "https://expcinema.org/site/en/event-category/festivals",
-      "image": "",
-      "lang": "EN",
-      "source": "expcinema.org",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Novembre Expérimental i stulecie „Anémic Cinéma” Marcela Duchampa",
-      "original_title": "Festivals | Experimental Cinema",
-      "summary": "Festiwal Novembre Expérimental w Paryżu powraca z programem dedykowanym stuleciu przełomowego dzieła Marcela Duchampa „Anémic Cinéma” z 1926 roku. Wydarzenie eksploruje motyw spirali i hipnotycznych zjawisk optycznych w awangardzie filmowej, zestawiając klasykę lat 20. ze współczesnymi performansami i instalacjami wideo. Program stawia fundamentalne pytanie o możliwość dotarcia do prawdy obrazu poza filtrami algorytmów i wszechobecną cyfryzacją.",
-      "tags": [
-        "awangarda",
-        "Marcel Duchamp",
-        "kino eksperymentalne"
-      ]
-    },
-    {
-      "id": "72f873477bb109",
-      "category": "film",
-      "url": "https://expcinema.org/site/en/home/events/the-lighthouse-series-stan-brakhage-s-vancouver-island-quartet",
-      "image": "",
-      "lang": "EN",
-      "source": "expcinema.org",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Japoński underground filmowy i granice percepcji w Kinie Eksperymentalnym",
-      "original_title": "| Experimental Cinema",
-      "summary": "Przegląd skupia się na radykalnych, bezkompromisowych zjawiskach japońskiego kina undergroundowego, odrzucającego klasyczne reguły narracyjne na rzecz czystej formy wizualnej. Program zestawia prace japońskich pionierów z archiwami materialnej dekonstrukcji taśmy Kena Jacobsa i poetyką patrzenia Stana Brakhage'a. To bezcenna propozycja dla badaczy medium filmowego, poszukujących doświadczenia wykraczającego poza granice konwencjonalnej percepcji.",
-      "tags": [
-        "japoński underground",
-        "Stan Brakhage",
-        "materialność taśmy"
-      ]
-    },
-    {
-      "id": "698374c7881025",
-      "category": "art",
-      "url": "https://www.instagram.com/reel/Dg0itUNtOT3",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958107284_18088344494710333_6927490240540245649_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=uypfqji5KUsQ7kNvwHbhewJ&_nc_oc=AdrdpA-zhKKjIYoVb60OVmayWNhhLv8-BYkFlE-dYYWoOxmoxig_24sQ46UyK0wL0oU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=ANRERjnUr4NxFz4yzoGKqg&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVb3HsPCwMKoD0bJmuGWU06W2GmL5BI3xmVk486Y3Hq2Q&oe=6B29A887",
-      "lang": "EN",
-      "source": "instagram.com",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Cyfrowe ja: interaktywna dekonstrukcja w TouchDesigner i GLSL",
-      "original_title": "deike🎯 on Instagram: \"Playing around with the idea of a manipulable digital self. Built in TouchDesigner using MediaPipe h…\"",
-      "summary": "Projekt wizualny autorstva deike eksploruje ideę manipulowalnego cyfrowego 'ja' przy użyciu platformy TouchDesigner, biblioteki MediaPipe oraz shaderów GLSL. Real-time'owe śledzenie dłoni i renderowanie inspirowane rozkładem Gaussa pozwalają na płynną, algorytmiczną rekonstrukcję strumienia wideo z kamery. Praca stanowi doskonały przykład współczesnych eksperymentów z kodowaniem kreatywnym i plastycznością obrazu generatywnego.",
-      "tags": [
-        "TouchDesigner",
-        "GLSL shaders",
-        "sztuka generatywna"
-      ]
-    },
-    {
-      "id": "f3a4611c8462d7",
-      "category": "art",
-      "url": "https://www.facebook.com/keepthedreamalivecharitystream/posts/new-artist-spotlight-joe-the-fungi-medium-touchdesigner-bio-joe-the-fungi-is-a-v/122256713804300123",
-      "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/961467596_122256655748300123_5361742362438344133_n.jpg?stp=dst-jpg_tt6&cstp=mx1642x2048&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=f6pN7A9K5hYQ7kNvwFDfQqp&_nc_oc=AdpPdYOcP4rMBV7s8l2Fx8CSdi0yDmauVBf3Rmeur_NA1RkAcGRlg6F1xUvJnIhxW7E&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=sQufkC4EDCJQzTYs9BivjQ&_nc_ss=7b30f&oh=00_AQVrUwNKWt8Vva7k5_SYKfVutzv-Lonxf5aUrhvia6kEIQ&oe=6B29A996",
-      "lang": "EN",
-      "source": "facebook.com",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Joe The Fungi: Mykologiczne inspiracje w systemach TouchDesigner",
-      "original_title": "Keep The Dream Alive Charity Stream on Facebook: \"🔦🚨👀 NEW ARTIST SPOTLIGHT 👀🚨🔦 Joe The Fungi Medium: Touchdesigner Bio: Joe the Fungi is a visual arti…\"",
-      "summary": "Sylwetka wizualnego twórcy ukrywającego się pod pseudonimem Joe The Fungi, którego twórczość pomostuje analogowy świat cienia i światła z algorytmiczną poetycją systemów generatywnych. Czerpiąc głębokie inspiracje ze struktury sieci myceliów, entropii cyfrowej oraz matematycznej geometrii, artysta buduje immersyjne środowiska wizualne. Praca ta rezonuje z estetyką bio-artu oraz ekologią mediów czasowych.",
-      "tags": [
-        "TouchDesigner",
-        "bio-art",
-        "sztuka generatywna"
-      ]
-    },
-    {
-      "id": "3e097e0d077bfc",
-      "category": "art",
-      "url": "https://designschool.sjtu.edu.cn/en-us/dynamic/news/detail/6b1c261fb6a1904d72f05adc",
-      "image": "",
-      "lang": "EN",
-      "source": "designschool.sjtu.edu.cn",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Próg wody i włókna: Bio-artystyczne warsztaty w Szanghaju",
-      "original_title": "By The Water’s Edge, All Things Flourish —— “Bio-art Workshop” | Shanghai Jiao Tong School of Design",
-      "summary": "Dokumentacja warsztatów bio-artu zorganizowanych w Szkole Designu Uniwersytetu Jiao Tong skupia się na metaforycznym i strukturalnym odczytaniu botanicznych form, takich jak pędy lotosu czy hiacynt wodny. Instalacje łączą organiczne włókna, druty i czułe mikroskopijne oświetlenie LED, tworząc poetycką refleksję nad kruchością, upływem czasu i symbiozą. Studenckie projekty stanowią świeży głos w obszarze materialnej ekologii i rzeźby relacyjnej.",
-      "tags": [
-        "bio-art",
-        "ekologia",
-        "rzeźba kinetyczna"
-      ]
-    },
-    {
-      "id": "8ddd905295284f",
-      "category": "art",
-      "url": "https://www.tokyoartsphere.com/article/ann-veronica-janssens-ginza-maison-hermes-2026",
-      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/1Va69YKdq7/s-3840x2482_v-frms_webp_8b1fc136-5e86-4293-ac3c-ec2925f69404.jpg",
-      "lang": "EN",
-      "source": "tokyoartsphere.com",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Ann Veronica Janssens: Światło, mgla i dematerializacja przestrzeni w Tokio",
-      "original_title": "アン・ヴェロニカ・ヤンセン展、銀座メゾンエルメスで1月11日まで 光と霧で知覚を揺さぶる日本初個展、入場無料｜TOKYO ART SPHERE",
-      "summary": "Obszerna zapowiedź i omówienie japońskiej retrospektywy Ann Veronica Janssens w Ginza Maison Hermes, prezentującej prace z zakresu sztuki światła i sztucznej mgły. Artystka, znana ze współpracy z naukowcami oraz choreografami, bada granice ludzkiej percepcji za pomocą efemerycznych materiałów, takich jak czyste fotony, mikroskopijny glitter i parametryczne opar. Wystawa stanowi modelowy przykład kontemplacji zjawisk optycznych i dematerializacji bryły.",
-      "tags": [
-        "Ann Veronica Janssens",
-        "światło i mgła",
-        "percepcja"
-      ]
-    },
-    {
-      "id": "88d15bea3cd08e",
-      "category": "art",
-      "url": "https://www.sortiraparis.com/zh/zai-bali-canguan-shenme/zhanlan-bowuguan/articles/357754-wu-xian-zai-ba-li-shang-ye-jiao-yi-suo-yin-fa-liang-dai-yi-shu-jia-gong-ming-de-zhan-lan",
-      "image": "https://cdn.sortiraparis.com/images/80/97130/909485-visuels-musee-et-monument-bourse-de-commerce.jpg",
-      "lang": "EN",
-      "source": "sortiraparis.com",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "„Nieskończność”: Dialog pokoleń wokół światła i przestrzeni w Paryżu",
-      "original_title": "《无限》：在巴黎商业交易所让两代艺术家产生共鸣的展览 - Sortiraparis.com",
-      "summary": "Zapowiedź wystawy „Nieskończność” w paryskiej Bourse de Commerce, która w 2027 roku zestawi dzieła klasyków sztuki konceptualnej i optycznej (m.in. Lucio Fontana, Enrico Castellani) z realizacjami współczesnych twórców, w tym Ann Veronica Janssens i Steve'a McQueena. Ekspozycja bada fundamentalne poszukiwanie nieskończoności poprzez rygorystyczne operacje przestrzenne, fizykę fali oraz niematerialne media. Projekt ten bezpośrednio kontynuuje tradycję minimalistycznej kontemplacji i redukcji.",
-      "tags": [
-        "minimalizm",
-        "przestrzeń",
-        "Ann Veronica Janssens"
-      ]
-    },
-    {
-      "id": "0db28d5a6fa049",
-      "category": "art",
-      "url": "https://www.tokyoartsphere.com/zh-hans/article/ann-veronica-janssens-ginza-maison-hermes-2026",
-      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/1Va69YKdq7/s-3840x2482_v-frms_webp_8b1fc136-5e86-4293-ac3c-ec2925f69404.jpg",
-      "lang": "ZH",
-      "source": "tokyoartsphere.com",
-      "origin": "web_discovery",
-      "date": "2026-12-16",
-      "title": "Ann Veronica Janssens w Tokio: Dematerializacja architektury światłem i mgłą",
-      "original_title": "安·维罗妮卡·扬森斯个展在银座爱马仕之家举办至1月11日 以光与雾撼动感知的日本首次个展，免费入场 | TOKYO ART SPHERE",
-      "summary": "Indywidualna wystawa belgijskiej artystki w Ginza Maison Hermès Le Forum przekształca przestrzeń otoczoną szklanymi luksferami za pomocą światła, sztucznej mgły i drobinek brokatu. Janssens radykalnie destabilizuje zmysłową percepcję widza, redukując ciężar architektury do efemerycznych zjawisk optycznych i zawiesiny cząsteczek. To rygorystyczna lekcja rzeźbienia niematerialną materią, wpisująca się w najczystsze poszukiwania z pogranicza optyki i fenomenologii przestrzeni.",
-      "tags": [
-        "Ann Veronica Janssens",
-        "sztuka światła",
-        "optyka i percepcja"
-      ]
-    },
-    {
-      "id": "65140c9bddaf57",
-      "category": "art",
-      "url": "https://we-make-money-not-art.com/human-computers-a-history-of-labour-intensive-computing-followed-by-6-self-defence-protocols/",
-      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/07/0angelomosso.jpg",
-      "lang": "EN",
-      "source": "we-make-money-not-art.com",
-      "origin": "rss_core",
-      "date": "2026-12-16",
-      "title": "Human Computers: Archeologia mediów, pracochłonne obliczenia i protokoły oporu",
-      "original_title": "Human Computers : A history of labour-intensive computing. Followed by 6 self-defence protocols",
-      "summary": "Publikacja rekonstruuje zapomnianą historię bezpośredniej ludzkiej pracy leżącej u podstaw narodzin współczesnych systemów obliczeniowych, demitologizując rzekomą bezcielesność cyfrowej kalkulacji. Autorka proponuje zestaw eksperymentalnych narzędzi i protokołów mających na celu przełamanie ekstraktywnej logiki sztucznej inteligencji oraz redukcjonizmu algorytmicznego. Tekst stanowi bezkompromisowy wkład w archeologię mediów oraz krytyczną teorię technologii poza korporacyjnym dyskursem.",
-      "tags": [
-        "archeologia mediów",
-        "krytyka algorytmów",
-        "teoria mediów"
       ]
     }
   ]
