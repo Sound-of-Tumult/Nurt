@@ -1,7 +1,187 @@
 {
-  "updated_at": "2026-12-24 22:05 UTC",
+  "updated_at": "2026-12-25 12:07 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "2f00cab5458af3",
+      "category": "music",
+      "url": "https://acloserlisten.com/2026/12/25/trio-ramberget-god-jul/",
+      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/cover-1.jpg?fit=1200%2C1200&ssl=1",
+      "lang": "EN",
+      "source": "acloserlisten.com",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Trio Ramberget – Akustyczna eksploracja cysterny i zimowy minimalizm",
+      "original_title": "Trio Ramberget ~ God Jul",
+      "summary": "Trio Ramberget powraca z niszowym wydawnictwem eksplorującym niezwykłe właściwości akustyczne przestrzeni przemysłowych, rejestrując swoje kompozycje w betonowych cysternach. Ich minimalistyczne podejście do instrumentacji tworzy unikalny, surowy pejzaż dźwiękowy o potężnym rezonansie. To fascynujący przykład współczesnej muzyki kontemplacyjnej, w której architektura staje się integralnym instrumentem.",
+      "tags": [
+        "ambient",
+        "akustyka",
+        "minimalizm"
+      ]
+    },
+    {
+      "id": "d2e3eb9016002d",
+      "category": "music",
+      "url": "https://headphonecommute.com/2026/11/02/featured-artist-arovane/",
+      "image": "https://headphonecommute.com/app/uploads/2026/11/0033066051-10.jpg.l.webp",
+      "lang": "EN",
+      "source": "headphonecommute.com",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Arovane – Retrospektywa mistrza mikroedycji i IDM",
+      "original_title": "Featured Artist: Arovane",
+      "summary": "Głębokie spojrzenie na twórczość Uwe Zahna, znanego jako Arovane, kluczowej postaci dla rozwoju nowoczesnej elektroniki i glitchu. Artykuł analizuje jego unikalne podejście do syntezy granularnej oraz organicznego łączenia ciepłych struktur ambientowych z precyzyjną rytmiką IDM. To esencjonalna lektura dla poszukiwaczy zaawansowanych form mikroakustycznych.",
+      "tags": [
+        "IDM",
+        "glitch",
+        "mikroedycja"
+      ]
+    },
+    {
+      "id": "30a52d6fbcb60d",
+      "category": "music",
+      "url": "https://cdm.link/muro-box-midi-controlled-music-box/",
+      "image": "https://cdm.link/app/uploads/2026/12/op-and-mura.jpg",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Muro Box N40 – Mechaniczna synteza i sterowanie MIDI",
+      "original_title": "The enchanting world of the Muro Box MIDI-controlled music box",
+      "summary": "Przegląd hybrydowego instrumentu łączącego tradycyjny mechanizm pozytywki z nowoczesnym interfejsem MIDI, wpisującego się w nurt współczesnej syntezy akustycznej. Urządzenie pozwala na precyzyjne programowanie delikatnych, metalicznych struktur brzmieniowych o unikalnym profilu frekwencyjnym. To doskonały przykład miniaturyzacji mechanicznej w służbie niszowej awangardy elektroakustycznej.",
+      "tags": [
+        "synteza akustyczna",
+        "MIDI",
+        "instrumenty"
+      ]
+    },
+    {
+      "id": "6e64de958f3f2d",
+      "category": "music",
+      "url": "https://cdm.link/a-very-electone-xmas/",
+      "image": "https://cdm.link/app/uploads/2026/12/electone-cover.jpg",
+      "lang": "EN",
+      "source": "cdm.link",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Yamaha Electone i Ryuichi Sakamoto – Organy jako architektoniczne monstra brzmienia",
+      "original_title": "The best Christmas music is played on the Yamaha Electone organ",
+      "summary": "Tekst bada unikalne możliwości potężnych analogowych organów Yamaha Electone w kontekście zaawansowanych aranżacji orkiestrowych i eksperymentów barwowych. Jednocześnie zestawia to z wysublimowanym, minimalistycznym dziedzictwem Ryuichi Sakamoto w dziedzinie współczesnej elektroniki i neoklasyki. Całość stanowi erudycyjną refleksję nad monumentalnym brzmieniem rzadkich instrumentów klawiszowych.",
+      "tags": [
+        "Ryuichi Sakamoto",
+        "syntezatory",
+        "awangarda"
+      ]
+    },
+    {
+      "id": "5938a4dfc47f55",
+      "category": "music",
+      "url": "http://www.freejazzblog.org/2026/12/free-jazz-collectives-top-albums-of-2026.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPCGUhgUhltCFRtjLfCXuBFTsPe1n2C7eqkcEcgOHMPznj38MCrmmDlK-hPp-vnc0afqLDXaya_WF0nN-jWEsthIiIF-CJSAiOBYRo-UJZGnJuuNxSPTdrI8LMQ5uuq4HGfKILdzbEttXnT5kLCI6TbNbGo03pg6MHYRlCVG_ViX2KMQC6p5_9W1ue2JkB/s72-w285-h400-c/braxton_rectangular.jpg",
+      "lang": "EN",
+      "source": "freejazzblog.org",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Free Jazz Collective: Podsumowanie roczne i graficzna notacja Anthony'ego Braxtona",
+      "original_title": "Free Jazz Collective's Top Albums of 2026",
+      "summary": "Krytyczne podsumowanie najważniejszych albumów awangardowego jazzu i muzyki improwizowanej minionego roku, z uwzględnieniem partytur graficznych. Zestawienie skupia się na radykalnych poszukiwaniach formalnych, dekonstrukcji tradycyjnej harmonii oraz bezkompromisowej ekspresji instrumentalnej. To niezastąpiony przewodnik po obrzeżach współczesnej, wymagającej eksploracji dźwiękowej.",
+      "tags": [
+        "free jazz",
+        "improwizacja",
+        "partytura graficzna"
+      ]
+    },
+    {
+      "id": "77d96875c4c3b3",
+      "category": "film",
+      "url": "https://www.qub.ac.uk/courses/undergraduate/music-sound-design-ba-w371",
+      "image": "",
+      "lang": "EN",
+      "source": "qub.ac.uk",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Sonic Laboratory w SARC: Architektura elektroakustyczna i kino dla ucha",
+      "original_title": "Music and Sound Design | Courses | Queen's University Belfast",
+      "summary": "Opis Laboratorium Dźwiękowego w Sonic Arts Research Centre, które funkcjonuje jako doskonale wyspecjalizowane 'kino dla ucha' o parametrach akustycznych IMAX-a. Przestrzeń wykorzystuje system 84 głośników rozmieszczonych w przestrzeni oraz ruchome absorbery akustyczne pozwalające na płynną modyfikację czasu pogłosu. To wzorcowe środowisko do realizacji i badania zaawansowanych partytur elektroakustycznych oraz immersyjnego sound designu.",
+      "tags": [
+        "sound design",
+        "akustyka przestrzeni",
+        "elektroakustyka"
+      ]
+    },
+    {
+      "id": "ec834fe30159bc",
+      "category": "film",
+      "url": "https://expcinema.org/site/es/events/seidel-city-presents-new-exhibition-featuring-stan-brakhage",
+      "image": "",
+      "lang": "EN",
+      "source": "expcinema.org",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Stan Brakhage w Seidel City: Materiałowość 16mm i poetycki oniryzm",
+      "original_title": "Seidel City Presents a new exhibition featuring Stan Brakhage | Experimental Cinema",
+      "summary": "Wystawa w Seidel City przybliża twórczość Stana Brakhage'a, jednego z najważniejszych pionierów awangardowego kina eksperymentalnego. Ekspozycja skupia się na jego bezkamerawej technice pracy bezpośrednio na taśmie światłoczułej, gdzie za pomocą rytu i malarstwa mikroskopijnych klatek filmowych badał naturę pamięci i widzenia. Artykuł przypomina o bezkompromisowym rygorze formalnym i fizycznej obecności celuloidu w sztuce ruchomego obrazu.",
+      "tags": [
+        "kinematografia eksperymentalna",
+        "Stan Brakhage",
+        "materialność taśmy"
+      ]
+    },
+    {
+      "id": "3d9396012742bd",
+      "category": "film",
+      "url": "https://www.facebook.com/groups/279133576241887/posts/2383223769166180",
+      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/970669870_1215124784511831_6198121189282033298_n.png?stp=dst-jpg_tt6&cstp=mx900x1125&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=Raus6SZQEtsQ7kNvwFEu0MK&_nc_oc=AdpKxvBsjs7iHhhRG6--wYiB05HqKYkN95CfBk59u-QewT5-BVDDsTgZiEhOQKZNal4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=0p8MK9dzLKRpB64Xkq-Z0Q&_nc_ss=7b30f&oh=00_AQUYPtxx5qUhyy3j4-VOwQbHpNrNTR8e3MgQtbtwi0TSSA&oe=6B343F90",
+      "lang": "EN",
+      "source": "facebook.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Retrospektywa Gaëlle Rouard na Avvistamenti Film Festival: Alchemia taśmy 16mm",
+      "original_title": "Experimental Cinema on Facebook: \"Avvistamenti Film Festival unveils 2026 line-up, honours French filmmaker Gaëlle Rouard. December 26…\"",
+      "summary": "Włoski festiwal Avvistamenti uhonorował francuską artystkę Gaëlle Rouard nagrodą za całokształt twórczości w dziedzinie kina analogowego i poszerzonego. Zaprezentowana retrospektywa w całości z rzutników 16mm ukazuje jej unikalną praktykę chemicznej ręcznej obróbki taśmy i performatywnego aspektu projekcji. To rzadkie świadectwo żywej, materialnej alchemii światła i emulsji w kontrze do cyfrowej unifikacji.",
+      "tags": [
+        "kino analogowe",
+        "16mm",
+        "eksperyment wizualny"
+      ]
+    },
+    {
+      "id": "54591f6ebfe763",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/soundtrack-mix-38-the-sounds-of-2026",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11720/cache-11720-1797012698/images-w1280.png",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Soundtrack Mix #38: Architektura dźwiękowa współczesnego kina autorskiego",
+      "original_title": "Soundtrack Mix #38 | The Sounds of 2026",
+      "summary": "Zestawienie MUBI eksploruje najbardziej bezkompromisowe i nieszablonowe pejzaże dźwiękowe w kinie współczesnym. Miks łączy rozproszone, niszowe kompozycje z eksperymentalnymi partyturami filmowymi w organiczną, kolażową formę soniczną. Publikacja stanowi doskonały punkt wyjścia do poszukiwań w obszarze radykalnego sound designu i autonomii akustycznej.",
+      "tags": [
+        "soundtrack",
+        "muzyka eksperymentalna",
+        "kino autorskie"
+      ]
+    },
+    {
+      "id": "6f85698f5216a0",
+      "category": "film",
+      "url": "https://ymcinema.com/2026/12/23/dune-part-three-film-formats",
+      "image": "",
+      "lang": "EN",
+      "source": "ymcinema.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Trzy języki filmowe: Różnicowanie formatów taśmy 65mm, IMAX i 16mm",
+      "original_title": "Dune: Part Three: Three Film Formats, Three Cinematic Languages - Y.M.Cinema Magazine",
+      "summary": "Analiza filozofii obrazowania Denisa Villeneuve'a i Linusa Sandgrena ujawnia świadome rozwarstwienie narracji za pomocą fizycznych nośników analogowych. Zderzenie wielkoformatowego Panavision i IMAX z ziarnistą, intymną fakturą 16mm służy budowaniu emocjonalnego i przestrzennego kontrastu pamięci. Tekst rzuca światło na powrót do rygorystycznego zróżnicowania formatów w kinie współczesnym.",
+      "tags": [
+        "formaty taśmy",
+        "kinematografia",
+        "estetyka obrazu"
+      ]
+    },
     {
       "id": "9b56206886b9d8",
       "category": "art",
@@ -4320,186 +4500,6 @@
         "esej",
         "proces twórczy",
         "filozofia sztuki"
-      ]
-    },
-    {
-      "id": "04b69a2b98ad98",
-      "category": "art",
-      "url": "https://jpeq.tv/symbiont",
-      "image": "https://jpeq.tv/symbiont-poster.jpg",
-      "lang": "EN",
-      "source": "jpeq.tv",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "SYMBIONT: Bioelektryczna sieć grzybniowa i symbiotyczna komunikacja z drzewem",
-      "original_title": "SYMBIONT — Jpeq Studio",
-      "summary": "Instalacja interaktywna eksploruje zjawisko podziemnych sieci mikoryzowych oraz bioelektryczności, wykorzystując układ anten reagujących na pole elektromagnetyczne ludzkiego ciała zamiast tradycyjnych czujników nacisku. W centrum projektu znajduje się żywe drzewo oliwne, które staje się fizycznym węzłem łączącym przestrzeń sensoryczną z generatywnym ekosystemem cyfrowym. Praca krytycznie i poetycko bada granice między biologiczną komunikacją roślin a technologiczną interpretacją obecności.",
-      "tags": [
-        "bio-art",
-        "fitosensory",
-        "ekologia mediów"
-      ]
-    },
-    {
-      "id": "955b3e5f7d8725",
-      "category": "art",
-      "url": "https://magazynszum.pl/przejsciowe-spotkania-nicolasa-lamasa-w-rodriguez-foundation/",
-      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/te061low-1440x960.jpg",
-      "lang": "PL",
-      "source": "magazynszum.pl",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Nicolás Lamas: „Przejściowe spotkania” — dialog surowej materii, biologii i technologii",
-      "original_title": "„Przejściowe spotkania” Nicolása Lamasa w Rodriguez Foundation",
-      "summary": "Wystawa peruwiańskiego artysty Nicolása Lamasa w poznańskiej Rodriguez Foundation stawia pytania o ontologię przedmiotów, relikty technologiczne i ich uwikłanie w procesy naturalne. Twórca zderza ze sobą surowe formy organiczne, minerały oraz zdezaktualizowany sprzęt elektroniczny, tworząc asamblaże o rygorze bliskim archeologii mediów i tradycji Arte Povera. Projekt bada stan zawieszenia między naturą a postindustrialnym odpadem, podważając antropocentryczny podział na to, co ożywione i sztuczne.",
-      "tags": [
-        "surowa materia",
-        "archeologia mediów",
-        "arte povera"
-      ]
-    },
-    {
-      "id": "0fbc8c2e4c268a",
-      "category": "art",
-      "url": "https://ars.electronica.art/aeblog/en/2026/11/24/machines-like-us/",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Ars Electronica: „Machines Like Us” — ontologiczne granice robotyki i autonomii maszyn",
-      "original_title": "Machines Like Us",
-      "summary": "Esej publikowany przez Ars Electronica podejmuje fundamentalną refleksję nad momentem przejścia, w którym techniczny mechanizm zyskuje status autonomicznego bytu robotycznego. Analiza wpisuje się w kluczowe wątki festiwalu z Linz, badając psychospołeczne i materialne konsekwencje wszechobecności maszyn wykonujących operacje fizyczne i percepcyjne. Tekst prowokuje do ponownego przemyślenia relacji między ludzką podmiotowością a nową ekologią sztucznych ciał i algorytmów.",
-      "tags": [
-        "Ars Electronica",
-        "sztuka mediów",
-        "filozofia technologii"
-      ]
-    },
-    {
-      "id": "1e466d06d07bf4",
-      "category": "music",
-      "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
-      "image": "",
-      "lang": "EN",
-      "source": "thequietus.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Inner Ear: Najlepsza muzyka poszukująca Europy Środkowo-Wschodniej",
-      "original_title": "Inner Ear: The Best Central and Eastern European Music of 2026",
-      "summary": "Jakub Knera podsumowuje najciekawsze zjawiska na scenach eksperymentalnych i awangardowych Europy Środkowo-Wschodniej, oddech czerpiąc z niszowych festiwali takich jak MENT czy Le Guess Who?. Zestawienie eksponuje twórców operujących na styku preparacji instrumentów akustycznych, free improv, techniki oddechu cyrkulacyjnego oraz zdekonstruowanej elektroniki. To bezcenny przewodnik po regionalnej scenie poszukującej, idealnie korelujący z tropami współczesnej polskiej i słowiańskiej awangardy.",
-      "tags": [
-        "scena poszukująca",
-        "awangarda wschodnioeuropejska",
-        "free improv"
-      ]
-    },
-    {
-      "id": "0b65e31d2bacd3",
-      "category": "music",
-      "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/steve-reich-four-organs-review/",
-      "image": "",
-      "lang": "EN",
-      "source": "thequietus.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "Anatomia skandalu: Nieprzemijający rygor Four Organs Steve'a Reicha",
-      "original_title": "Junk Shop Classical on Steve Reich: Music Stories Told £1 LP by £1 LP",
-      "summary": "Esej bada historię i fenomen kompozycji 'Four Organs' Steve'a Reicha, od jej głośnej, skandalizującej premiery w 1973 roku po współczesne wykonania w rzymskim Panteonie. Tekst drobiazgowo analizuje proces stopniowego wydłużania czasu trwania pojedynczych współbrzmień i relację między fizyczną percepcją repetycji a architekturą dźwięku. Stanowi wnikliwe studium ewolucji minimalizmu i redukcjonizmu, które zdefiniowały współczesną notację i psychoakustykę.",
-      "tags": [
-        "Steve Reich",
-        "minimalizm",
-        "awangarda kompozytorska"
-      ]
-    },
-    {
-      "id": "1921ad3b76994e",
-      "category": "music",
-      "url": "https://thequietus.com/quietus-reviews/niknak-azul/",
-      "image": "",
-      "lang": "EN",
-      "source": "thequietus.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "NikNak – Azul: Podwodna akusmatyka i ciemny afrofuturystyczny ambient",
-      "original_title": "NikNak – Azul",
-      "summary": "Brytyjska turntylistka i producentka NikNak powraca z albumem 'Azul', stanowiącym immersyjną opowieść dźwiękową zanurzoną w hydrofonicznych nagraniach terenowych. Artystka łączy techniki dekonstrukcji winylu z ciemnym basem, estetyką sci-fi oraz organicznym, gęstym ambientem. Dzieło zachwyca chirurgiczną pracą nad fakturą dźwiękową, przesuwając granice narracyjnej muzyki elektroakustycznej.",
-      "tags": [
-        "turntablizm eksperymentalny",
-        "field recording",
-        "dark ambient"
-      ]
-    },
-    {
-      "id": "a1bbace49a35b7",
-      "category": "music",
-      "url": "https://igloomag.com/reviews/nishiki-v2-hasshiki",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/nishiki-v2-feat.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "V/A – NISHIKI vol.2: Dźwiękowy rentgen podziemnego Tokio",
-      "original_title": "V/A :: NISHIKI vol.2 (HASSHIKI)",
-      "summary": "Wydana przez oficynę HASSHIKI kompilacja 'NISHIKI vol.2' to bezkompromisowy przegląd współczesnego japońskiego undergroundu dźwiękowego. Wydawnictwo balansuje pomiędzy surowym glitch/IDM, preparowaną elektroniką a radykalną awangardą, unikając utartych komercyjnych schematów. Album stanowi doskonałe poszerzenie horyzontów dla miłośników nieszablonowych struktur rytmicznych i japońskiego sound artu.",
-      "tags": [
-        "japoński underground",
-        "glitch",
-        "sound design"
-      ]
-    },
-    {
-      "id": "aa7efccff738bd",
-      "category": "music",
-      "url": "https://acloserlisten.com/2026/12/17/acl-2026-top-ten-rock-post-rock-folk-jazz/",
-      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/tuber.jpg?fit=1200%2C1200&ssl=1",
-      "lang": "EN",
-      "source": "acloserlisten.com",
-      "origin": "rss_core",
-      "date": "2026-12-17",
-      "title": "A Closer Listen: Przełomowe poszukiwania w post-rocku, folku i jazzie",
-      "original_title": "ACL 2026 ~ Top Ten Rock, Post-Rock, Folk & Jazz",
-      "summary": "Redakcja A Closer Listen przedstawia doroczne zestawienie najciekawszych wydawnictw z pogranicza eksperymentalnego post-rocka, sonorystycznego folku i poszukującego jazzu. Przegląd koncentruje się na albumach redefiniujących akustyczne instrumentarium, rozwijających subtelne barwy i gęste mikrotonalne struktury. To precyzyjnie wyselekcjonowane źródło wiedzy o niszowych projektach wymykających się akademickim i rynkowym szablonom.",
-      "tags": [
-        "post-rock",
-        "avant-jazz",
-        "awangarda akustyczna"
-      ]
-    },
-    {
-      "id": "a18e424d688d95",
-      "category": "literature",
-      "url": "https://brill.com/display/title/74379?language=en&result=1&rskey=svzxNC",
-      "image": "",
-      "lang": "ES",
-      "source": "brill.com",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Ekopoetyka i polityka ekologiczna współczesnej Ameryki Łacińskiej",
-      "original_title": "Ecopoéticas y políticas ecológicas contemporáneas desde Abya Yala | Brill",
-      "summary": "Monografia pod redakcją Nuno Marquesa bada relacje między poezją a ekologią polityczną w dwudziesto- i dwudziestopierwszowiecznej Ameryce Łacińskiej, zestawiając studia akademickie z utworami poetyckimi i wizualnymi. W oparciu o posthumanizm oraz ekomaterializm autorzy analizują literackie reprezentacje rzek, roślinności oraz wielogatunkowych wspólnot dotkniętych przemocą ekstraktrywizmu. Książka stanowi istotny wkład w poszerzenie horyzontów humanistyki środowiskowej poza dominujący kanon anglosaski.",
-      "tags": [
-        "ekopoetyka",
-        "humanistyka środowiskowa",
-        "ekomaterializm"
-      ]
-    },
-    {
-      "id": "2573a10a1c5785",
-      "category": "literature",
-      "url": "https://www.doaks.org/fellowships-awards/copy_of_plant-humanities-vfr",
-      "image": "",
-      "lang": "EN",
-      "source": "doaks.org",
-      "origin": "web_discovery",
-      "date": "2026-12-17",
-      "title": "Humanistyka roślinna w Dumbarton Oaks: Laboratorium badań wielogatunkowych",
-      "original_title": "Plant Humanities Virtual Faculty Residencies — Dumbarton Oaks",
-      "summary": "Inicjatywa Plant Humanities Lab prowadzona przez Dumbarton Oaks tworzy otwartą przestrzeń dialogu pomiędzy botaniką laboratoryjną a historią idei, sztuką i literaturą. Projekt koncentruje się na biografiach poszczególnych gatunków, zielnikach oraz tekstowych świadectwach koegzystencji ludzi i świata roślinnego. To wzorcowy przykład metodologii łączącej rygor nauk przyrodniczych z głęboką refleksją nad Umweltem flory.",
-      "tags": [
-        "humanistyka roślinna",
-        "botanika kulturowa",
-        "Umwelt"
       ]
     }
   ]
