@@ -1,7 +1,295 @@
 {
-  "updated_at": "2026-12-25 12:07 UTC",
+  "updated_at": "2026-12-25 21:57 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "6144ae14eef506",
+      "category": "art",
+      "url": "https://x.com/justinblau/status/2134098492411056540",
+      "image": "",
+      "lang": "EN",
+      "source": "x.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Animacja świetlnych wstęg za pomocą autorskich shaderów GLSL w TouchDesigner",
+      "original_title": "Justin Blau on X: \"We wrote custom GLSL shaders in TouchDesigner to animate 16 luminous ribbons, rendering all 12,140 f…\"",
+      "summary": "Projekt wykorzystuje niestandardowe shadery GLSL w środowisku TouchDesigner do wygenerowania 16 płynnych wstęg świetlnych w rozdzielczości 4K przy 60 klatkach na sekundę. Precyzyjna synchronizacja wizualno-dźwiękowa przekłada pojedyncze uderzenia instrumentów w organiczne formy, takie jak rozbłyski gwiazd. Praca stanowi znakomity przykład zaawansowanej syntezy czasu rzeczywistego osadzonej w estetyce immersyjnego światła.",
+      "tags": [
+        "TouchDesigner",
+        "GLSL shaders",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "36e3d860dfbbd6",
+      "category": "art",
+      "url": "https://www.instagram.com/p/DhQr2zCiCrS",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958289270_18407945947162346_8116318071649312869_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7jKpyVjUSW0Q7kNvwG8hXSH&_nc_oc=AdoLt8SIIEAQ7ZzUU9A8a5yGGMssEhmmGs74BQhnTBFXr6mn-ziSkwidp9cD7z-k5bM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=ImDqJLAmd8JQmiQ1LsOEZg&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQVpM-MDilX1oaSE1sVNsTYJhsurg6iIXzD3NmF8e4imtg&oe=6B34B474",
+      "lang": "EN",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Eksperymenty z chmurami punktów i shaderami GLSL w TouchDesigner",
+      "original_title": "Dennis Hoelscher on Instagram: \"Exploring new GLSL shaders in TouchDesigner mixing video input, point clouds with additional blob tr…\"",
+      "summary": "Dennis Hoelscher bada możliwości nowych shaderów GLSL w programie TouchDesigner, łącząc wejściowy materiał wideo z dynamicznymi chmurami punktów i śledzeniem obiektów. Powstałe struktury przywodzą na myśl surowy teren, gęsty dym lub spływającą materię o organicznej teksturze. Instalacja poszerza granice cyfrowej dematerializacji przestrzeni i optycznej iluzji.",
+      "tags": [
+        "TouchDesigner",
+        "GLSL shaders",
+        "chmury punktów"
+      ]
+    },
+    {
+      "id": "0770e3ba6edee3",
+      "category": "art",
+      "url": "https://derivative.ca/community-post/tutorial/p%C3%ADxeles-que-caen-falling-sand-pixel-effect-glsl-and-feedback-7-patches-guide",
+      "image": "https://derivative.ca/sites/default/files/styles/og_image/public/field/image/miniatura_linktree.png",
+      "lang": "EN",
+      "source": "derivative.ca",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Efekt opadającego piasku w TouchDesigner z użyciem shaderów GLSL i pętli sprzężenia zwrotnego",
+      "original_title": "Píxeles que caen: falling-sand pixel effect with GLSL and feedback (7 patches + guide in Spanish) | Derivative",
+      "summary": "Zaawansowany przewodnik techniczny i cykl siedmiu patchy w środowisku TouchDesigner demonstrujących symulację opadającego piasku za pomocą shaderów GLSL. Każdy piksel funkcjonuje tu jako ziarno materii przemieszczane w pętli sprzężenia zwrotnego z uwzględnieniem koloru, erozji oraz reakcji na dźwięk. Narzędzie to otwiera nowe możliwości w tworzeniu generatywnych, responsywnych biotopów wizualnych.",
+      "tags": [
+        "TouchDesigner",
+        "GLSL shaders",
+        "pętla sprzężenia zwrotnego"
+      ]
+    },
+    {
+      "id": "964e2a89d78353",
+      "category": "art",
+      "url": "https://docs.derivative.ca/GLSL_Advanced_POP",
+      "image": "https://docs.derivative.ca/resources/assets/logo.png",
+      "lang": "EN",
+      "source": "docs.derivative.ca",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Zaawansowane shadery obliczeniowe w architekturze TouchDesigner GLSL Advanced POP",
+      "original_title": "GLSL Advanced POP - TouchDesigner Documentation",
+      "summary": "Dokumentacja techniczna dotycząca jednoetapowego trybu wysyłania obliczeń (single shader dispatch mode), który pozwala na jednoczesny odczyt i zapis atrybutów punktów, wierzchołków oraz prymitywów. Rozwiązanie to stanowi fundamentalne narzędzie dla twórców sztuki generatywnej i symulacji fizycznych w czasie rzeczywistym. Pozwala na budowanie złożonych, immersyjnych struktur opartych na bezpośredniej manipulacji danymi źródłowymi.",
+      "tags": [
+        "TouchDesigner",
+        "GLSL shaders",
+        "obliczenia w czasie rzeczywistym"
+      ]
+    },
+    {
+      "id": "3e3a5dd023aedb",
+      "category": "art",
+      "url": "https://article.murata.com/en-us/article/ceatec-2026",
+      "image": "https://article.murata.com/sites/default/files/static/ja-jp/images/article/ceatec-2026/hdg-ceatec2026-1.jpg",
+      "lang": "EN",
+      "source": "article.murata.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Konwersja rozkładu biomasy tłuszczowej na sygnały elektryczne w badaniach Murata",
+      "original_title": "CEATEC 2026 On-Site Report from the Murata Manufacturing Booth: Shaping a \"Future That Has Yet to be Named\" Three Must-see Items at the Murata Booth | Murata Manufacturing Articles",
+      "summary": "Prezentacja eksperymentalnej technologii wykrywania substancji śladowych powstających podczas rozkładu materii organicznej i przekształcania ich w impulsy elektryczne. Zastosowanie bezpośredniego transferu elektronów (DET) pozwala na wizualizację niewidocznych gołym okiem procesów biochemicznych za pomocą światła LED. Badania te wpisują się bezpośrednio w nurt bio-artu, tworząc żywe pomosty między biochemią a percepcją sensoryczną.",
+      "tags": [
+        "bio-art",
+        "biologia",
+        "sygnały biologiczne"
+      ]
+    },
+    {
+      "id": "39f81d0ae02346",
+      "category": "music",
+      "url": "https://www.soundohm.com/product/quatre-poemes-cd",
+      "image": "https://www.soundohm.com/data/products/2026-10/pierre-alexandre-tremblay-quatre-poemes-cd-jpg.jpg",
+      "lang": "EN",
+      "source": "soundohm.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Pierre-Alexandre Tremblay – Quatre Poèmes w empreintes DIGITALes",
+      "original_title": "Pierre-Alexandre Tremblay – Quatre Poèmes – Soundohm",
+      "summary": "Najnowsze wydawnictwo Pierre'a-Alexandra Tremblaya na kanadyjskim labelu empreintes DIGITALes bada rygorystyczne obszary muzyki elektroakustycznej i spektralnej. Kompozytor łączy brzmienie gitary basowej z zaawansowaną elektroniką studyjną, nawiązując do dziedzictwa szkoły francuskiej i kanadyjskiej akusmatyki. Płyta stanowi wybitny przykład bezkompromisowej eksploracji struktury dźwiękowej i przestrzeni.",
+      "tags": [
+        "akusmatyka",
+        "elektroakustyka",
+        "empreintes DIGITALes"
+      ]
+    },
+    {
+      "id": "6d9b0f58b0b4cb",
+      "category": "music",
+      "url": "http://www.freejazzblog.org/2026/12/nate-wooleyseymour-wright-about.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOXBaJcwujzg-Dkn8AWxbjEa1U8uH7N2ZyNWRnnGST7oeyL3NFPCChtz7wDlkNY0Wpr3o4iKMjowhOgkTNICXnONZ_JfD06VdkIaBiC6XBFBjmYHA_ab8PwDrbwjeXfA8qg9DKNmLgkVOy9nbjdik5WoXvRwbk7CDM9uVK4otBv_w2vGJzE1qhOJdk3ncD/s72-c/WooleyWright%20front.jpg",
+      "lang": "EN",
+      "source": "freejazzblog.org",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Nate Wooley i Seymour Wright – About Saxophone and Trumpet",
+      "original_title": "Nate Wooley/Seymour Wright – About Saxophone and Trumpet (Relative Pitch, 2026)",
+      "summary": "Album duetu Nate'a Wooleya na trąbce i Seymoura Wrighta na saksofonie to bezkompromisowy pokaz zaawansowanejfree impro i redukcjonistycznej eksploracji instrumentu. Artyści rezygnują z tradycyjnych zagwek na rzecz dogłębnego badania fizyczności dźwięku, szumów i mikrotonowości. Wydawnictwo nakładem Relative Pitch Records wyznacza nowe standardy surowej awangardy instrumentalnej.",
+      "tags": [
+        "free jazz",
+        "awangarda",
+        "improwizacja"
+      ]
+    },
+    {
+      "id": "b14bb400f70483",
+      "category": "music",
+      "url": "http://www.freejazzblog.org/2026/12/james-brandon-lewisred-lily-calling.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPrZOp7elWbz4plfDEGoUeFgwilunrWeFiIQUlJitElJHVfCYndgjd9isG97Ydd4cPZRLBHQZaVc0AFSC0TAmVa8lfw3HzRpGRDUjikY1IM6OFsD1OKhV1cnRv7sVb6qRL5sTFRhLpH1i0OZSfAG7Vyl1-4NRjDz3Jij6e6DHavwzQTDzll2o1J9sNTeZl/s72-c/callinganton.jpg",
+      "lang": "EN",
+      "source": "freejazzblog.org",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "James Brandon Lewis / Red Lily – Calling Antonín",
+      "original_title": "James Brandon Lewis/Red lily - Calling Antonín (Tao Forms, 2026)",
+      "summary": "Trzecia część cyklu Red Lily saksofonisty Jamesa Brandona Lewisa to głęboki ukłon w stronę romantycznego dziedzictwa Antonín Dvořáka i jego wpływów na czarną muzykę amerykańską. Kompozycje łączą rygorystyczną formę historyczną z wolną improwizacją i surowym, uniwersalnym brzmieniem instrumentu. Płyta stanowi mistrzowską syntezę tradycji i nowoczesnych poszukiwań awangardowych.",
+      "tags": [
+        "nu-jazz",
+        "awangarda",
+        "free jazz"
+      ]
+    },
+    {
+      "id": "688c6c62be9da2",
+      "category": "literature",
+      "url": "https://lithub.com/lit-hub-daily-december-23-2026/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/austenemma.jpg",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Notatniki Nathaniela Hawthorne'a jako zapis twórczego kryzysu",
+      "original_title": "Lit Hub Daily: December 23, 2026",
+      "summary": "Eseistyczne spojrzenie na prywatne dzienniki Nathaniela Hawthorne'a z okresu, gdy uważał się za artystycznego rozbitka. Tekst analizuje mechanizmy powstawania literatury introspektywnej z pozycji outsidera i porażki. To fascynujący wgląd w warsztat psychologiczny pisarza epoki poprzedzającej nowoczesność.",
+      "tags": [
+        "esej",
+        "dzienniki",
+        "Lit Hub"
+      ]
+    },
+    {
+      "id": "51f6fef37210c5",
+      "category": "science",
+      "url": "https://www.botany.one/science-shared-december-19",
+      "image": "https://storage.ghost.io/c/2e/eb/2eeb2fa9-78ad-4718-9c6b-8b5b05545bf6/content/images/2026/12/PlantScience.jpg",
+      "lang": "EN",
+      "source": "botany.one",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Wybór kwiatów o najlepszym słuchu: akustyczna echa w zapylaniu przez nietoperze",
+      "original_title": "Science Shared: December 19",
+      "summary": "Artykuł w New Phytologist analizuje, jak wewnątrzgatunkowa zmienność w strukturze kwiatów wpływa na ich zdolność do odbijania ultradźwięków emitowanych przez nietoperze. Badanie rzuca nowe światło na fitoakustykę i mechanizmy ewolucyjne, w których echo ułatwia ssakom lokalizację nektarodajnych roślin. Odkrycie to pogłębia zrozumienie skomplikowanej, akustycznej bazy interakcji międzygatunkowych w ekosystemach neotropikalnych.",
+      "tags": [
+        "fitoakustyka",
+        "ultradźwięki",
+        "ekologia roślin"
+      ]
+    },
+    {
+      "id": "e8a401c8547447",
+      "category": "science",
+      "url": "https://quantumzeitgeist.com/mit-vacuum-fluctuations-hidden-quantum-property",
+      "image": "https://quantumzeitgeist.com/wp-content/uploads/vacuum-fluctuations-reveal-a-hidden-quantum-property-of-1200x630.jpg",
+      "lang": "EN",
+      "source": "quantumzeitgeist.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Fluktuoce próżni ujawniają ukrytą własność kwantową ciał stałych",
+      "original_title": "Vacuum Fluctuations Reveal A Hidden Quantum Property Of Solids",
+      "summary": "Naukowcy z MIT wykazali, że interakcja między strumieniem magnetycznym obwodu a układem elektronicznym pozwala zmierzyć metrykę kwantową ciał stałych. Przewidywana siła odpychająca, wynikająca z fluktuacji próżni, różni się zasadniczo od klasycznego efektu Casimira i skaluje się w unikalny sposób z powierzchnią. Badanie otwiera nowe drogi w badaniu fundamentalnych własności stanu podstawowego materii kwantowej.",
+      "tags": [
+        "efekt Casimira",
+        "fluktuacje próżni",
+        "fizyka kwantowa"
+      ]
+    },
+    {
+      "id": "dfa2e6521f3ff3",
+      "category": "science",
+      "url": "https://xenospectrum.com/en/gpt-ada-physics-preprints-ai-disclosure",
+      "image": "https://media.xenospectrum.com/openai_gpt_ada_physics_cosmology_lattice_1567306d37.webp",
+      "lang": "EN",
+      "source": "xenospectrum.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Sztuczna inteligencja a modele przyspieszającej ekspansji wszechświata w teorii M",
+      "original_title": "OpenAI's GPT-Ada Aids Two Long-Standing Theoretical Physics Problems, Including a Model of Accelerating Cosmic Expansion | XenoSpectrum",
+      "summary": "Nowe prace teoretyczne z użyciem zaawansowanych modeli AI badają stabilność kosmologicznych modeli de Sittera w oparciu o energię Casimira i ujemną krzywiznę. Badacze pokazują, jak kwantowe fluktuacje próżni pomagają utrzymać równowagę potencjału w teorii grawitacji kwantowej. Wyniki te przybliżają fizyków do spójnego opisu przyspieszającej ekspansji naszego wszechświata.",
+      "tags": [
+        "kosmologia",
+        "energia Casimira",
+        "grawitacja kwantowa"
+      ]
+    },
+    {
+      "id": "c4c670447cf11c",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/over-100-individually.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-25",
+      "title": "Interfejs kwantowy łączący ponad 100 atomów z nanowłóknem optycznym",
+      "original_title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+      "summary": "Japońscy fizycy opracowali architekturę kwantową, która sprzęga ponad sto indywidualnie adresowalnych atomów cezu z pojedynczym światłowodem nanometrycznym. Podejście to umożliwia precyzyjne wzbudzanie wyselekcjonowanych atomów za pomocą lasera i sprawne przechwytywanie emitowanych fotonów. Odkrycie stanowi solidny fundament pod skalowalne sieci kwantowe oraz rozproszone obliczenia kwantowe.",
+      "tags": [
+        "splątanie kwantowe",
+        "optyka kwantowa",
+        "komputery kwantowe"
+      ]
+    },
+    {
+      "id": "0b0b3f380832cc",
+      "category": "film",
+      "url": "https://theasc.com/news/inside-november-2026-asc-master-class-sandgren-mindel",
+      "image": "",
+      "lang": "EN",
+      "source": "theasc.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Materiałłość analogu: Warsztaty ASC Master Class z udziałem Linusa Sandgrena",
+      "original_title": "Nov '26 ASC Master Class: Shooting Film W/ Sandgren, Mindel",
+      "summary": "Artykuł dokumentuje kulisy prestiżowych warsztatów Amerykańskiego Stowarzyszenia Autorów Zdjęć Filmowych (ASC), skupiających się na fizycznej praktyce pracy z taśmą światłoczułą. Operatorzy Linus Sandgren i Dan Mindel wprowadzają uczestników w tajniki kontrastu między surową ziarnistością formatu 16mm a potęgą wielkoformatowego IMAX-a. Tekst stanowi rzetelne studium nad celowym wykorzystaniem właściwości chemicznych i mechanicznych taśmy w budowaniu narracji wizualnej.",
+      "tags": [
+        "taśmowa 16mm",
+        "cinematography",
+        "materialność filmu"
+      ]
+    },
+    {
+      "id": "33004258e3d091",
+      "category": "film",
+      "url": "https://electronicgroove.com/zihao-fang-interview-2026",
+      "image": "https://electronicgroove.com/wp-content/uploads/2026/12/Zihao-Fang-Press-Pic.webp",
+      "lang": "EN",
+      "source": "electronicgroove.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Zihao Fang o syntezie tradycji muzycznych i elektroakustyki w filmie",
+      "original_title": "Zihao Fang interview 2026",
+      "summary": "Wywiad z kompozytorem i producentem Zihao Fangiem, który łączy brzmienie tradycyjnego chińskiego instrumentu yangqin z zachodnią kompozycją i współczesnym sound designem. Artysta opowiada o procesie poszukiwania relacji między mikrotonową delikatnością a potężnym, kinowym miksem basowym. Rozmowa rzuca światło na nowoczesne podejście do partytury elektroakustycznej w kinie autorskim.",
+      "tags": [
+        "sound design",
+        "elektroakustyka",
+        "muzyka filmowa"
+      ]
+    },
+    {
+      "id": "4e0e35345c03d6",
+      "category": "film",
+      "url": "https://www.indiewire.com/features/craft/dune-part-three-cinematography-linus-sandgren-interview-1235235727",
+      "image": "",
+      "lang": "EN",
+      "source": "indiewire.com",
+      "origin": "web_discovery",
+      "date": "2026-12-25",
+      "title": "Czas a pamięć wizualna: Linus Sandgren i Matt Wallach o pracy nad taśmą 16mm",
+      "original_title": "DP Linus Sandgren and Colorist Matt Wallach on 'Dune: Part Three'",
+      "summary": "Renomowany operator Linus Sandgren oraz kolorysta Matt Wallach odsłaniają kulisy eksperymentów technologicznych i estetycznych na planie wielkich formatów oraz taśmy 16mm. Twórczy duet szczegółowo omawia, w jaki sposób specyficzna ziarnistość i gęstość cieni taśmy celuloidowej pozwalają fizycznie oddać subiektywny upływ czasu oraz nostalgiczne zniekształcenia pamięci. To pogłębiony esej o rzemiośle taśmy filmowej we współczesnym kinie wysokobudżetowym.",
+      "tags": [
+        "taśmowa 16mm",
+        "estetyka taśmy",
+        "kolorystyka"
+      ]
+    },
     {
       "id": "2f00cab5458af3",
       "category": "music",
@@ -4212,294 +4500,6 @@
         "ekopoetyka",
         "Philippe Rahmy",
         "geopoetyka"
-      ]
-    },
-    {
-      "id": "238a9531bf36fb",
-      "category": "literature",
-      "url": "https://poems.com/features/what-sparks-poetry/marialena-carr-on-poems-as-spells-words-as-talismans",
-      "image": "https://poems.com/wp-content/uploads/2026/12/HyperionCoverScaled.png",
-      "lang": "EN",
-      "source": "poems.com",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "Wiersze jako zaklęcia i grzybnie znaczeń: Marialena Carr o alchemii przekładu",
-      "original_title": "Marialena Carr on Poems as Spells / Words as Talismans – Poetry Daily",
-      "summary": "Autorka bada proces translatorski jako działanie performatywne, w którym wiersz staje się zaklęciem przekształcającym odbiór rzeczywistości przez nowy pryzmat językowy. W szkicu pojawia się intrygująca metafora przekładu jako podziemnej sieci mikoryzowej i biochemicznej wymiany sygnałów, wiążącej wieloznaczności w żywy organizm tekstu. To frapujący esej o materialności słowa, iteracyjnej lekturze i mykologicznej architekturze poetyckiego sensu.",
-      "tags": [
-        "teoria przekładu",
-        "poezja współczesna",
-        "humanistyka mykologiczna"
-      ]
-    },
-    {
-      "id": "cd3df84642b574",
-      "category": "literature",
-      "url": "https://africa.dailynewsegypt.com/somali-poetry-alliteration",
-      "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/somali-poetry-alliteration-featured.jpg",
-      "lang": "EN",
-      "source": "africa.dailynewsegypt.com",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "Rygor alliteracji i poetycka debata: tradycja somalijskiego gabay",
-      "original_title": "Somali poetry: one sound must open every line",
-      "summary": "Szkic przybliża surowe reguły somalijskiej poezji klasycznej, w której każdy wers musi opierać się na aliteracji tej samej głoski zachowywanej przez całą długość utworu. Tekst omawia m.in. słynny cykl Deelley zainicjowany przez Hadraawiego i Gaarriyego — polifoniczną debatę filozoficzną prowadzoną w rygorystycznej formie gabay. To cenne poszerzenie horyzontów w stronę pozaeuropejskich tradycji poezji formalnej i kombinatorycznej, w której dyscyplina dźwiękowa warunkuje siłę myśli.",
-      "tags": [
-        "poezja somalijska",
-        "formy wiersza",
-        "aliteracja"
-      ]
-    },
-    {
-      "id": "591435d9236fc6",
-      "category": "literature",
-      "url": "https://malyformat.com/2026/12/poscig-za-quadem-w-centrum-lublina/",
-      "image": "https://malyformat.com/wp-content/uploads/2026/12/quad_Matwiejczuk_Natalia-744x837.jpg",
-      "lang": "PL",
-      "source": "malyformat.com",
-      "origin": "rss_core",
-      "date": "2026-12-18",
-      "title": "„Pościg za quadem w centrum Lublina” na łamach Małego Formatu",
-      "original_title": "Pościg za quadem w centrum Lublina",
-      "summary": "Nowa proza opublikowana w niszowym piśmie literackim „Mały Format”, portretująca powidoki miejskiej codzienności i tożsamościowe pęknięcia bohatera. Tekst operuje oszczędną, zmysłową frazą skupioną na zderzeniu szklanych odbić biurowców z chropowatą materią peryferyjnego detalu. Publikacja reprezentuje nurt współczesnej polskiej prozy artystycznej badającej mikrostruktury miejskiego Umweltu poza schematami literatury komercyjnej.",
-      "tags": [
-        "Mały Format",
-        "polska proza",
-        "literatura współczesna"
-      ]
-    },
-    {
-      "id": "2d746afd4ab100",
-      "category": "film",
-      "url": "https://www.frieze.com/article/55th-oberhausen-short-film-festival",
-      "image": "",
-      "lang": "EN",
-      "source": "frieze.com",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "Widmowe krajobrazy Nabua: Krótkie metraże Apichatponga Weerasethakula w Oberhausen",
-      "original_title": "55th Oberhausen Short Film Festival | Frieze",
-      "summary": "Esej festiwalowy z prestiżowego Oberhausen analizujący krótkometrażowe arcydzieła Apichatponga Weerasethakula, na czele z nagrodzonym Grand Prix 'Listem do wujka Boonmee'. Tekst bada zderzenie rejestracji dokumentalnej i onirycznej fikcji w opuszczonych domach tajskiej prowincji, gdzie materialność taśmy staje się nośnikiem pamięci historycznej i duchologii. To wnikliwe spojrzenie na korzenie arcydzieła slow cinema oraz politykę estetyczną współczesnego azjatyckiego kina art-house'owego.",
-      "tags": [
-        "Apichatpong Weerasethakul",
-        "kino eksperymentalne",
-        "slow cinema"
-      ]
-    },
-    {
-      "id": "0221dd87d8d63d",
-      "category": "film",
-      "url": "https://www.pastemagazine.com/music/film-scores/the-best-film-scores-of-the-2020s-so-far",
-      "image": "https://www.pastemagazine.com/wp-content/uploads/2026/11/24/filmscores2020swebsitev2.jpg",
-      "lang": "EN",
-      "source": "pastemagazine.com",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "Soniczne krajobrazy dekady: Radykalna partytura filmowa według Miki Levi i współczesnych wizjonerów",
-      "original_title": "The best film scores of the 2020s so far",
-      "summary": "Zestawienie najważniejszych ścieżek dźwiękowych lat dwudziestych XXI wieku, na czele z eksperymentalnymi poszukiwaniami Miki Levi. Artykuł analizuje niekonwencjonalne zderzenia dysonansowych syntezatorów, instrumentów dętych drewnianych i preparowanych instrumentów perkusyjnych, które burzą konwencje tradycyjnej muzyki filmowej. Znakomity punkt wyjścia do dyskusji o awangardowej elektroakustyce i radykalnym sound designie przejmującym rolę wiodącego narratora obrazu.",
-      "tags": [
-        "Mica Levi",
-        "ścieżka dźwiękowa",
-        "elektroakustyka"
-      ]
-    },
-    {
-      "id": "f41024adf0006b",
-      "category": "art",
-      "url": "https://www.dariamag.com/home/still-in-sound",
-      "image": "http://static1.squarespace.com/static/5dade78ef3de04278ab5b4e8/5dae15efa1b6605ac7810d7a/6b20a2d22dfe39779647e81e/1797351020157/IMG_8664-1_Jose+Antonio+image.png?format=1500w",
-      "lang": "EN",
-      "source": "dariamag.com",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "Still in Sound: Malarstwo Color Field Clyfforda Stilla przełożone na dźwięk i interaktywne wideo",
-      "original_title": "Still in Sound — DARIA: Denver Art Review, Inquiry & Analysis",
-      "summary": "Wystawa w Clyfford Still Museum w Denver bada soniczne i materialne rezonanse monumentalnego malarstwa ekspresjonizmu abstrakcyjnego. Kompozytor Michael Schumacher tłumaczy fakturę szpachli i wielkie płaszczyzny barwne Stilla na przestrzenne kompozycje elektroakustyczne, a Phillip David Stearns przekształca interakcję odbiorców w generatywne wideo. Ekspozycja wnikliwie redefiniuje dziedzictwo Color Field w kontekście współczesnej architektury dźwięku i synestezji.",
-      "tags": [
-        "sound art",
-        "Color Field",
-        "instalacja interaktywna"
-      ]
-    },
-    {
-      "id": "4d7577edda1574",
-      "category": "art",
-      "url": "https://ahc.leeds.ac.uk/media/news/article/3147/shortlisted-artists-announced-for-fuam-graduate-art-prize-2026",
-      "image": "https://ahc.leeds.ac.uk/images/FUAM_2026_800px_x_400px_JPG.jpg",
-      "lang": "EN",
-      "source": "ahc.leeds.ac.uk",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "FUAM Graduate Art Prize: Rzeźbiarskie formy grzybni i bio-druk Laury Gooch",
-      "original_title": "Shortlisted artists announced for FUAM Graduate Art Prize 2026 | Faculty of Arts, Humanities and Cultures | University of Leeds",
-      "summary": "Praktyka artystyczna Laury Gooch sytuuje się na styku rygorystycznego bio-artu, procesualnej rzeźby i badań nad inteligencją nie-ludzką. Twórczyni oddaje kontrolę kompozycyjną organizmom żywym, hodując grafiki bakteryjne oraz rzeźby z grzybni przerastającej włókna odpadowego denimu. Praca stanowi frapujący wgląd w adaptacyjne zachowania strzępkowe jako generatywnego partnera w formowaniu nowej ekologii materii.",
-      "tags": [
-        "bio-art",
-        "grzybnia",
-        "rzeźba procesualna"
-      ]
-    },
-    {
-      "id": "f3181d09ba0934",
-      "category": "art",
-      "url": "https://freeyork.org/design/design-miami-highlights",
-      "image": "https://cdn.freeyork.org/wp-content/uploads/2026/12/design-miami-highlights-freeyork-1.jpg",
-      "lang": "EN",
-      "source": "freeyork.org",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "Lasy ze szkła i grzybni: Rzeźbiarska fuzja mikrobiologii i surowej materii",
-      "original_title": "Design Miami Highlights: 15 Mycelium And Glass Forests",
-      "summary": "Zestawienie projektów eksplorujących estetykę podwodnych biotopów, ściółki leśnej oraz struktur komórkowych obserwowanych pod mikroskopem. Twórcy tacy jak Chris Schanck zderzają surowe materiały, folie aluminiowe i żywice z organicznymi formami grzybni, kreując hybrydowe, narastające obiekty rzeźbiarskie. Zjawisko to idealnie wpisuje się w nurt ekologii materiałowej, zacierając granicę między martwym artefaktem a rosnącą formą biologiczną.",
-      "tags": [
-        "material ecology",
-        "biomateriały",
-        "rzeźba organiczna"
-      ]
-    },
-    {
-      "id": "8476fe2dd9ada0",
-      "category": "music",
-      "url": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026",
-      "image": "",
-      "lang": "EN",
-      "source": "daily.bandcamp.com",
-      "origin": "rss_core",
-      "date": "2026-12-18",
-      "title": "Najważniejsze albumy współczesnej klasyki według Bandcamp Daily",
-      "original_title": "The Best Contemporary Classical Music of 2026",
-      "summary": "Przegląd roczny skupiający najistotniejsze zjawiska na styku nowej muzyki kameralnej, współczesnej kompozycji i elektroakustyki. Zestawienie wyróżnia pozycje wykraczające poza filharmoniczne schematy, kładąc nacisk na bezkompromisowe formy i poszukiwania barwowe. To bezcenny przewodnik po niszowych wydawnictwach kompozytorskich, które definiują aktualny język awangardy.",
-      "tags": [
-        "muzyka współczesna",
-        "awangarda",
-        "kompozycja"
-      ]
-    },
-    {
-      "id": "999ba5075ba5a6",
-      "category": "music",
-      "url": "https://stereogum.com/2541078/the-10-best-experimental-albums-of-2026/lists/year-in-review/2026-in-review",
-      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/BEST_EXP_ALBUMS.jpg",
-      "lang": "EN",
-      "source": "stereogum.com",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "Monumentalny minimalizm i soniczne medytacje: eksperymentalny rok w pigułce",
-      "original_title": "Best Experimental Albums Of 2026: See Our Critic's List",
-      "summary": "Kuratorskie podsumowanie wybitnych płyt eksperymentalnych, na czele z późnymi dziełami minimalistycznej pionierki Éliane Radigue zinterpretowanymi przez Dafne Vicente-Sandoval i Charlesa Curtisa. Tekst eksploruje zjawisko powolnego rezonansu, od dźwięków syntezy modularnej po kontemplacyjne drony Sarah Davachi i Kali Malone. To wnikliwy wgląd w twórczość stawiającą czystość fali dźwiękowej i akustyczną uważność na pierwszym miejscu.",
-      "tags": [
-        "dron",
-        "éliane radigue",
-        "minimalizm"
-      ]
-    },
-    {
-      "id": "1ff90d208f6461",
-      "category": "music",
-      "url": "https://igloomag.com/newswire/ian-hawgood-residency-patterns-and-their-molecular-interactions-audiobulb",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/ian-hawgood-residency-patters-feat.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-18",
-      "title": "Ian Hawgood w EMS Stockholm: mikrointerakcje syntezatorów Serge i SYNTRX",
-      "original_title": "Ian Hawgood :: residency patterns and their molecular interactions (Audiobulb)",
-      "summary": "Wydany nakładem oficyny Audiobulb album dokumentuje improwizowane sesje Iana Hawgooda zarejestrowane podczas rezydencji w legendarnym studiu EMS w Sztokholmie. Artysta bada złożone interakcje modularnego systemu Serge oraz EMS SYNTRX, destylując surowy analogowy sygnał w organiczną tkankę dźwiękową. Dzieło stanowi wzorcowy przykład subtelnego rzeźbienia materii elektronicznej i modularnej elektroakustyki.",
-      "tags": [
-        "modular synth",
-        "ems sztokholm",
-        "elektroakustyka"
-      ]
-    },
-    {
-      "id": "369f7fb9fa4c9a",
-      "category": "music",
-      "url": "https://thequietus.com/quietus-reviews/on-fillmore-inferno-review/",
-      "image": "",
-      "lang": "EN",
-      "source": "thequietus.com",
-      "origin": "rss_core",
-      "date": "2026-12-18",
-      "title": "On Fillmore – „Inferno”: teksturalna alchemia kontrabasu i perkusji",
-      "original_title": "On Fillmore – Inferno",
-      "summary": "Darin Gray i Glenn Kotche, znani m.in. ze współpracy z Jimem O’Rourke, powracają z albumem w ramach projektu On Fillmore. Płyta dekonstruuje akustyczne brzmienie kontrabasu i perkusjonaliów, przekształcając je w pełną napięcia, elektroakustyczną i perkusyjną materię. Recenzja w The Quietus precyzyjnie analizuje ten rygorystyczny dialog między wolną improwizacją a precyzyjną dynamiką new music.",
-      "tags": [
-        "free improv",
-        "kontrabas",
-        "nowa muzyka"
-      ]
-    },
-    {
-      "id": "ee6a9f137eb75e",
-      "category": "music",
-      "url": "https://klofmag.substack.com/p/klof-mags-albums-of-the-year-folk",
-      "image": "https://substackcdn.com/image/fetch/$s_!jyxH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62859cdd-17df-4c98-b4c6-6ef001edf2bb_1000x1000.jpeg",
-      "lang": "EN",
-      "source": "klofmag.substack.com",
-      "origin": "web_discovery",
-      "date": "2026-12-18",
-      "title": "KLOF Mag: eksperyment, rezonans i elektroakustyczny trans",
-      "original_title": "KLOF Mag’s Albums of the Year (Folk, Experimental, Jazz, Ambient)",
-      "summary": "Autorskie zestawienie albumów sytuujących się na przecięciu awangardowego folku, dronu i radykalnego eksperymentu dźwiękowego. Wśród wyróżnionych projektów znalazły się m.in. współpraca Colina Stetsona z dudziarką Brìghde Chaimbeul oraz wspólny materiał Félicii Atkinson i Christiny Vantzou. Artykuł jest świętem bezkompromisowej kreacji, operującej preparowanymi instrumentami tradycyjnymi i głębokim sound designem.",
-      "tags": [
-        "colin stetson",
-        "felicia atkinson",
-        "awangarda"
-      ]
-    },
-    {
-      "id": "8cdc8a6c24caa5",
-      "category": "literature",
-      "url": "https://lithub.com/the-award-winning-novels-of-2026/",
-      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Award-Winning-Novels.png",
-      "lang": "EN",
-      "source": "lithub.com",
-      "origin": "rss_core",
-      "date": "2026-12-18",
-      "title": "Nagrodzone powieści 2026 roku",
-      "original_title": "The Award-Winning Novels of 2026",
-      "summary": "Przegląd najważniejszych wyróżnień literackich roku na łamach LitHub prezentuje wybitne, nieszablonowe dzieła prozatorskie. Artykuł omawia m.in. nagrodzoną Pulitzerem opowieść o upadłym aniele na polach I wojny światowej oraz postapokaliptyczną wizję M. Johna Harrisona. Zestawienie stanowi doskonały kompas dla poszukiwaczy pogłębionej współczesnej narracji artystycznej.",
-      "tags": [
-        "literatura",
-        "nagrody literackie",
-        "proza"
-      ]
-    },
-    {
-      "id": "5a0741d4332b6a",
-      "category": "literature",
-      "url": "https://lithub.com/14-great-queer-books-from-2026/",
-      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/FLESH.jpg",
-      "lang": "EN",
-      "source": "lithub.com",
-      "origin": "rss_core",
-      "date": "2026-12-18",
-      "title": "14 wybitnych książek o wrażliwości queer z 2026 roku",
-      "original_title": "14 Great Queer Books from 2026",
-      "summary": "Starannie wyselekcjonowane zestawienie prozy eksplorującej alternatywne tożsamości i liminalne przestrzenie ludzkiego doświadczenia. Tekst dotyka unikalnych poetyk i eksperymentów formalnych we współczesnej narracji anglosaskiej. To cenne źródło inspiracji dla czytelników poszukujących głębi psychologicznej i odmiennych punktów widzenia w literaturze.",
-      "tags": [
-        "proza",
-        "wrażliwość queer",
-        "literatura współczesna"
-      ]
-    },
-    {
-      "id": "e34f3645ea58f5",
-      "category": "literature",
-      "url": "https://lithub.com/how-and-why-to-stay-grounded-when-making-art/",
-      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Welcome-the-In-Between-Image-2-1.jpg",
-      "lang": "EN",
-      "source": "lithub.com",
-      "origin": "rss_core",
-      "date": "2026-12-18",
-      "title": "Jak i dlaczego zachować zakorzenienie podczas tworzenia sztuki",
-      "original_title": "How (and Why) to Stay Grounded When Making Art",
-      "summary": "Esej o procesie twórczym i kondycji artysty w obliczu nieustannych życiowych i intelektualnych transformacji. Autor przypomina, że prawdziwa wartość sztuki rodzi się w uważnej obecności, a nie w samym dążeniu do celu. Tekst głęboko rezonuje z etosem kontemplacji i pracy nad materią języka oraz obrazu.",
-      "tags": [
-        "esej",
-        "proces twórczy",
-        "filozofia sztuki"
       ]
     }
   ]
