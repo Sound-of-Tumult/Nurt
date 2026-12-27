@@ -1,7 +1,295 @@
 {
-  "updated_at": "2026-12-26 20:52 UTC",
+  "updated_at": "2026-12-27 11:55 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "442fc0b5ddf244",
+      "category": "art",
+      "url": "https://www.instagram.com/p/DhP_GVdpTCB",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958843815_18376741414301490_2784159853254309699_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q3HYu72sqT0Q7kNvwE-z9Uf&_nc_oc=Adrn6ctCBaw8Wl2oLhGhY8Ow-DLs5SU1wYDJrzw-8_dG701UJl-owJuW2mdtHiVT-Ak&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=gjMzFGkY2Q1I2Ecy0F1zOA&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQbFiBeB844MqUolzxos9wDq8wSk6GzY0tiPJDthgdr7fw&oe=6B36D04E",
+      "lang": "ES",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Adaptacja systemów generatywnych w TouchDesigner z modelem GNM",
+      "original_title": "Tolch Design on Instagram: \"Adapté el nuevo sistema open-source de Google llamado GNM (Generative aNthropometric Model) para que…\"",
+      "summary": "Artykuł przedstawia praktyczny przewodnik po adaptacji otwartego modelu antropometrycznego Google w środowisku TouchDesigner. Twórca udostępnia skrypty oraz sekcję techniczną dedykowaną zaawansowanym shaderom GLSL i programowaniu w czasie rzeczywistym. Materiał stanowi cenne narzędzie dla artystów poszukujących nowych form cyfrowej dematerializacji postaci i przestrzeni.",
+      "tags": [
+        "TouchDesigner",
+        "GLSL shaders",
+        "sztuka generatywna"
+      ]
+    },
+    {
+      "id": "1af32d6ca3c1ca",
+      "category": "art",
+      "url": "https://www.instagram.com/reel/DhNPi1sg5a6",
+      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/952520763_18658628251000480_4710115383842428346_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&_nc_aid=0&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Bagv0lJXNCYQ7kNvwF3TKY_&_nc_oc=AdogiRtm65HCrMVZJ_F8TsZiBQ_C-HudVp2N4YL46MT4uD9cN-yI5UoIp1hIc2nz30c&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=aOHXabgntB6HyStYzMFCxA&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQZ6myU77fd-hsmGbZ_8_9c320o1eNZv5uzt5LPhRjcwLA&oe=6B36D2DF",
+      "lang": "EN",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Eksperymenty z systemami cząsteczek i śledzeniem twarzy w TouchDesignerze",
+      "original_title": "Stormy Pyeatte⛈ on Instagram: \"Lol 😝 this was really fun to make! I set myself this project to pull a few things I’ve been learning…\"",
+      "summary": "Krótka forma wideo dokumentuje proces badawczy łączący systemy cząsteczek, atraktory chaosu oraz interaktywne śledzenie twarzy za pomocą technologii MediaPipe. Autorka integruje te elementy w spójną instalację wizualną przy użyciu kodu GLSL wewnątrz TouchDesignera. Całość wpisuje się w poszukiwania na styku immersyjnej optyki i algorytmicznego czasu rzeczywistego.",
+      "tags": [
+        "TouchDesigner",
+        "GLSL shaders",
+        "kodowanie kreatywne"
+      ]
+    },
+    {
+      "id": "0fbc8c2e4c268a",
+      "category": "art",
+      "url": "https://ars.electronica.art/aeblog/en/2026/11/24/machines-like-us/",
+      "image": "",
+      "lang": "EN",
+      "source": "ars.electronica.art",
+      "origin": "rss_core",
+      "date": "2026-12-27",
+      "title": "Maszyny jak my: Filozofia autonomicznych biotopów i robotyki",
+      "original_title": "Machines Like Us",
+      "summary": "Esej bada ontologiczne granice między czystą maszyną a autonomicznym biotopem w kontekście współczesnej sztuki mediów. Analizuje moment, w którym system technologiczny przestaje być jedynie narzędziem, a zaczyna przejawiać cechy niezależnego organizmu. Tekst rezonuje z ideami sztucznych ekosystemów oraz nowoczesnej archeologii mediów.",
+      "tags": [
+        "Ars Electronica",
+        "autonomiczne biotopy",
+        "filozofia technologii"
+      ]
+    },
+    {
+      "id": "9394568eecadd1",
+      "category": "art",
+      "url": "https://we-make-money-not-art.com/the-museum-of-lost-technology/",
+      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/12/01_ReinventingTheSpindle_EbruKurbak_Floating_c_Steve-Boxall_ZERO-G_MIT-SEI.jpg",
+      "lang": "EN",
+      "source": "we-make-money-not-art.com",
+      "origin": "rss_core",
+      "date": "2026-12-27",
+      "title": "Muzeum utraconej technologii: Badanie sił fizycznych i materiałów",
+      "original_title": "The Museum of Lost Technology",
+      "summary": "Publikacja stawia fundamentalne pytanie o alternatywne ścieżki rozwoju technologicznego i badanie sił fizycznych za pomocą zapomnianych rzemiosł. Autorka analizuje tradycyjne techniki jako zaawansowane metody eksperymentowania z materią oraz strukturalnego poznania środowiska. Podejście to bliskie jest surowej materii oraz filozofii materialnej ekologii.",
+      "tags": [
+        "surowa materia",
+        "archeologia mediów",
+        "materialność"
+      ]
+    },
+    {
+      "id": "f2aa8afeee133c",
+      "category": "art",
+      "url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+      "image": "",
+      "lang": "EN",
+      "source": "dezeen.com",
+      "origin": "rss_core",
+      "date": "2026-12-27",
+      "title": "Przekształcenie garażu w przepuszczalne dla światła studio artystyczne",
+      "original_title": "Edward McCann Architects transforms 1980s garage into light-filled artist's studio",
+      "summary": "Architektoniczna adaptacja dawnego garażu na przestrzenne studio artystyczne opiera się na zastosowaniu poliwęglanowych latarni dachowych rozpraszających światło naturalne. Projekt dematerializuje surową, industrialną bryłę za pomocą miękkiej, optycznej gry refleksów i przejrzystości. Stanowi to doskonały przykład współczesnej architektonicznej zabawy optyką i światłem.",
+      "tags": [
+        "architektura światła",
+        "optika",
+        "przestrzeń artystyczna"
+      ]
+    },
+    {
+      "id": "10bbffde1be310",
+      "category": "literature",
+      "url": "https://www.irejournals.com/paper-details/1727254",
+      "image": "https://www.irejournals.com/images/logo.png",
+      "lang": "EN",
+      "source": "irejournals.com",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Zielone głosy: Agencja non-human w 'Sekretnym życiu drzew' Petera Wohllebena",
+      "original_title": "Green Voices: Engaging with Non-Human Agency in Peter Wohlleben’s The Hidden Life of Trees | IRE Journals",
+      "summary": "Artykuł analizuje postantropocentryczne podejście do świata roślin w ramach tak zwanego 'zwrotu wegetatywnego'. Badacze pochylają się nad roślinami jako świadomymi agentami zdolnymi do komunikacji, pamięci i podejmowania decyzji. Tekst pogłębia humanistyczną refleksję nad roślinami jako współtowarzyszami i pełnoprawnymi podmiotami ekologicznymi.",
+      "tags": [
+        "humanistyka roślinna",
+        "ekokrytyka",
+        "agencja non-human"
+      ]
+    },
+    {
+      "id": "3980c51844b3a4",
+      "category": "literature",
+      "url": "https://literaryreview.co.uk/oulipotastic",
+      "image": "https://literaryreview.co.uk/wp-content/lr-files/2013/12/Issue-397-April-2012-600x801.png?1798371985",
+      "lang": "EN",
+      "source": "literaryreview.co.uk",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Wiele subtelnych kanałów: Pochwała literatury potencjalnej",
+      "original_title": "Many Subtle Channels: In Praise of Potential Literature by Daniel Levin Becker - review by Andrew Hussey",
+      "summary": "Omówienie twórczości i historii legendarnej grupy Oulipo, stowarzyszenia pisarzy i matematyków celowo narzucających sobie rygorystyczne reguły formalne. Recenzja przybliża mechanizmy kombinatoryczne, takie jak palindromy, lipogramy czy rygorystyczne formy matematyczne w prozie. Artykuł stanowi doskonałe wprowadzenie do poetyki eksperymentu i twórczego ograniczenia.",
+      "tags": [
+        "OuLiPo",
+        "literatura potencjalna",
+        "kombinatoryka"
+      ]
+    },
+    {
+      "id": "da2ff4bd72d64a",
+      "category": "literature",
+      "url": "https://malyformat.com/2026/12/cwiczenia-z-afirmacji-5/",
+      "image": "https://malyformat.com/wp-content/uploads/2025/03/cwiczenia_z_afirmacji_sztafa-744x419.png",
+      "lang": "PL",
+      "source": "malyformat.com",
+      "origin": "rss_core",
+      "date": "2026-12-27",
+      "title": "Ćwiczenia z afirmacji (5)",
+      "original_title": "Ćwiczenia z afirmacji (5)",
+      "summary": "Kontemplacyjny tekst literacki osadzony w poetyce rzeki i żywiołowej natury, rejestrujący gwałtowne procesy erozji, przeobrażeń krajobrazu i działania wody. Utwór operuje rytmiczną, gęstą prozą, która wchodzi w bliski dialog z ekopoetyką i wrażliwością topograficzną. Publikacja ukazuje się na łamach 'Małego Formatu', nurtu niszowej esejotyki i prozy artystycznej.",
+      "tags": [
+        "ekopoetyka",
+        "proza kontemplacyjna",
+        "Mały Format"
+      ]
+    },
+    {
+      "id": "330156d98dfb36",
+      "category": "science",
+      "url": "https://quantum.ustc.edu.cn/index.php//node/1103",
+      "image": "",
+      "lang": "ZH",
+      "source": "quantum.ustc.edu.cn",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Blizny kwantowe i przełamywanie ergodyczności: mechanizmy w układach relatywistycznych i wielociałowych",
+      "original_title": "量子疤痕概念及进展 | 量子物理与量子信息研究部",
+      "summary": "Wykład na Uniwersytecie Nauki i Technologii Chin (USTC) poświęcony jest fenomenowi blizn kwantowych (quantum scars), które trwale tłumią kwantową ergodyczność i chronią stany przed pełną dekoherencją. Zjawisko to w zaskakujący sposób łączy trajektorie klasyczne z falami kwantowymi, umożliwiając zachowanie informacji o stanie początkowym w układach wielociałowych. Badania te stanowią kluczowy przyczółek w zrozumieniu granic termalizacji kwantowej oraz projektowaniu trwałych zasobów koherentnych.",
+      "tags": [
+        "blizny kwantowe",
+        "ergodyczność",
+        "fizyka kwantowa"
+      ]
+    },
+    {
+      "id": "ac3209be0092be",
+      "category": "science",
+      "url": "https://unfinishablemap.org/research/retrocausal-neural-firing-presentiment-2026-01-23",
+      "image": "https://unfinishablemap.org/logo_400x400.jpg",
+      "lang": "EN",
+      "source": "unfinishablemap.org",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Retrokauzalność w mechanice kwantowej a fizyczne modele asymetrii czasu",
+      "original_title": "Research Notes - Retrocausal Neural Firing and Presentiment Evidence | The Unfinishable Map",
+      "summary": "Opracowanie analizuje ontologiczne i formalne ramy retrokauzalności, ze szczególnym uwzględnieniem interpretacji transakcyjnej Cramera oraz formalizmu wektora dwustanowego (TSVF) Aharonova. Tekst konfrontuje matematyczne symetrie odwracalności czasu w mechanice kwantowej z hipotezami dwukierunkowego oddziaływania przyczynowo-skutkowego. Stanowi to rygorystyczne spojrzenie na granice klasycznej przyczynowości oraz fundamentalną strukturę strzałki czasu w fizyce teoretycznej.",
+      "tags": [
+        "retrokauzalność",
+        "interpretacje mechaniki kwantowej",
+        "natura czasu"
+      ]
+    },
+    {
+      "id": "f1ce3b0dd048be",
+      "category": "science",
+      "url": "https://www.unite.ai/gpt-ada-helps-physicists-model-cosmic-expansion-and-particle-forces",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/gpt-ada-helps-physicists-model-cosmic-expansion-and-particle-forces.webp",
+      "lang": "EN",
+      "source": "unite.ai",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Energia Casimira i fluktuacje próżni w stabilizacji przyspieszającej ekspansji kosmicznej",
+      "original_title": "GPT-Ada Helps Physicists Model Cosmic Expansion and Particle Forces – Unite.AI",
+      "summary": "Artykuł omawia nowy, analitycznie kontrolowany model w M-teorii, który wyjaśnia przyspieszoną ekspansję Wszechświata poprzez precyzyjne bilansowanie energii próżni. Kluczowym elementem konstrukcji jest ujemna energia Casimira wygenerowana przez kwantowe fluktuacje na torusie o skończonych wymiarach, równoważąca napięcia ścian domenowych i pól cechowania. Praca stanowi rzadki przykład ścisłego wyprowadzenia stabilnej geometrii de Sittera bezpośrednio z fundamentów fluktuacji kwantowych.",
+      "tags": [
+        "efekt Casimira",
+        "fluktuacje próżni",
+        "kosmologia teoretyczna"
+      ]
+    },
+    {
+      "id": "e78e0e39eb1a14",
+      "category": "science",
+      "url": "https://www.ejorgenson.com/podcast/justin-mast",
+      "image": "http://static1.squarespace.com/static/5d7e74f86296bc3b1127d545/5ffb51ac4bdf4d63ce60e933/6b2a94372306ae6de39f3114/1797954817078/Justin+mast.jpeg?format=1500w",
+      "lang": "EN",
+      "source": "ejorgenson.com",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Dekodowanie elektrofizjologii roślin: modele bazowe i bioelektryczny język flory",
+      "original_title": "The Man Who Talks to Plants: Justin Mast of Electric Plant Company — Eric Jorgenson",
+      "summary": "Rozmowa z Justinem Mastem dokumentuje rozwój biometrycznych sensorów i wielogatunkowych modeli uczenia maszynowego służących do ciągłego odczytu sygnałów bioelektrycznych drzew i roślin uprawnych. Projekt bada, w jaki sposób fale potencjałów czynnościowych i wariacyjnych kodują stany stresu, dostępności wody czy odpowiedzi na bodźce środowiskowe w czasie rzeczywistym. To krok milowy w stronę empirycznej translacji rozproszonej sygnalizacji neurobiologicznej roślin na mierzalne wzorce danych.",
+      "tags": [
+        "bioelektryczność roślin",
+        "sygnalizacja roślinna",
+        "neurobiologia roślin"
+      ]
+    },
+    {
+      "id": "1c369b0831baf5",
+      "category": "science",
+      "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71868?af=R",
+      "image": "",
+      "lang": "EN",
+      "source": "nph.onlinelibrary.wiley.com",
+      "origin": "rss_core",
+      "date": "2026-12-27",
+      "title": "Dynamika drzewnych przepływów metanu pod wpływem stresu zalaniowego w New Phytologist",
+      "original_title": "Dynamics of tree‐mediated methane fluxes by Ulmus americana and Salix nigra saplings exposed to short‐term flooding",
+      "summary": "Badanie opublikowane w czasopiśmie New Phytologist analizuje fizjologiczną dynamikę emisji metanu u młodych drzew Ulmus americana i Salix nigra poddanych krótkotrwałemu zalaniu. Naukowcy śledzą, jak architektura tkanek naczyniowych i zmiany w metabolizmie korzeni regulują transport gazów w warunkach anoksji glebowej. Praca rzuca nowe światło na aktywną rolę pni drzew jako selektywnych kanałów biofizycznych modyfikujących biogeochemiczne bilanse gazowe ekosystemów.",
+      "tags": [
+        "fizjologia roślin",
+        "New Phytologist",
+        "biofizyka"
+      ]
+    },
+    {
+      "id": "8d2f89480de3a1",
+      "category": "film",
+      "url": "http://www.xinhuanet.com/globe/20261221/e0306c7075d3481b8ff5c52ae53a52bc/c.html",
+      "image": "",
+      "lang": "ZH",
+      "source": "xinhuanet.com",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Duchy i szczeliny historii: Autorskie kino Azji Południowo-Wschodniej",
+      "original_title": "在海影节，看见影像里的东南亚_新华报刊-环球",
+      "summary": "Esej analizuje nową falę kina autorskiego z Azji Południowo-Wschodniej, odchodzącą od egzotyzacji na rzecz dekonstrukcji postkolonialnej traumy i pamięci. Przywołuje twórczość reżyserów powiązanych m.in. ze szkołą Apichatponga Weerasethakula, w tym Sompota Chidgasornpongse oraz Kamilę Andini, którzy łączą chłodną elektronikę, oniryzm i realizm magiczny. Tekst trafnie diagnozuje ewolucję języka wizualnego regionu – od kontemplacji dżungli po zderzenie tradycji z technologiczną współczesnością.",
+      "tags": [
+        "kino azjatyckie",
+        "Apichatpong Weerasethakul",
+        "slow cinema"
+      ]
+    },
+    {
+      "id": "028e189e0a02f1",
+      "category": "film",
+      "url": "https://dtf.ru/gamedev/5493006-sozdanie-zvuka-dlya-indi-igr",
+      "image": "https://api.dtf.ru/v2.9/cover/fb/c/5493006/1798372517/cover.jpg",
+      "lang": "RU",
+      "source": "dtf.ru",
+      "origin": "web_discovery",
+      "date": "2026-12-27",
+      "title": "Architektura dźwięku bez gotowych bibliotek: Od nagrań terenowych po psychoakustykę",
+      "original_title": "Как я создаю звук для инди-игр без стоков / от записи в поле до Steam. — Gamedev на DTF",
+      "summary": "Rygorystyczny warsztatowo przewodnik po projektowaniu dźwięku oparty wyłącznie na autorskich nagraniach terenowych Foley i syntezie modularnej. Autor omawia akustyczne manipulacje podświadomością odbiorcy, w tym iluzje słuchowe pokroju tonu Sheparda oraz dramaturgię nieliniową. To bezkompromisowe spojrzenie na elektroakustykę i inżynierię audio, kluczowe dla zrozumienia nowoczesnego sound designu.",
+      "tags": [
+        "sound design",
+        "psychoakustyka",
+        "elektroakustyka"
+      ]
+    },
+    {
+      "id": "76a04d251951b7",
+      "category": "film",
+      "url": "https://pelnasala.pl/modlitwa-za-umierajacych/",
+      "image": "https://pelnasala.pl/wp-content/uploads/2026/12/MODLITWA-ZA-UMIERAJACYCH_FOT.-LUKASZ-BAK_2-1-1-1.jpg",
+      "lang": "PL",
+      "source": "pelnasala.pl",
+      "origin": "rss_core",
+      "date": "2026-12-27",
+      "title": "Epidemia strachu i rygor formy – recenzja „Modlitwy za umierających”",
+      "original_title": "Od powietrza, głodu, ognia i wojny – recenzja filmu „Modlitwa za umierających”",
+      "summary": "Analiza posępnego dramatu historycznego badającego mechanizmy izolacji, paranoi i rozpadu więzi społecznych w obliczu nieznanej zarazy. Autorka recenzji zwraca uwagę na surowość formalną i powolne budowanie klaustrofobicznego napięcia w odciętej od świata wspólnocie. Tekst wpisuje się w nurt kina egzystencjalnego skupionego na moralnym i psychologicznym rozkładzie jednostki.",
+      "tags": [
+        "kino autorskie",
+        "egzystencjalizm",
+        "analiza filmowa"
+      ]
+    },
     {
       "id": "249b001d9350b1",
       "category": "art",
@@ -4211,294 +4499,6 @@
       "tags": [
         "TouchDesigner",
         "GLSL shaders",
-        "sztuka generatywna"
-      ]
-    },
-    {
-      "id": "ba98fdd02f3cc9",
-      "category": "art",
-      "url": "https://news.columbia.edu/news/summer-exhibitions-campus-take-viewers-global-trip",
-      "image": "",
-      "lang": "EN",
-      "source": "news.columbia.edu",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "Przekrój pustki i materii: „Your House” Olafura Eliassona na wystawie w Avery Library",
-      "original_title": "Summer Exhibitions on Campus Take Viewers on a Global Trip | Columbia News",
-      "summary": "Uniwersytet Columbia prezentuje studium architektonicznego przekroju, włączając do ekspozycji ikoniczną książkę artystyczną Olafura Eliassona „Your House” z 2006 roku. Dzieło składa się z 454 wycinanych laserowo kart, z których każda odpowiada milimetrowemu pionowemu cięciu przez strukturę rzeczywistego domu artysty w Kopenhadze. Praca stanowi mistrzowską kontemplację relacji między pełnią a pustką, przekształcając płaską sekwencję w trójwymiarowe, iluzoryczne doświadczenie przestrzenne.",
-      "tags": [
-        "Olafur Eliasson",
-        "książka artystyczna",
-        "architektura światła"
-      ]
-    },
-    {
-      "id": "d3fcd884dfce10",
-      "category": "music",
-      "url": "https://igloomag.com/newswire/markus-guentner-in-moll-reworks-black-knoll-editions",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/markus-guenntner-in-moll-reworks-25th-feat.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-20",
-      "title": "Markus Guentner – In Moll Reworks w Black Knoll Editions",
-      "original_title": "Markus Guentner :: In Moll Reworks (Black Knoll Editions)",
-      "summary": "Markus Guentner powraca do swoich siedmiu oryginalnych kompozycji, badając ich esencję po 25 latach ewolucji praktyki muzycznej. Wydawnictwo nakładem Black Knoll Editions nie jest zwykłym remakiem, lecz głęboką refleksją nad tożsamością dawnych struktur dźwiękowych. Album otwiera nowe ścieżki w obrębie współczesnego ambientu i mikrotonalnej kontemplacji.",
-      "tags": [
-        "ambient",
-        "muzyka elektroniczna",
-        "rework"
-      ]
-    },
-    {
-      "id": "a0af6e267cefb2",
-      "category": "music",
-      "url": "https://cdm.link/fbk-defiance/",
-      "image": "https://cdm.link/app/uploads/2026/12/fbk-crop.jpg",
-      "lang": "EN",
-      "source": "cdm.link",
-      "origin": "rss_core",
-      "date": "2026-12-20",
-      "title": "FBK – Defiance: technoidalna estetyka przetrwania",
-      "original_title": "On FBK’s new release, the techno sound of endurance",
-      "summary": "Najnowsze wydawnictwo projektu FBK eksploruje surowe oblicze techno jako fizycznego aktu oporu i akustycznej determinacji. Utwory kodują koncepcję przetrwania bezpośrednio w strukturze zniekształconych, gęstych faktur rytmicznych. To bezkompromisowa podróż w głąb surowej materii elektronicznej.",
-      "tags": [
-        "techno",
-        "elektronika",
-        "sound design"
-      ]
-    },
-    {
-      "id": "6b2b5d105a3d6f",
-      "category": "music",
-      "url": "https://igloomag.com/reviews/james-shinra-borough-ghoul-analogical-force",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/james-shinra-borough-ghoul-feat.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-20",
-      "title": "James Shinra – Borough Ghoul w Analogical Force",
-      "original_title": "James Shinra :: Borough Ghoul (Analogical Force)",
-      "summary": "James Shinra prezentuje materiał dla oficyny Analogical Force, osiągając nowy punkt zwrotny w swojej bezkompromisowej karierze elektro-acidowej. Płyta łączy precyzyjną, kunsztowną produkcję IDM z głębokim, ciemnym sub-basem oraz hipnotyczną strukturą rytmiczną. Wydawnictwo stanowi wzorcowy przykład współczesnej, inteligentnej elektroniki klubowej.",
-      "tags": [
-        "IDM",
-        "electro",
-        "analogical force"
-      ]
-    },
-    {
-      "id": "46d3a5ed4c4eed",
-      "category": "literature",
-      "url": "https://unfinishablemap.org/research/introspection-reliability-first-person-2026-01-15",
-      "image": "https://unfinishablemap.org/logo_400x400.jpg",
-      "lang": "EN",
-      "source": "unfinishablemap.org",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "Niezawodność introspekcji a metody pierwszoosobowe w badaniach doświadczenia",
-      "original_title": "Research Notes - Introspection Reliability and First-Person Methods | The Unfinishable Map",
-      "summary": "Tekst bada metodologiczne granice introspekcji oraz konfabulacji w oparciu o eksperymenty ze ślepotą wyboru i badania nad medytującymi. Kluczową metodą przezwyciężania tych ograniczeń staje się mikrophenomenologia Claire Petitmengin, wywodząca się z neuropheomenologii Francisco Vareli. Artykuł pokazuje, jak precyzyjne wywiady mogą docierać do przedrefleksyjnych struktur ludzkiego doświadczenia.",
-      "tags": [
-        "mikrofenomenologia",
-        "świadomość",
-        "metodologia"
-      ]
-    },
-    {
-      "id": "0fe861f4a3e822",
-      "category": "literature",
-      "url": "https://febs.onlinelibrary.wiley.com/doi/10.1002/1873-3468.70514?af=R",
-      "image": "",
-      "lang": "EN",
-      "source": "febs.onlinelibrary.wiley.com",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "Sztuka wewnątrz nauki: morfogeneza i merystem w architekturze roślin",
-      "original_title": "Art within science—the <fi>FEBS Letters</fi> 2026 cover contest - Mane - 2026 - FEBS Letters - Wiley Online Library",
-      "summary": "Zwycięska grafika konkursowa 'Il Duomo' autorstwa Vishwadeepa Mane bada matematyczną i fizyczną precyzję, z jaką rośliny formują swoje liście i merystemy wierzchołkowe. Badania łączą genetyczną regulację z mechaniką tkankową, ukazując, jak biologia osiąga symetrię i odporność strukturalną. To fascynujący punkt styków morfogenezy Turinga oraz estetyki form botanicznych.",
-      "tags": [
-        "morfogeneza",
-        "botanika",
-        "estetyka form"
-      ]
-    },
-    {
-      "id": "d69f16d9844f5e",
-      "category": "literature",
-      "url": "https://echogonewrong.com/stereoscopus-ii-matter-and-phenomenology-in-sound-art-at-the-arka-gallery",
-      "image": "https://echogonewrong.com/wp-content/uploads/2026/12/lefteris-krysalis.jpeg",
-      "lang": "EN",
-      "source": "echogonewrong.com",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "Stereoscopus II: Materia i fenomenologia w sztuce dźwięku",
-      "original_title": "STEREOSCOPUS II: matter and phenomenology in sound art at the Arka Gallery - Echo Gone Wrong",
-      "summary": "Sympozjum i wystawa site-specific analizują, w jaki sposób dźwięk staje się materialnym obiektem badań i wystawiennictwa. Wydarzenie stawia pytania o kuratorowanie uwagi w środowiskach cyfrowych oraz o to, jak słuchanie może stać się aktem świadectwa wobec świata pozaludzkiego. Program łączy praktyki spaceru sonicznego z refleksją nad fenomenologią percepcji.",
-      "tags": [
-        "sztuka dźwięku",
-        "fenomenologia",
-        "ekologia akustyczna"
-      ]
-    },
-    {
-      "id": "bbed25677f5864",
-      "category": "literature",
-      "url": "https://www.soundohm.com/product/curran-maritime-rites-4lp",
-      "image": "https://www.soundohm.com/data/products/2026-11/curran-maritime-rites-cover-jpg.jpg",
-      "lang": "EN",
-      "source": "soundohm.com",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "Alvin Curran i Maritime Rites: Teatry muzyczne w naturze",
-      "original_title": "Alvin Curran – Maritime Rites (4LP Box) – Soundohm",
-      "summary": "Monumentalne wydawnictwo 4LP dokumentuje nagrania z wschodniego wybrzeża USA, gdzie Alvin Curran przekształcił naturalne plenery i łodzie w żywe teatry muzyczne. W nagraniach uczestniczyła plejada wybitnych artystów nowej muzyki, w tym John Cage, Pauline Oliveros, Steve Lacy i George Lewis. Album stanowi arcydzieło elektroakustycznej współpracy z brzmieniami środowiskowymi.",
-      "tags": [
-        "muzyka eksperymentalna",
-        "field recording",
-        "awangarda"
-      ]
-    },
-    {
-      "id": "71cabd21b54791",
-      "category": "science",
-      "url": "https://scitechdaily.com/new-experiment-exposes-a-flaw-in-a-125-year-old-theory-of-light",
-      "image": "",
-      "lang": "EN",
-      "source": "scitechdaily.com",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "Zagadka efektu Casimira: fale gasnące obalają 125-letni model przewodnictwa metali Drudego",
-      "original_title": "New Experiment Exposes a Flaw in a 125-Year-Old Theory of Light",
-      "summary": "Eksperyment zespołu Umara Mohideena opublikowany w Physical Review A rzuca nowe światło na tzw. zagadkę Casimira, czyli wieloletnią rozbieżność między pomiarami kwantowego przyciągania nienaładowanych płyt a przewidywaniami elektrodynamiki. Badacze wyizolowali niskoczęstotliwościowe, s-spolaryzowane fale zanikające odbijające się od miedzi, udowadniając empiryczną nieskuteczność klasycznego modelu Drudego z 1900 roku w tym reżimie. Wyniki te mają fundamentalne znaczenie dla precyzyjnego opisu fluktuacji próżni kwantowej oraz zachowania pól elektromagnetycznych w nanoskali.",
-      "tags": [
-        "efekt Casimira",
-        "próżnia kwantowa",
-        "fale zanikające"
-      ]
-    },
-    {
-      "id": "72116c5e12a6d6",
-      "category": "science",
-      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
-      "lang": "EN",
-      "source": "quantamagazine.org",
-      "origin": "rss_core",
-      "date": "2026-12-20",
-      "title": "Dlaczego natura się rymuje: matematyczne echa i uniwersalizm równań fizyki",
-      "original_title": "Why Does Nature Rhyme?",
-      "summary": "Esej bada zjawisko niezwykłej formalnej zbieżności struktur matematycznych opisujących diametralnie różne zjawiska fizyczne, od dynamiki płynów po teorię pola i grawitację. Analiza wnika w ontologiczną naturę symetrii, zastanawiając się, czy powtarzalność równań wynika z obiektywnej oszczędności praw kosmosu, czy jest artefaktem ludzkiego aparatu poznawczego. Tekst stanowi głęboki namysł nad morfologią praw przyrody, wpisując się w tradycję dociekań Wignera nad niepojętą skutecznością matematyki.",
-      "tags": [
-        "filozofia fizyki",
-        "struktury matematyczne",
-        "teoria pola"
-      ]
-    },
-    {
-      "id": "7eaca61964cf33",
-      "category": "science",
-      "url": "https://www.gizmodo.jp/article/2612-plantleaf-low-cost-ultrasonic-device-for-plants",
-      "image": "https://media.loom-app.com/loom/2026/12/14/e333c3f3-c2cb-4d94-b262-08165bdc24ba/original.png?w=1200&h=630",
-      "lang": "JA",
-      "source": "gizmodo.jp",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "PlantLeaf: niskobudżetowa detekcja fitoakustycznych emisji ultradźwiękowych roślin",
-      "original_title": "高校生3人が作った「植物の声を聞く装置」、2,000ユーロの機材が20ユーロで可能に | ギズモード・ジャパン",
-      "summary": "Projekt nagrodzony na EUCYS demonstruje urządzenie PlantLeaf, które pozwala rejestrować emisje akustyczne zestresowanych roślin w pasmie 20–80 kHz przy ułamku kosztów aparatury laboratoryjnej. Rozwiązanie nawiązuje wprost do przełomowych badań Lilach Hadany z Uniwersytetu w Tel Awiwie, udowadniających wydawanie kliknięć kawitacyjnych w odpowiedzi na suszę i uszkodzenia mechaniczne. Otwarta architektura łączy ultradźwiękowy mikrofon z algorytmami filtracji szumów i pomiarem bioelektrycznym, demokratyzując eksperymentalną fitoakustykę.",
-      "tags": [
-        "fitoakustyka",
-        "komunikacja roślin",
-        "bioelektryczność"
-      ]
-    },
-    {
-      "id": "d85fa0076a4a57",
-      "category": "science",
-      "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/qa-how-40-years-of-loo.jpg",
-      "lang": "EN",
-      "source": "phys.org",
-      "origin": "rss_core",
-      "date": "2026-12-20",
-      "title": "Cztery dekady pętlowej grawitacji kwantowej: dyskretna tkanka czasoprzestrzeni",
-      "original_title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
-      "summary": "Wywiad podsumowuje 40-lecie rozwoju pętlowej grawitacji kwantowej (LQG), zapoczątkowanej przez sformułowanie nowych zmiennych przez Abhaya Ashtekara. Teoria ta redefiniuje czasoprzestrzeń jako nieciągłą sieć spinową o elementarnych kwantach pola powierzchni i objętości, eliminując osobliwości Wielkiego Wybuchu na rzecz odbicia kwantowego. Artykuł przybliża obecny stan badań nad unifikacją ogólnej teorii względności z mechaniką kwantową bez konieczności wprowadzania dodatkowych wymiarów.",
-      "tags": [
-        "grawitacja kwantowa",
-        "sieci spinowe",
-        "natura czasu"
-      ]
-    },
-    {
-      "id": "2daf6a14e0a426",
-      "category": "science",
-      "url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-hidden-polariz.jpg",
-      "lang": "EN",
-      "source": "phys.org",
-      "origin": "rss_core",
-      "date": "2026-12-20",
-      "title": "Odczyt ukrytych wzorów polaryzacji za pomocą kwantowych wiązek wektorowych",
-      "original_title": "Reading hidden polarization patterns with quantum light",
-      "summary": "Badacze opracowali metodę mapowania złożonych, przestrzennie zmiennych struktur polaryzacji w wiązkach światła przy użyciu korelacji kwantowych. Tak zwane wiązki wektorowe tworzą złożone topologicznie wiry i wzory polaryzacyjne, wykazując unikalne właściwości skupiania i oddziaływania z materią. Osiągnięcie otwiera drogę do ultraprecyzyjnej mikroskopii, zaawansowanej manipulacji optycznej w skali subfalowej oraz gęstego kodowania informacji w stanach fotonowych.",
-      "tags": [
-        "światło kwantowe",
-        "polaryzacja",
-        "optyka falowa"
-      ]
-    },
-    {
-      "id": "197a77bebe939a",
-      "category": "film",
-      "url": "https://www.impulsemagazine.com/articles/scores-and-scripts-public-gallery-london",
-      "image": "https://cdn.prod.website-files.com/69308f400b470c6c45731e6d/6b20b0bc2b48e9aa6b0b0f6a_6b20b05641439e9ce589dd62_scores-scripts-shuang-li-trunk-of-ammunition.webp",
-      "lang": "EN",
-      "source": "impulsemagazine.com",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "Partytury eksperymentalne i moving image: Aura Satz w Public Gallery",
-      "original_title": "\"Scores & Scripts\" at Public Gallery, London",
-      "summary": "Wystawa „Scores & Scripts” w londyńskiej Public Gallery skupia się wokół nowego wideoeseju Aury Satz zatytułowanego „An Auditory Arrow (Danger Music and Other Scores)”. Praca zrealizowana w archiwum Fluxusu (Luigi Bonotto Collection) we Włoszech analizuje historię radykalnej notacji dźwiękowej i eksperymentalnych partytur od lat 50. XX wieku. To fascynujące studium na styku sound artu, typografii i materialności partytury jako narzędzia transformacji percepcji słuchowej.",
-      "tags": [
-        "sound art",
-        "partytury graficzne",
-        "kino eksperymentalne"
-      ]
-    },
-    {
-      "id": "9069fbb1faf8ec",
-      "category": "film",
-      "url": "https://www.facebook.com/wfgcinematheque/posts/join-us-february-28-for-the-films-of-norman-mclaren-a-program-of-the-radical-fil/1794126659379659",
-      "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/958725629_2251363425458321_5357783672243550539_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=uoPyYEH0GS8Q7kNvwEepdFK&_nc_oc=AdpCHISkmTd1sC5VtUlAq6Woj6yC8vvRgXgnEfILmMOwHNvYaoJHTjbJ03WoPJ5bUKo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=fYesQOgUP09VQ7EcIn0gVQ&_nc_ss=7b30f&oh=00_AQWAOx_sf3U327Yp9ek4P__IhPB8EchtE_R7U33sJrymxQ&oe=6B2D803A",
-      "lang": "EN",
-      "source": "facebook.com",
-      "origin": "web_discovery",
-      "date": "2026-12-20",
-      "title": "Norman McLaren: Dźwięk syntetyczny i bezpośrednia materialność taśmy",
-      "original_title": "Dave Barber Cinematheque on Facebook: \"Join us February 28 for The Films of Norman McLaren, a program of the radical filmmaker’s experiment…\"",
-      "summary": "Retrospektywny program w Dave Barber Cinematheque przypomina pionierskie, bezkamerowe miniatury filmowe Normana McLarena, w tym legendarne „Dots” i „Loops”. Twórca tworzył w nich zarówno warstwę wizualną, jak i dźwiękową, rysując piórem i tuszem bezpośrednio na emulsji celuloidu oraz optycznej ścieżce dźwiękowej. Pokaz stanowi rzadką okazję do obcowania z radykalną fuzją syntezy graficzno-akustycznej i fizyczności analogowej taśmy filmowej.",
-      "tags": [
-        "Norman McLaren",
-        "dźwięk optyczny",
-        "animacja bezkamerowa"
-      ]
-    },
-    {
-      "id": "ff2d211c10d544",
-      "category": "art",
-      "url": "https://www.tokyoartsphere.com/en/article/mutek-jp-2026",
-      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/1Va69YKdq7/s-1500x1000_v-fms_webp_456dcc85-b6ac-4029-93a0-9186b9f184ca.jpg",
-      "lang": "EN",
-      "source": "tokyoartsphere.com",
-      "origin": "web_discovery",
-      "date": "2026-12-19",
-      "title": "MUTEK.JP: Plastikman, IRCAM i TouchDesigner w polifonicznej instalacji",
-      "original_title": "MUTEK.JP 2026 Prices and Times: Day Tickets at 10,000 Yen, PLASTIKMAN Installation Free | TOKYO ART SPHERE",
-      "summary": "Festiwal MUTEK Japan prezentuje instalację „Polyphonic Fermentation” projektu Plastikman, zrealizowaną we współpracy z twórcami środowiska TouchDesigner oraz paryskim instytutem IRCAM. Projekt stanowi rzadkie połączenie badań nad zaawansowaną akustyką i przetwarzaniem dźwięku z generatywną architekturą wizualną czasu rzeczywistego. Wydarzenie eksploruje granice wielokanałowej percepcji przestrzennej oraz fermentacji sonicznej na styku sztuki nowych mediów i technologii.",
-      "tags": [
-        "TouchDesigner",
-        "IRCAM",
         "sztuka generatywna"
       ]
     }
