@@ -1,7 +1,187 @@
 {
-  "updated_at": "2026-12-30 12:54 UTC",
+  "updated_at": "2026-12-30 22:57 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "e193db58874634",
+      "category": "literature",
+      "url": "https://lithub.com/bringing-the-mind-to-life-mrs-dalloway-on-screen/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-1.39.07-PM.png",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-30",
+      "title": "Ożywianie umysłu: „Pani Dalloway” na ekranie",
+      "original_title": "Bringing the Mind to Life: Mrs Dalloway on Screen",
+      "summary": "Esej analizuje niezwykłe wyzwania adaptacyjne związane z przeniesieniem modernistycznej prozy Virginii Woolf na język filmu. Autorka przygląda się, jak kinowe środki wyrazu mogą oddać strumień świadomości i subiektywny upływ czasu. Tekst stanowi głęboką refleksję nad transpozycją literatury artystycznej do medium wizualnego.",
+      "tags": [
+        "Virginia Woolf",
+        "adaptacja filmowa",
+        "strumień świadomości"
+      ]
+    },
+    {
+      "id": "8f83c57f62722e",
+      "category": "literature",
+      "url": "https://lithub.com/what-nathaniel-hawthornes-notebooks-reveal-about-his-creative-process/",
+      "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/nathaniel-hawthorne.png",
+      "lang": "EN",
+      "source": "lithub.com",
+      "origin": "rss_core",
+      "date": "2026-12-30",
+      "title": "Co notatniki Nathaniela Hawthorne'a ujawniają o jego procesie twórczym",
+      "original_title": "What Nathaniel Hawthorne’s Notebooks Reveal About His Creative Process",
+      "summary": "Artykuł zagląda w prywatne zapiski i dzienniki amerykańskiego klasyka, odsłaniając mechanizmy narodzin jego mrocznej prozy. Hawthorne rezygnuje z konwencjonalnej ścieżki kariery na rzecz introspekcji i literackiego odosobnienia w rodzinnym domu. Tekst rzuca światło na powolną, kontemplacyjną metodę budowania narracji i światów psychologicznych.",
+      "tags": [
+        "proces twórczy",
+        "dzienniki",
+        "proza psychologiczna"
+      ]
+    },
+    {
+      "id": "c36ae2a4dac7ed",
+      "category": "science",
+      "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71846?af=R",
+      "image": "",
+      "lang": "EN",
+      "source": "nph.onlinelibrary.wiley.com",
+      "origin": "rss_core",
+      "date": "2026-12-30",
+      "title": "Przed powstaniem galasa: jak złożenie jaj przez galasówkę przeprogramowuje transkryptom dębu",
+      "original_title": "Before the gall: cynipid wasp oviposition triggers dynamic remodeling of the oak transcriptome",
+      "summary": "Badanie opublikowane w „New Phytologist” analizuje molekularne mechanizmy wczesnej indukcji galasów po nakłuciu tkanki roślinnej przez błonkówki z rodziny Cynipidae. Wyniki ukazują, jak owad manipuluje ekspresją genów gospodarza, inicjując dynamiczną rekonfigurację procesów morfogenetycznych i obronnych rośliny. Praca rzuca nowe światło na biochemiczne i genetyczne przejmowanie kontroli nad rozwojem komórkowym drzew.",
+      "tags": [
+        "morfogeneza roślin",
+        "transkryptomika",
+        "New Phytologist"
+      ]
+    },
+    {
+      "id": "bf88fe650b8dbe",
+      "category": "science",
+      "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71825?af=R",
+      "image": "",
+      "lang": "EN",
+      "source": "nph.onlinelibrary.wiley.com",
+      "origin": "rss_core",
+      "date": "2026-12-30",
+      "title": "Typy funkcjonalne przepływu soków a skalowanie hydrauliki drzew w lasach tropikalnych",
+      "original_title": "Sapflow functional types enable trait‐based scaling of tree hydraulic behavior in a tropical forest",
+      "summary": "Praca z „New Phytologist” bada dynamikę transportu wody i przewodnictwa hydraulicznego w zróżnicowanych ekosystemach lasów tropikalnych. Autorzy wprowadzają ramy klasyfikacji oparte na cechach funkcjonalnych przepływu ksylemu, co pozwala precyzyjnie modelować reakcje drzewostanu na suszę i stres termiczny. Publikacja dostarcza kluczowych danych do zrozumienia biofizyki przepływów naczyniowych w skali makro.",
+      "tags": [
+        "biofizyka roślin",
+        "hydraulika ksylemu",
+        "New Phytologist"
+      ]
+    },
+    {
+      "id": "0c79b8811363f3",
+      "category": "science",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+      "lang": "EN",
+      "source": "quantamagazine.org",
+      "origin": "rss_core",
+      "date": "2026-12-30",
+      "title": "Asteroidy o skrajnej rotacji: fizyka ciał niebieskich opierających się rozpadowi",
+      "original_title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "summary": "Artykuł w „Quanta Magazine” przygląda się nowo odkrytym planetoidom wirującym z prędkościami przekraczającymi teoretyczną granicę spójności grawitacyjnej. Astrofizycy badają siły kohezji, naprężenia van der Waalsa oraz wewnętrzną mechanikę granularną, które zapobiegają ich rozerwaniu przez siły odśrodkowe. Zjawisko to zmusza do rewizji modeli mechaniki materii w próżni i ewolucji małych ciał Układu Słonecznego.",
+      "tags": [
+        "mechanika ciał niebieskich",
+        "astrofizyka",
+        "materia ziarnista"
+      ]
+    },
+    {
+      "id": "8befefa1a9ffdf",
+      "category": "science",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
+      "lang": "EN",
+      "source": "quantamagazine.org",
+      "origin": "rss_core",
+      "date": "2026-12-30",
+      "title": "Granice zwijania białek: Mohammed AlQuraishi o geometrii, interpretowalności i matematyce",
+      "original_title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "summary": "Wywiad z czołowym biologiem strukturalnym Mohammedem AlQuraishim podsumowuje transformację badań nad konformacją białek pod wpływem algorytmów uczenia maszynowego. Uczony wskazuje na konieczność zbudowania rygorystycznych podstaw matematycznych i modeli fizycznych, które wyjaśnią mechanizmy fałdowania zamiast opierać się wyłącznie na czarnoskrzynkowych predykcjach. Rozmowa stawia fundamentalne pytania o naturę dowodu i zrozumienia w nowoczesnej biofizyce.",
+      "tags": [
+        "biologia strukturalna",
+        "zwijanie białek",
+        "biofizyka"
+      ]
+    },
+    {
+      "id": "83b77eac597549",
+      "category": "science",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/pssb.70384",
+      "image": "",
+      "lang": "EN",
+      "source": "onlinelibrary.wiley.com",
+      "origin": "web_discovery",
+      "date": "2026-12-30",
+      "title": "Wpływ pola magnetycznego na ekscytony w strukturach półprzewodnikowych i kropkach kwantowych",
+      "original_title": "Effects of a Magnetic Field on Excitons in Semiconductors: Bulk, Quantum Wells, and Quantum Dots - Kotova - 2027 - physica status solidi (b) - Wiley Online Library",
+      "summary": "Przeglądowa publikacja w „physica status solidi (b)” naświetla dynamikę kwazicząstek ekscytonowych poddanych działaniu pól magnetycznych w materiałach objętościowych, studniach i kropkach kwantowych. Praca syntetyzuje zjawiska koherentnego transferu spinu, rozszczepienia Zeemana oraz kwantowego uwięzienia nośników ładunku. Zrozumienie tych oddziaływań ma fundamentalne znaczenie dla optoelektroniki kwantowej i manipulacji stanami kwantowymi materii skondensowanej.",
+      "tags": [
+        "fizyka kwantowa",
+        "ekscytony",
+        "kropki kwantowe"
+      ]
+    },
+    {
+      "id": "8be997e022d3bc",
+      "category": "film",
+      "url": "https://www.goldengatecurrent.com/article/craig-baldwin-san-francisco-s-beloved-underground-filmmaker-dies-at-74-c8ow56",
+      "image": "https://www.goldengatecurrent.com/article/craig-baldwin-san-francisco-s-beloved-underground-filmmaker-dies-at-74-c8ow56/opengraph-image?68f37bfbdff2fdc6",
+      "lang": "EN",
+      "source": "goldengatecurrent.com",
+      "origin": "web_discovery",
+      "date": "2026-12-30",
+      "title": "Pożegnanie Craiga Baldwina: Radykalna materialność taśmy 16 mm i kino undergroundowe",
+      "original_title": "Craig Baldwin, San Francisco’s Beloved Underground Filmmaker, Dies at 74 | Golden Gate Current",
+      "summary": "Artykuł podsumowuje dorobek zmarłego w wieku 74 lat Craiga Baldwina, ikony sanfranciskiego kina eksperymentalnego i twórcy legendarnego cyklu Other Cinema. Baldwin definiował kino poprzez rzemieślniczy montaż found footage oraz fizyczne cięcie i klejenie taśmy 16 mm, traktując pracę na celuloidzie jako akt ideologicznego i estetycznego oporu wobec cyfrowej homogenizacji. To przejmujące wspomnienie bezkompromisowego archiwisty i artysty, dla którego dotykowa natura analogowego medium stanowiła istotę filmowej poetyki.",
+      "tags": [
+        "kino eksperymentalne",
+        "taśma 16mm",
+        "found footage"
+      ]
+    },
+    {
+      "id": "18cee1d0f99a4b",
+      "category": "film",
+      "url": "https://www.inversejournal.com/film/the-house-is-black-1963-a-film-review-by-azmat-mushtaq",
+      "image": "",
+      "lang": "EN",
+      "source": "inversejournal.com",
+      "origin": "web_discovery",
+      "date": "2026-12-30",
+      "title": "„Dom jest czarny” (1963): Awangardowy esej poetycki Forugh Farrokhzad",
+      "original_title": "The House is Black (1963) — A Film Review by Azmat Mushtaq | Inverse Journal",
+      "summary": "Esej krytyczny analizuje 22-minutowe arcydzieło irańskiej poetki Forugh Farrokhzad, nakręcone na czarno-białej taśmie 16 mm w kolonii trędowatych Bababaghi. Film przekracza ramy tradycyjnego dokumentu etnograficznego, łącząc medytacyjny montaż, wstrząsający liryzm i surowy formalizm z głęboką refleksją nad kondycją ciała i wykluczeniem. Tekst pozwala na nowo docenić to kluczowe dzieło wczesnego modernizmu filmowego i prekursora irańskiej nowej fali.",
+      "tags": [
+        "esej filmowy",
+        "awangarda",
+        "taśma 16mm"
+      ]
+    },
+    {
+      "id": "48f0a2095a6945",
+      "category": "film",
+      "url": "https://pelnasala.pl/kto-otrzyma-wielka-sale-podsumowanie-20-festiwalu-piec-smakow-wg-gridu-pelnej-sali/",
+      "image": "https://pelnasala.pl/wp-content/uploads/2026/09/PS2026-1200x660-1.png",
+      "lang": "PL",
+      "source": "pelnasala.pl",
+      "origin": "rss_core",
+      "date": "2026-12-30",
+      "title": "Metafizyka i autorskie poszukiwania Azji: Podsumowanie 20. edycji Festiwalu Pięć Smaków",
+      "original_title": "Kto otrzyma Wielką Salę? – podsumowanie 20. festiwalu Pięć Smaków wg gridu Pełnej Sali",
+      "summary": "Przegląd krytyczny podsumowujący najważniejsze tytuły jubileuszowej edycji warszawskiego festiwalu kina azjatyckiego według redakcji Pełnej Sali. W zestawieniu wyróżniono m.in. bezkompromisowe formalnie dzieła reżyserów takich jak SABU („Pamięć uwięziona”) oraz kontemplacyjne poszukiwania tożsamościowe Zhanga Lü („Język ojczysty”), a także przypomniano monumenty kina pokroju „Eureki” Shinjiego Aoyamy. Artykuł stanowi wnikliwy drogowskaz po niszowym, medytacyjnym i formalnie wymagającym arthouse z Azji Wschodniej.",
+      "tags": [
+        "kino azjatyckie",
+        "slow cinema",
+        "art house"
+      ]
+    },
     {
       "id": "3ed27bd5fe2c44",
       "category": "art",
@@ -4320,186 +4500,6 @@
         "pomiar kwantowy",
         "optyka kwantowa",
         "dekoherencja"
-      ]
-    },
-    {
-      "id": "d1b64305c0acc3",
-      "category": "science",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aej8867",
-      "image": "",
-      "lang": "EN",
-      "source": "science.org",
-      "origin": "web_discovery",
-      "date": "2026-12-23",
-      "title": "Silnie sprzężone ultrakompresowane polaritony plazmonowe w temperaturach milikelwinowych",
-      "original_title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures | Science",
-      "summary": "Publikacja w „Science” opisuje zjawisko ekstremalnego, silnego sprzężenia światła i materii w reżimie ultrakompresji w mikroskopijnych samownękach plazmonowych schłodzonych niemal do zera bezwzględnego. Badania te demonstrują powstawanie hybrydowych stanów polarytonowych w warunkach, gdzie fluktuacje próżni kwantowej silnie modyfikują właściwości materiałowe. Stanowi to istotny krok w kierunku elektrodynamiki kwantowej wnęk (cavity QED) i kontrolowania faz materii kwantowej.",
-      "tags": [
-        "polaritony",
-        "Science",
-        "elektrodynamika kwantowa"
-      ]
-    },
-    {
-      "id": "3d3ac970b39ef6",
-      "category": "film",
-      "url": "https://journals.sagepub.com/doi/10.1177/17468477251413150?int.sj-abstract.similar-articles.2=",
-      "image": "",
-      "lang": "EN",
-      "source": "journals.sagepub.com",
-      "origin": "web_discovery",
-      "date": "2026-12-23",
-      "title": "Modernistyczny posthumanizm: Dialektyka automatyzmu i ożywienia materii w „Ulicy Krokodyli” Braci Quay",
-      "original_title": "Modernist Post-Humanism: The Dialectic of Human Automation and Non-Human Animation in the Quay Brothers’ Street of Crocodiles - Siamak Vahed, 2026",
-      "summary": "Studium filmoznawcze analizuje arcydzieło animacji poklatkowej Braci Quay przez pryzmat modernistycznego posthumanizmu i prozy Brunona Schulza. Autor bada napięcie między antropocentryczną narracją a nieantropomorficznym ruchem materii, ukazując mechanizmy automatyzacji ludzkiego życia i animizacji martwych przedmiotów. Praca stanowi rygorystyczne ujęcie ontologii ożywiania materii, kluczowej dla surrealistycznej i metafizycznej tradycji lalkowej.",
-      "tags": [
-        "Bracia Quay",
-        "animacja materii",
-        "Bruno Schulz"
-      ]
-    },
-    {
-      "id": "0d90979d8bf549",
-      "category": "film",
-      "url": "https://pelnasala.pl/festiwale-2026/",
-      "image": "https://pelnasala.pl/wp-content/uploads/2026/12/Kamienie-szlachetne-Header.jpg",
-      "lang": "PL",
-      "source": "pelnasala.pl",
-      "origin": "rss_core",
-      "date": "2026-12-23",
-      "title": "Festiwalowe odkrycia kina autorskiego: Przegląd najważniejszych nieodkrytych tytułów",
-      "original_title": "Podsumowanie roku 2026: TOP 10 festiwale",
-      "summary": "Kuratorskie zestawienie najciekawszych filmów obiegu festiwalowego pozbawionych dotąd szerokiej dystrybucji kinowej i streamingowej. Na liście znajduje się m.in. nowe dzieło Marka Jenkina, mistrza współczesnego kina operującego organiczną taśmą filmową i analogowym montażem dźwięku. Przegląd koncentruje się na kinie bezkompromisowym formalnie, poszukującym nowych środków wyrazu poza schematami komercyjnymi.",
-      "tags": [
-        "kino autorskie",
-        "Mark Jenkin",
-        "festiwale filmowe"
-      ]
-    },
-    {
-      "id": "9bb8c3d66018f5",
-      "category": "art",
-      "url": "https://derivative.ca/community-post/asset/spectralprism-free-generative-audio-reactive-tox-my-diage-bangkok-live-set",
-      "image": "https://derivative.ca/sites/default/files/styles/og_image/public/field/image/SpectralPrism_16x9_0.jpg",
-      "lang": "EN",
-      "source": "derivative.ca",
-      "origin": "web_discovery",
-      "date": "2026-12-23",
-      "title": "SpectralPrism: darmowy, generatywny patch audio-reaktywny dla TouchDesignera",
-      "original_title": "SpectralPrism, free generative audio-reactive TOX from my DIAGE Bangkok live set | Derivative",
-      "summary": "Autor udostępnia w pełni funkcjonalny, modularny patch `.tox` stworzony na potrzeby festiwalu muzycznego DIAGE w Bangkoku. Narzędzie generuje złożone, responsywne struktury wizualne sterowane bezpośrednio sygnałem fali dźwiękowej bez użycia zewnętrznych plików wideo. Jest to doskonała, gotowa do analizy baza wiedzy dla praktyków poszukujących zaawansowanej syntezy wizualnej w czasie rzeczywistym.",
-      "tags": [
-        "TouchDesigner",
-        "sztuka generatywna",
-        "wizualizacje audio"
-      ]
-    },
-    {
-      "id": "e33466d1d05606",
-      "category": "art",
-      "url": "https://ars.electronica.art/aeblog/en/2026/12/23/humans-machines-and-plenty-to-talk-about-that-was-2026/",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "rss_core",
-      "date": "2026-12-23",
-      "title": "Ludzie, maszyny i nowa perspektywa: Podsumowanie roku 2026 w Ars Electronica",
-      "original_title": "Humans, Machines, and Plenty to Talk About. That Was 2026.",
-      "summary": "Oficjalne podsumowanie minionego roku w ekosystemie Ars Electronica akcentuje monumentalne instalacje światła oraz przełomowe hybrydowe platformy badawcze. Tekst ukazuje, jak instytucja ta nieustannie poszerza granice między sztuką mediów, robotyką a spekulatywną nauką. To kluczowy przegląd najważniejszych tendencji w obszarze immersyjnej technologii i filozofii nowych mediów.",
-      "tags": [
-        "Ars Electronica",
-        "sztuka nowych mediów",
-        "instalacje świetlne"
-      ]
-    },
-    {
-      "id": "7a4d09f613993f",
-      "category": "art",
-      "url": "https://ars.electronica.art/aeblog/en/2026/12/03/cutting-edge-from-object-to-subject/",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "rss_core",
-      "date": "2026-12-23",
-      "title": "Od obiektu do podmiotu: Eksperymenty Ryoty Kuwakubo w Ars Electronica",
-      "original_title": "Cutting Edge: From Object to Subject",
-      "summary": "Artykuł analizuje instalację 'Nicodama' autorstwa Ryoty Kuwakubo, badając mechanizmy przypisywania cech ludzkich nienarodzonym formom i przedmiotom. Ekspozycja dotyka fundamentalnych pytań o relacje między biologicznym odbiorcą a autonomicznym otoczeniem materialnym. Tekst wpisuje się w nurt poszukiwania nowych ontologii w sztuce współczesnej.",
-      "tags": [
-        "Ars Electronica",
-        "ontologia obiektu",
-        "sztuka interaktywna"
-      ]
-    },
-    {
-      "id": "f785b31eba1b3d",
-      "category": "art",
-      "url": "https://we-make-money-not-art.com/rixc-climate-imagination-multispecies-conviviality/",
-      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/11/0Brakfesten-invigning-16.jpg",
-      "lang": "EN",
-      "source": "we-make-money-not-art.com",
-      "origin": "rss_core",
-      "date": "2026-12-23",
-      "title": "Klimatyczna wyobraźnia i międzygatunkowa współobecność na festiwalu RIXC",
-      "original_title": "RIXC. Climate Imagination: multispecies conviviality",
-      "summary": "Relacja z festiwalu RIXC skupia się na spekulatywnych praktykach artystycznych redefiniujących naszą relację z przekształcającymi się ekosystemami Ziemi. Wydarzenie bada wyobraźnię jako narzędzie poznawcze pozwalające odczuć i przemyśleć na nowo sieci powiązań międzygatunkowych. To istotny głos w dyskusji nad ekologią polityczną i bio-artem.",
-      "tags": [
-        "bio-art",
-        "ekologia",
-        "międzygatunkowość"
-      ]
-    },
-    {
-      "id": "831122bc2bce6b",
-      "category": "art",
-      "url": "https://www.arts-in-the-city.com/279967-exposition-donation-mennour-musee-art-moderne-paris",
-      "image": "https://www.arts-in-the-city.com/wp-content/uploads/2026/12/donation-mennour-musee-art-moderne-paris-1.jpg",
-      "lang": "FR",
-      "source": "arts-in-the-city.com",
-      "origin": "web_discovery",
-      "date": "2026-12-23",
-      "title": "Wystawa darów kolekcji Mennour w Musée d'Art Moderne de Paris",
-      "original_title": "Exposition Donation Mennour au Musée d'Art Moderne de Paris",
-      "summary": "Prestiżowa ekspozycja w Paryżu stawia obok siebie instalacje Hichama Berrady, badającego chemiczne reakcje materii, oraz minimalistyczne poszukiwania przestrzenne Ann Veronica Janssens. Zestawienie to tworzy unikalne pole napięć wokół efemeryczności zjawisk optycznych, procesów naturalnych i surowej substancji. Wystawa stanowi wzorowy punkt odniesienia dla współczesnych poszukiwań dematerializacji przestrzeni.",
-      "tags": [
-        "Ann Veronica Janssens",
-        "sztuka współczesna",
-        "materia i światło"
-      ]
-    },
-    {
-      "id": "a73c814e31d6a7",
-      "category": "music",
-      "url": "https://acloserlisten.com/2026/12/15/acl-2026-top-ten-field-recording-soundscape/",
-      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/yoichi.jpg?fit=1200%2C1200&ssl=1",
-      "lang": "EN",
-      "source": "acloserlisten.com",
-      "origin": "rss_core",
-      "date": "2026-12-23",
-      "title": "Podsumowanie roku: Top 10 nagrań terenowych i pejzaży dźwiękowych 2026",
-      "original_title": "ACL 2026 ~ Top Ten Field Recording & Soundscape",
-      "summary": "Zestawienie najważniejszych wydań z obszaru soundscape i field recording minionego roku, obejmujące wyprawy soniczne od głębin oceanów po lodowce Antarktydy. To doskonały przewodnik po współczesnych dokumentacjach akustycznych środowiska i ekologii. Publikacja idealnie rezonuje z wrażliwością poszukującą organicznych materii dźwiękowych.",
-      "tags": [
-        "soundscape",
-        "field recording",
-        "ekologia akustyczna"
-      ]
-    },
-    {
-      "id": "9abd923be78c6d",
-      "category": "music",
-      "url": "https://acloserlisten.com/2026/12/14/acl-2026-top-ten-experimental/",
-      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/urn.jpg?fit=1200%2C1200&ssl=1",
-      "lang": "EN",
-      "source": "acloserlisten.com",
-      "origin": "rss_core",
-      "date": "2026-12-23",
-      "title": "Najlepsze płyty eksperymentalne 2026 roku według A Closer Listen",
-      "original_title": "ACL 2026 ~ Top Ten Experimental",
-      "summary": "Kluczowe podsumowanie niszowej sceny eksperymentalnej, które wyławia najbardziej bezkompromisowe i strukturalnie złożone albumy ostatnich miesięcy. Selekcja skupia się na twórcach przekraczających granice tradycyjnych gatunków i eksplorujących nowe terytoria brzmieniowe. Pozycja obowiązkowa dla śledzących awangardowe mutacje elektroakustyki.",
-      "tags": [
-        "muzyka eksperymentalna",
-        "awangarda",
-        "elektronika"
       ]
     }
   ]
