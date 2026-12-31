@@ -1,7 +1,367 @@
 {
-  "updated_at": "2026-12-31 13:00 UTC",
+  "updated_at": "2026-12-31 22:40 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "eb576475aa67b4",
+      "category": "art",
+      "url": "https://www.instagram.com/reel/Dhh2koKgS5Z",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/970806705_18670913800027856_2246950297277698875_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hwrNKuXYYVMQ7kNvwFPKzJ_&_nc_oc=AdrMJc1uY_z8rUMqi7H4OQYW_gF-15RbBwbAahbBPKFfwd86FdgpXP33kTYV22wcpZw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=k_kJZ7ZhE47uRm0HKtRBsg&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZoE-ZTxfsuulH_x5C2GxlJEnfvMUWLJPCDYwe4WrkVHg&oe=6B3CC313",
+      "lang": "EN",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Podwodny las z 2,75 miliona cząsteczek w TouchDesigner",
+      "original_title": "Herry_Shen on Instagram: \"An Underwater Forest Made of 2.75 Million Particles 🫧 Instagram 发布文案 What if you could touch light b…\"",
+      "summary": "Projekt „Lumen Grove V2.1” to interaktywny, generatywny ekosystem podwodny stworzony w całości w środowisku TouchDesigner. Miliony świetlnych cząsteczek i transparentne ryby reagują w czasie rzeczywistym na ruchy użytkownika oraz śledzenie plam. Praca ta poszerza granice immersyjnej cyfrowej ekologii i wizualnej dematerializacji przestrzeni.",
+      "tags": [
+        "TouchDesigner",
+        "sztuka generatywna",
+        "immersja"
+      ]
+    },
+    {
+      "id": "aee440253f4731",
+      "category": "art",
+      "url": "https://blog.dubspot.com/mirak-audio-atoma-2026",
+      "image": "https://blog.dubspot.com/images/blog/mirak-audio-atoma-2026/hero.jpg",
+      "lang": "EN",
+      "source": "blog.dubspot.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Mirak Audio Atoma: Przestrzenna stacja robocza i silnik fizyki dźwięku",
+      "original_title": "Mirak Audio Atoma: A Modular Workstation and Plugin Suite | Dubspot.com",
+      "summary": "Atoma to zaawansowany pakiet wtyczek oraz stacja modularna oparta na 3D Spatial Physics engine z trybem Gravity Well oraz padem morfującym XY. Narzędzie pozwala na pozycjonowanie dźwięków w przestrzeni binauralnej i płynne przejścia między odmiennymi stanami akustycznymi. Stanowi doskonały przykład syntezy fizyki fali i architektury dźwięku w produkcji eksperymentalnej.",
+      "tags": [
+        "akustyka",
+        "spatial audio",
+        "synteza modularna"
+      ]
+    },
+    {
+      "id": "06da6cd532894c",
+      "category": "art",
+      "url": "https://ekooooo.substack.com/p/unidentified-network-07-ayrtbh",
+      "image": "",
+      "lang": "EN",
+      "source": "ekooooo.substack.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Ayrtbh: Algorytmiczna architektonika dźwięku i procesy autonomiczne",
+      "original_title": "Unidentified Network 07 - ayrtbh - EKO's Substack",
+      "summary": "Chiński artysta dźwiękowy Ayrtbh bada płynne granice między muzyką, technologią a obliczeniami algorytmicznymi. Konstruuje systemy, w których dźwięk wyłania się z autonomicznych procesów, reguł i kodu programistycznego. Jego praktyka wpisuje się w nurt awangardowej kompozycji i poszukiwań niszowych struktur elektroakustycznych.",
+      "tags": [
+        "sound art",
+        "muzyka algorytmiczna",
+        "elektroakustyka"
+      ]
+    },
+    {
+      "id": "d6a578ffc7f6c8",
+      "category": "art",
+      "url": "https://thevergetoday.pages.dev/news/627687/artists-and-cern-explore-the-quantum-realm",
+      "image": "",
+      "lang": "EN",
+      "source": "thevergetoday.pages.dev",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Artystki i artyści w CERN: Wystawa „Quantum Visions” i subatomowy wymiar sztuki",
+      "original_title": "Artists and cern explore the quantum realm – Breaking News & Latest Updates 2026",
+      "summary": "Wystawa „Quantum Visions” w San Sebastián zgłębia fenomen kwantowej rzeczywistości w ramach Międzynarodowego Roku Nauki i Technologii Kwantowych. Prezentowane prace dawnych rezydentów artystycznych CERN przekładają złożoność teorii subatomowych na unikalne formy wizualne i konceptualne. To głęboki punkt styku między rygorem fizyki fundamentalnej a poszukiwaniami estetycznymi.",
+      "tags": [
+        "Arts at CERN",
+        "fizyka kwantowa",
+        "sztuka i nauka"
+      ]
+    },
+    {
+      "id": "6a4f4ddff62642",
+      "category": "art",
+      "url": "https://www.instagram.com/reel/Dhfj1R1O3QY",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958841796_18095419412701479_7882049857501194891_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ssz4h4rJoeIQ7kNvwGxyJmV&_nc_oc=AdpspntAHfSq2QBhRUGBQMoDkcawQfEqLHI9Mmk-AzCFPThWRz63F9iC92uYY6R2oaU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Yef_zibNS8AhnCqKXNA_8g&_nc_ss=7b70f&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQaoofAsRRaVWdJLfRHcVLhwI_P_YXmty06_xnRgeyXmKQ&oe=6B3CA441",
+      "lang": "EN",
+      "source": "instagram.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Interaktywny rezonans wodny sterowany gestem za pomocą TouchDesignera i VCV Rack",
+      "original_title": "MudMuddy on Instagram: \"手勢控制 - 水波的聲響 做了一個用手勢撥水、推動葉片就能製造聲響的互動作品 只要在鏡頭前輕輕揮手，水波就會推著落葉漂流，撞出清澈的五聲音階！ 用 Webcam 追蹤手部＋即時互動音效： ・張開手掌輕…\"",
+      "summary": "Instalacja autorstwa MudMuddy wykorzystuje śledzenie dłoni przez kamerę internetową do symulowania fal wodnych i uderzania w liście za pomocą biblioteki MediaPipe. System przesyła dane przez protokół OSC do VCV Rack, generując pentatoniczne, powietrzne rezonanse w czasie rzeczywistym. Praca łączy interaktywność mediów cyfrowych z organiczną fizyką fali.",
+      "tags": [
+        "TouchDesigner",
+        "VCV Rack",
+        "interaktywność"
+      ]
+    },
+    {
+      "id": "830d659f4b4061",
+      "category": "music",
+      "url": "https://linkedin.com/in/roxanneturcottemusicienne",
+      "image": "",
+      "lang": "EN",
+      "source": "linkedin.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Roxanne Turcotte – mistrzyni kanadyjskiej akusmatyki i rzeźby elektroakustycznej",
+      "original_title": "Roxanne Turcotte",
+      "summary": "Profil wybitnej kanadyjskiej kompozytorki i sound designerki mocno związanej z legendarnej wagi oficyną empreintes DIGITALes. Jej wielowymiarowe dzieła akusmatyczne eksplorują skrajne stany materii fonicznej oraz przestrzenne formy rzeźbienia dźwiękiem. To fundamentalna postać dla współczesnej elektroakustyki i eksploracji głębokiego pola słuchowego.",
+      "tags": [
+        "akusmatyka",
+        "elektroakustyka",
+        "empreintes DIGITALes"
+      ]
+    },
+    {
+      "id": "cd6edf90d690c4",
+      "category": "music",
+      "url": "https://uk.news.yahoo.com/10-best-experimental-albums-2026-140054562.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/42eade3bd04408fdc8a0ff350dfc7e412fe5a233aa51935e1cc3476911c555ae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheguardian_763%2Fbdb31ec907d2757a172c3ff3440934e8.jpg",
+      "lang": "EN",
+      "source": "uk.news.yahoo.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Najlepsze albumy eksperymentalne 2026 roku według magazynów podziemnych",
+      "original_title": "The 10 best experimental albums of 2026 - Yahoo News UK",
+      "summary": "Krytyczne zestawienie najważniejszych wydawnictw awangardowych minionego roku, w tym hipnotyzujące struktury ambientowo-dubowe oraz radykalne improwizacje. Artykuł dotyka najświeższych poszukiwań na styku mikrotonowości, field recordingu i mrocznej elektroniki. Stanowi doskonały przewodnik po niszowych zjawiskach fonograficznych.",
+      "tags": [
+        "muzyka eksperymentalna",
+        "ambient",
+        "wydawnictwa"
+      ]
+    },
+    {
+      "id": "bbd8c8a3e83a16",
+      "category": "music",
+      "url": "https://anxiousmagazine.pl/artykuly/top-2026-redakcja-anxious",
+      "image": "https://anxiousmagazine.pl/wp-content/uploads/2020/12/top-2026-front.jpg",
+      "lang": "PL",
+      "source": "anxiousmagazine.pl",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Podsumowanie roczne Anxious Magazine: spektralne eseje i drone",
+      "original_title": "TOP 2026 – Redakcja Anxious • Anxious Musick Magazine - industrial | experimental | ambient | drone | neofolk | noise | field recording | electroacoustic | moonmusick |",
+      "summary": "Głębokie nurkowanie w podziemne krajobrazy muzyki industrialnej, drone'owej oraz spektralnych esejów dźwiękowych za rok 2026. Redakcja prezentuje niszowe wydawnictwa o bezkompromisowym rygorze formalnym i unikalnej wrażliwości akustycznej. Tekst idealnie wpisuje się w poszukiwania trudnych, kontemplacyjnych form sonicznych.",
+      "tags": [
+        "muzyka współczesna",
+        "drone",
+        "awangarda"
+      ]
+    },
+    {
+      "id": "1f80fc211d7871",
+      "category": "music",
+      "url": "http://www.freejazzblog.org/2026/12/jon-irabagon-and-dan-oesterreicher.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkqXGW8CEmmSjgkPLtX_twJ-KF_tGQ8kXWbAf6gMv883Rqu5ejKaeEigcCJrd3Juz9wEnM5ggcYSULqBBVmqjRCHeenxn3SRuugQ3V7cIRRUbHQpvQ4Wun3KlXwDdN0p2ppiP2h7kF55fyHhY5GoKc3LP0BpspjQBE0y2oLMhYOieXLP1TMTIhwcpOGcff/s72-c/saturday.jpg",
+      "lang": "EN",
+      "source": "freejazzblog.org",
+      "origin": "rss_core",
+      "date": "2026-12-31",
+      "title": "Jon Irabagon i Dan Oesterreicher – surowa improwizacja na saksofony basowe",
+      "original_title": "Jon Irabagon and Dan Oesterreicher – Saturday’s Child (Irabbagast Records, 2026)",
+      "summary": "Zapis bezkompromisowego spotkania na żywo w chicagowskim Hungry Brain, eksplorujący ekstremalne rejestry saksofonów basowych i fletów. Muzycy budują gęstą, surową strukturę zakorzenioną w tradycji free jazzu i radykalnej improwizacji współczesnej. To potężna dawka fizycznej, nisko osadzonej materii dźwiękowej.",
+      "tags": [
+        "free jazz",
+        "improwizacja",
+        "saksofon basowy"
+      ]
+    },
+    {
+      "id": "291a4aba5a4523",
+      "category": "music",
+      "url": "https://igloomag.com/newswire/horizon-resonances-midnight-formations-not-yet-remembered",
+      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/Horizon-Resonances-Midnight-Formations-feat.jpg",
+      "lang": "EN",
+      "source": "igloomag.com",
+      "origin": "rss_core",
+      "date": "2026-12-31",
+      "title": "Horizon Resonances – Midnight Formations EP w labiryntach downtempo ambientu",
+      "original_title": "Horizon Resonances :: Midnight Formations EP (Not Yet Remembered)",
+      "summary": "Najnowsza minialbumowa forma od ukraińskiego producenta osadzonego w nastrojowych rejonach downtempo i ambientu. Utwory spajają żywe, kruche partie gitarowe z pulsującą, mroczną tkanką elektroakustyczną. Wydawnictwo ukazuje unikalne podejście do melancholijnej narracji fonicznej.",
+      "tags": [
+        "ambient",
+        "downtempo",
+        "elektronika"
+      ]
+    },
+    {
+      "id": "6de71f6ff3b2f9",
+      "category": "science",
+      "url": "https://www.youtube.com/watch?v=ELFpQSl3hk8",
+      "image": "https://i.ytimg.com/vi/ELFpQSl3hk8/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2026-12-31",
+      "title": "Instantony chromodynamiki kwantowej: pierwszy ślad przewidywania sprzed pół wieku",
+      "original_title": "QCD Instantons: First Hint of a 50-Year-Old Prediction",
+      "summary": "Współpraca ATLAS przy Wielkim Zderzaczu Hadronów zarejestrowała anomalię w niskoenergetycznych zderzeniach protonów, co może być pierwszym dowodem na występowanie kwantowych tuneli próżniowych. Obserwacja ta rzuca nowe światło na fundamentalne fluktuacje próżni oraz stabilność struktury czasoprzestrzeni. Wyniki te stanowią kluczowy krok w weryfikacji zaawansowanych modeli teorii pola i dynamiki cząstek.",
+      "tags": [
+        "fizyka kwantowa",
+        "fluktuacje próżni",
+        "cern"
+      ]
+    },
+    {
+      "id": "684bfb8491372b",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+      "image": "",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Ostrze mikroskopu ogniskuje światło podczerwone do wzbudzania tlenku węgla krok po kroku",
+      "original_title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+      "summary": "Badacze wykorzystali nanometryczne ostrze mikroskopu do precyzyjnego sterowania drganiami cząsteczek tlenku węgla za pomocą nieliniowej spektroskopii generacji sumy częstotliwości. Technika ta pozwala na bezprecedensowy wgląd w nieliniowe odpowiedzi wibracyjne na poziomie pojedynczych wiązań chemicznych. Odkrycie otwiera nowe perspektywy w dziedzinie spektroskopii optycznej i nanomechaniki kwantowej.",
+      "tags": [
+        "spektroskopia",
+        "akustyka nieliniowa",
+        "fizyka ciała stałego"
+      ]
+    },
+    {
+      "id": "de1a5b8716ac6d",
+      "category": "science",
+      "url": "https://www.facebook.com/groups/303649262041653/posts/1214893100917260",
+      "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/982028634_1827958494943873_405494026647122957_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=T0KyJsZ4s3wQ7kNvwGpRD6L&_nc_oc=AdqW-aDuJKtIQUW2EsmizB3rD3E-xj-96DiLRIkWIV8yMDlc3PiLsSq_aCmMXS_cyj4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=c2XYbL8ArOal28wv89vHQQ&_nc_ss=7b30f&oh=00_AQZcbRt1eKo5WzW6eyJtmeOSBDcEskuhqXc10tdZQgI_Sw&oe=6B3CA456",
+      "lang": "EN",
+      "source": "facebook.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Kwantowe inżynieria: jak fluktuacje próżni elektromagnetycznej pomagają zrywać wiązania chemiczne",
+      "original_title": "Quantum Engineering on Facebook: \"What if empty space itself could help break chemical bonds? Scientists have discovered a fascinating…\"",
+      "summary": "Zespół pod kierunkiem prof. Felipe Herrery wykazał symulacyjnie, że cząsteczkowe nanokawiatury mogą drastycznie obniżać barierę energetyczną reakcji chemicznych. Wykorzystanie fluktuacji próżni kwantowej pozwala na efektywniejsze sterowanie stanami wibracyjnymi materii za pomocą pól laserowych. Badanie opublikowane w Physical Review Letters łączy makroskopową mechanikę kwantową z reaktywnością cząsteczkową.",
+      "tags": [
+        "efekt casimira",
+        "biologia kwantowa",
+        "nanokawiatury"
+      ]
+    },
+    {
+      "id": "6d3419b1cf59be",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-use-light-t.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2026-12-31",
+      "title": "Fizycy używają światła do 'zobaczenia' atomu bez jego bezpośredniego oświetlania",
+      "original_title": "Physicists use light to 'see' an atom, without actually illuminating it",
+      "summary": "Naukowcy z MIT opracowali metodę kwantowego obrazowania, która pozwala wykrywać obecność obiektów atomowych w całkowitej ciemności za pomocą korelacji splątanych cząstek. Eksperyment ten wykorzystuje subtelne efekty nielokalności i interferencji kwantowej, omijając tradycyjne ograniczenia mikroskopii optycznej. To przełomowe osiągnięcie w dziedzinie fundamentalnych pomiarów kwantowych i struktury materii.",
+      "tags": [
+        "mechanika kwantowa",
+        "splątanie",
+        "optyka kwantowa"
+      ]
+    },
+    {
+      "id": "445d4f75d8ecd1",
+      "category": "science",
+      "url": "https://www.facebook.com/theoldforestphotos/posts/scientists-are-learning-that-trees-and-plants-produce-and-respond-to-ultrasonic/1800231382104990",
+      "image": "",
+      "lang": "EN",
+      "source": "facebook.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Fitoakustyka w praktyce: rośliny emitują i odbierają ultradźwiękowe sygnały stresu",
+      "original_title": "The Old Forest on Facebook: \"Scientists are learning that trees and plants produce and respond to ultrasonic clicks and low-frequ…\"",
+      "summary": "Badania nad bioakustyką flory potwierdzają, że odwodnione lub uszkodzone rośliny generują słyszalne dla wyspecjalizowanych owadów ultradźwiękowe kliknięcia o specyficznych częstotliwościach. Zjawisko to, analizowane m.in. przez Monicę Gagliano i zespoły z Tel Awiwu, udowadnia istnienie zaawansowanej sygnalizacji fizjologicznej o charakterze akustycznym. Zastosowanie sztucznej inteligencji pozwala ekologom monitorować suszę w ekosystemach leśnych na długo przed więdnięciem liści.",
+      "tags": [
+        "fitoakustyka",
+        "inteligencja roślin",
+        "bioelektryczność"
+      ]
+    },
+    {
+      "id": "0ee26331eee67d",
+      "category": "film",
+      "url": "https://www.frieze.com/article/focus-charlotte-prodger",
+      "image": "",
+      "lang": "EN",
+      "source": "frieze.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Film strukturalny, taśma 16 mm i relacja dźwięku: Praktyka Charlotte Prodger",
+      "original_title": "In Focus: Charlotte Prodger | Frieze",
+      "summary": "Esej analizuje instalacje i filmy 16 mm Charlotte Prodger (m.in. „handclap/punchhole”), które wprost dialogują z kinem strukturalnym Tony'ego Conrada i jego eksperymentem „The Flicker”. Autorka bada napięcie między cielesnością, narracją a radykalną desynchronizacją pasma wizualnego i elektroakustycznego tła. Tekst doskonale ilustruje, jak materialność nośnika analogowego i montaż klatek budują surową architekturę percepcji widza.",
+      "tags": [
+        "film strukturalny",
+        "taśma 16 mm",
+        "montaż dźwięku"
+      ]
+    },
+    {
+      "id": "0e0c7de8ddc5cb",
+      "category": "film",
+      "url": "https://www.youtube.com/watch?v=ksaJG_FCDsM",
+      "image": "https://i.ytimg.com/vi/ksaJG_FCDsM/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2026-12-31",
+      "title": "„Goodbye South, Goodbye” Hou Hsiao-hsiena: Nihilizm i rygor formalny slow cinema",
+      "original_title": "Goodbye South Goodbye (1996) Hou Hsiao-hsien's nihilistic, slow cinema, masterpiece | movie review",
+      "summary": "Analiza arcydzieła Hou Hsiao-hsiena z 1996 roku w kontekście jego cyfrowej rekonstrukcji w formacie 4K. Materiał skupia się na mistrzowskich długich ujęciach oraz specyficznym ruchu kamery, który precyzyjnie unaocznia wewnętrzne zagubienie i dryf bohaterów. To wnikliwe studium tego, jak rygor formy, spowolnienie narracji i mise-en-scène tworzą medytacyjną przestrzeń kina kontemplacyjnego.",
+      "tags": [
+        "Hou Hsiao-hsien",
+        "slow cinema",
+        "kino tajwańskie"
+      ]
+    },
+    {
+      "id": "e5817371e68f67",
+      "category": "film",
+      "url": "https://bigthink.com/high-culture/the-video-essay",
+      "image": "https://bigthink.com/wp-content/uploads/2026/12/video-essay-new-compressed.gif?resize=1200,630",
+      "lang": "EN",
+      "source": "bigthink.com",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Wideo-esej jako forma filmowa: Od „F jak fałszerstwo” Wellesa do cyfrowej krytyki",
+      "original_title": "How the video essay became the internet’s favorite intellectual pastime - Big Think",
+      "summary": "Artykuł bada ewolucję wideo-eseju jako autonomicznej dyscypliny artystycznej, biorąc za fundament esej montażowy Orsona Wellesa „F jak fałszerstwo”. Wskazuje, że najdojrzalsze eseje audiowizualne nie są jedynie publicystyką z lektorem, lecz precyzyjnie skomponowanymi utworami filmowymi operującymi montażem i rytmem fonicznym. Tekst rzuca światło na intelektualną i estetyczną siłę współczesnej dekonstrukcji języka filmu.",
+      "tags": [
+        "wideo-esej",
+        "teoria filmu",
+        "montaż filmowy"
+      ]
+    },
+    {
+      "id": "9b65a489bce86c",
+      "category": "film",
+      "url": "https://api.pageplace.de/preview/DT0400.9781978758957_A62656770/preview-9781978758957_A62656770.pdf",
+      "image": "",
+      "lang": "EN",
+      "source": "api.pageplace.de",
+      "origin": "web_discovery",
+      "date": "2026-12-31",
+      "title": "Metafizyczna i egzystencjalna perspektywa kina: Poza czystą narrację",
+      "original_title": "Philosophical Perspective on Cinema",
+      "summary": "Monografia teoretyczna Pedro Blasa Gonzáleza traktująca medium filmowe jako unikalną przestrzeń humanistycznej transcendencji i refleksji filozoficznej. Autor bada, w jaki sposób czasoprzestrzeń kinowa odsłania ontologiczne struktury ludzkiego doświadczenia, uwalniając się od czysto rozrywkowej konwencji. Praca stanowi rygorystyczne studium metafizyki obrazu, rezonujące z twórczością Tarkowskiego, Bergmana i Bressona.",
+      "tags": [
+        "filozofia kina",
+        "metafizyka filmu",
+        "kino kontemplacyjne"
+      ]
+    },
+    {
+      "id": "9180c5de86304a",
+      "category": "film",
+      "url": "https://mubi.com/en/notebook/posts/essential-reads-of-2026",
+      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11726/cache-11726-1797530294/images-w1280.png",
+      "lang": "EN",
+      "source": "mubi.com",
+      "origin": "rss_core",
+      "date": "2026-12-31",
+      "title": "Kluczowe eseje filmowe według MUBI Notebook: Autorskie horyzonty i krytyka",
+      "original_title": "Essential Reads of 2026",
+      "summary": "Przegląd najistotniejszych tekstów eseistycznych i analiz krytycznych publikowanych na łamach prestiżowego magazynu „Notebook”. Wśród zebranych materiałów znajdują się pogłębione odczytania prac Park Chan-wooka, nowej fali europejskiego kina autorskiego oraz relacji między ciałem a architekturą kadru. Zestawienie stanowi wartościowy drogowskaz po bezkompromisowej, współczesnej refleksji nad poetyką światowego art-house'u.",
+      "tags": [
+        "MUBI Notebook",
+        "esej filmowy",
+        "kino autorskie"
+      ]
+    },
     {
       "id": "f785b31eba1b3d",
       "category": "art",
@@ -4140,366 +4500,6 @@
         "klasyka współczesna",
         "kompozycja",
         "podsumowanie"
-      ]
-    },
-    {
-      "id": "3fd05be5210c5e",
-      "category": "music",
-      "url": "https://igloomag.com/reviews/breathe-kahvi-collective",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/breathe-kahvi-collective-feat.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Kompilacja 'Breathe' nakładem Kahvi Collective",
-      "original_title": "V/A :: Breathe (Kahvi Collective)",
-      "summary": "Antologia ambientu i glitchowej elektroniki, która skupia niszowych twórców wokół idei uważnego słuchania i dźwiękowego oddechu. Wydawnictwo eksploruje subtelne faktury mikrodźwiękowe oraz organiczne przetwarzanie sygnałów elektronicznych w duchu głębokiego relaksu poznawczego. To doskonały przykład niezależnej dystrybucji mikro-kolektywów budujących alternatywę dla mainstreamu.",
-      "tags": [
-        "ambient",
-        "glitch",
-        "elektronika"
-      ]
-    },
-    {
-      "id": "37a4be343b7a09",
-      "category": "music",
-      "url": "https://igloomag.com/newswire/mostra-2027",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/Mostra-2027-feat-x.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Mostra Barcelona 2027: manifest oporu i tożsamości muzycznej",
-      "original_title": "Mostra Barcelona 2027 unveils its full line-up as a manifesto of resistance and musical identity",
-      "summary": "Szósta edycja festiwalowego ekosystemu Mostra w Barcelonie ukazuje się jako radykalna alternatywa dla komercyjnej standaryzacji masowych wydarzeń. Program w pełni skupia się na uważnym słuchaniu, bezkompromisowej eksperymentacji dźwiękowej oraz niszowych brzmieniach klubowych i elektroakustycznych. To unikalne zjawisko curatorskie na mapie współczesnej europejskiej awangardy dźwiękowej.",
-      "tags": [
-        "festiwal",
-        "eksperyment",
-        "muzyka elektroniczna"
-      ]
-    },
-    {
-      "id": "d9743cc566517b",
-      "category": "science",
-      "url": "https://www.clevelandjewishnews.com/jns/tau-researchers-discover-first-evidence-of-auditory-interaction-between-plants-and-animals/article_e777b77e-1a02-518e-a0eb-28622356db78.html",
-      "image": "",
-      "lang": "EN",
-      "source": "clevelandjewishnews.com",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Dowód na interakcję akustyczną roślin ze zwierzętami: owady reagują na ultradźwięki stresu",
-      "original_title": "TAU researchers discover first evidence of auditory interaction between plants and animals | JNS | clevelandjewishnews.com",
-      "summary": "Zespół profesor Lilach Hadany z Uniwersytetu w Tel Awiwie opublikował w czasopiśmie „eLife” pionierskie badania dowodzące, że emitowane przez rośliny ultradźwięki wpływają bezpośrednio na zachowanie owadów. Samice ciem wykorzystują akustyczne sygnały odwodnienia i stresu roślinnego do podejmowania decyzji o wyborze optymalnego siedliska do złożenia jaj. Odkrycie to stanowi pierwszy empiryczny dowód na istnienie fonicznego kanału komunikacji między królestwem flory a fauny.",
-      "tags": [
-        "fitoakustyka",
-        "Lilach Hadany",
-        "komunikacja międzygatunkowa"
-      ]
-    },
-    {
-      "id": "6316268dfd3d3a",
-      "category": "science",
-      "url": "https://www.techtimes.com/articles/332884/20261222/physicists-publish-test-indefinite-causal-order-classical-models-pass-it-only-paradoxes.htm",
-      "image": "https://d.techtimes.com/en/full/480226/pexels-steve-12891176.jpg",
-      "lang": "EN",
-      "source": "techtimes.com",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Nowy test nieokreślonego porządku przyczynowego: kwantowa antynomiczność bez założeń o czasie",
-      "original_title": "Physicists Publish Test for Indefinite Causal Order; Classical Models Pass It Only With Paradoxes",
-      "summary": "Fizycy Ravi Kunjwal i Ognyan Oreshkov opublikowali w periodyku „Quantum” metodę testowania nieokreślonego porządku przyczynowego typu Bella, niezależną od stosowanych urządzeń pomiarowych. Wprowadzona przez badaczy koncepcja antynomiczności pozwala wykazać nieklasyczne zachowanie zjawisk bez z góry narzuconej chronologii zdarzeń, gdzie klasyczne modele załamują się w paradoksach. Praca rzuca nowe światło na fundamentalną naturę czasu i relacji przyczynowo-skutkowych na styku grawitacji oraz mechaniki kwantowej.",
-      "tags": [
-        "nieokreślony porządek przyczynowy",
-        "fundamenty kwantowe",
-        "struktura czasu"
-      ]
-    },
-    {
-      "id": "617ad1c77a8012",
-      "category": "science",
-      "url": "https://www.youtube.com/watch?v=9SdS7MQU748",
-      "image": "https://i.ytimg.com/vi/9SdS7MQU748/hqdefault.jpg",
-      "lang": "EN",
-      "source": "youtube.com",
-      "origin": "youtube",
-      "date": "2026-12-24",
-      "title": "Zegar jądrowy na torze-229: krystaliczny przełom w pomiarze fundamentalnego czasu",
-      "original_title": "Thorium-229 Clock: The 2026 Physics Breakthrough",
-      "summary": "Trzy niezależne zespoły badawcze zsynchronizowały lasery próżniowego ultrafioletu z kryształami fluorku wapnia domieszkowanymi torem-229, realizując pierwszy działający optyczny zegar jądrowy. Układ w ciele stałym przewyższa tradycyjne zegary atomowe odpornością na zakłócenia elektromagnetyczne i pozwala na ciągłą pracę przez dziesiątki godzin. Technologia ta otwiera bezprecedensowe możliwości testowania stałości podstawowych stałych fizycznych oraz badania natury czasoprzestrzeni.",
-      "tags": [
-        "zegar jądrowy",
-        "tor-229",
-        "fizyka fundamentalna"
-      ]
-    },
-    {
-      "id": "6c286c9197f7c3",
-      "category": "science",
-      "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-the-color-of.jpg",
-      "lang": "EN",
-      "source": "phys.org",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Kwantowe sterowanie emisją elektronów: manipulacja falą materii za pomocą barwy światła",
-      "original_title": "Changing laser color redirects electrons from a single molecule without moving the beam",
-      "summary": "Fizycy z Uniwersytetu Shizuoka i instytutu RIKEN opracowali metodę precyzyjnego kontrolowania trajektorii ucieczki elektronów z pojedynczej cząsteczki wyłącznie poprzez zmianę długości fali lasera. Subtelna zmiana barwy światła bez przemieszczania wiązki transformuje obserwowany wzór interferencyjny elektronów z owalnego pierścienia w dwa odrębne płaty. Badanie opublikowane w „Nature Communications” demonstruje kwantową koherentną kontrolę fal materii w nanoskali bez ingerencji mechanicznej.",
-      "tags": [
-        "fale materii",
-        "mechanika kwantowa",
-        "optyka nieliniowa"
-      ]
-    },
-    {
-      "id": "871aa825ea67b0",
-      "category": "science",
-      "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71854",
-      "image": "",
-      "lang": "EN",
-      "source": "nph.onlinelibrary.wiley.com",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "TropiRAD w New Phytologist: architektura podziemna i plastyczność korzeni w warunkach zaburzeń",
-      "original_title": "<fc>TropiRAD</fc>: a database of tropical and subtropical root characteristics across disturbance contexts - Cordeiro - New Phytologist - Wiley Online Library",
-      "summary": "W czasopiśmie „New Phytologist” ukazała się globalna baza danych TropiRAD dokumentująca morfologię i funkcjonalną dynamikę korzeni drobnych w strefie tropikalnej i subtropikalnej. Zestawienie integruje empiryczne pomiary podziemnych sieci korzeniowych poddanych działaniu różnorodnych gradientów stresowych i zaburzeń środowiskowych. Opracowanie stanowi kluczowe narzędzie do badania podziemnych sieci decyzyjnych oraz fizjologicznej adaptacji roślin na poziomie rizosfery.",
-      "tags": [
-        "New Phytologist",
-        "architektura korzeni",
-        "ekofizjologia"
-      ]
-    },
-    {
-      "id": "07fb6bf1fc384a",
-      "category": "film",
-      "url": "https://80.lv/articles/inside-the-making-of-stop-motion-inspired-3d-animated-circus-short",
-      "image": "https://cdn.80.lv/api/upload/meta/51538/images/6b2506c68d141/contain_1200x630.jpg",
-      "lang": "EN",
-      "source": "80.lv",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Tworzenie cyrkowego krótkometrażowego filmu 3D inspirowanego stop-motion",
-      "original_title": "FOOL: Creating Circus-Themed 3D Animation With Stop-Motion Feel",
-      "summary": "Artykuł analizuje proces produkcji animacji, której celem było odtworzenie unikalnej, namacalnej materii oraz niedoskonałości tradycyjnego stop-motion w środowisku cyfrowym. Twórcy skupili się na budowaniu niepokojącej atmosfery i traktowaniu każdego kadrów jak starannie skomponowanego obrazu malarskiego. Tekst rzuca światło na wyzwania związane ze storyboardzowaniem i przekładaniem języka filmowego na formę o silnym walorze plastycznym.",
-      "tags": [
-        "animacja materii",
-        "stop-motion",
-        "estetyka wizualna"
-      ]
-    },
-    {
-      "id": "135e4c38d7b226",
-      "category": "film",
-      "url": "https://artemperor.tw/focus/7530",
-      "image": "https://d3d9mb8xdsbq52.cloudfront.net/s3/261218/105743eav.jpg",
-      "lang": "ZH",
-      "source": "artemperor.tw",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Tai Kwun Contemporary ogłasza program na 2027 rok z klasyką Švankmajera",
-      "original_title": "香港大館當代美術館公布 2027 年展覽計畫，8 場展覽、全新放映系列與公共計畫 - 非池中藝術網",
-      "summary": "Prestiżowy hongkoński ośrodek sztuki współczesnej zaprezentował ambitny plan wystawienniczy na 2027 rok, badający ewolucję i załamanie ludzkiego języka w erze algorytmów i cyfryzacji. W ramach przeglądu zaprezentowano m.in. fundamentalne, awangardowe dzieło Jana Švankmajera „Wymiary dialogu” z 1982 roku. Wydarzenie łączy refleksję nad mediatyzacją kultury z surową, mechaniczną materią animacji czeskiego mistrza.",
-      "tags": [
-        "Jan Švankmajer",
-        "animacja materii",
-        "sztuka współczesna"
-      ]
-    },
-    {
-      "id": "58b23a9f4c5aea",
-      "category": "film",
-      "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/361931-the-quay-brothers-at-forum-des-images-4-gothic-animated-short-films",
-      "image": "https://cdn.sortiraparis.com/images/80/69688/1356689-les-freres-quay-au-forum-des-images-4-courts-metrages-d-animation-gothique.jpg",
-      "lang": "EN",
-      "source": "sortiraparis.com",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Bracia Quay w Forum des images: cztery gotyckie miniatury animowane",
-      "original_title": "The Quay Brothers at the Forum des images: 4 Gothic animated short films - Sortiraparis.com",
-      "summary": "Paryski Forum des images dedykuje specjalny pokaz twórczości braci Quay, skupiając się na motywach mistycyzmu, duchów i literackich inspiracjach Schulzem oraz Kafką. Retrospektywa wydobywa unikalny, lalkowy oniryzm oraz rzemieślniczą precyzję autorskiego kina animowanego duetu. To rzadka okazja do obcowania z mroczną metafizyką i materialnością taśmy w kinie artystycznym.",
-      "tags": [
-        "Bracia Quay",
-        "oniryzm",
-        "animacja lalek"
-      ]
-    },
-    {
-      "id": "628be31f84a252",
-      "category": "art",
-      "url": "https://www.scadmoa.org/exhibitions/hysteresis",
-      "image": "",
-      "lang": "EN",
-      "source": "scadmoa.org",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Hysteresis – materia jako aktywny uczestnik zjawisk fizykochemicznych",
-      "original_title": "Hysteresis | SCAD Museum of Art",
-      "summary": "Wystawa bada sprawczość materii poza językiem, traktując ją jako autonomiczny podmiot ujawniający się poprzez optykę, dynamikę płynów i procesy mineralogiczne. Prezentowane instalacje kinetyczne oraz układy cieczowe operują autorskimi substancjami generującymi organiczne wzory i ruch bez udziału cyfrowych symulacji. To bezkompromisowa eksploracja procesów fizykochemicznych, wpisująca się w tradycję surowej materii i zjawisk falowych.",
-      "tags": [
-        "dynamika płynów",
-        "instalacja kinetyczna",
-        "fizykochemia sztuki"
-      ]
-    },
-    {
-      "id": "60b35f76a4c2a5",
-      "category": "art",
-      "url": "https://arts.columbia.edu/news/visual-arts-student-sasha-fishman-solo-show-below-grand-gallery",
-      "image": "",
-      "lang": "EN",
-      "source": "arts.columbia.edu",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Sasha Fishman: Implosion Paradigm Incoming – hydrauliczne biotopy z grzybni i bioplastiku",
-      "original_title": "Visual Arts Student Sasha Fishman in Solo Show at Below Grand Gallery | School of the Arts",
-      "summary": "Indywidualna wystawa Sashy Fishman w nowojorskiej Below Grand Gallery łączy laboratoryjne manipulacje biomateriałami z rzeźbą procesualną kierującą przepływem wody. Artystka wykorzystuje grzybnię lakownicy lśniącej (reishi) oraz wydzieliny śluzic przetwarzane na biotworzywa, badając napięcie między kruchą organicznością a syntetyczną odpornością. Ekspozycja rozwija nurt bio-artu poszukującego form wyrazu na styku mokrej i suchej inteligencji materii.",
-      "tags": [
-        "bio-art",
-        "grzybnia reishi",
-        "rzeźba hydrauliczna"
-      ]
-    },
-    {
-      "id": "d445587894391b",
-      "category": "art",
-      "url": "https://magazynszum.pl/ukryte-parametry-w-instytucie-polskim-w-dusseldorfie/",
-      "image": "https://magazynszum.pl/wp-content/uploads/2026/12/verborgene-parameter-39-1440x960.jpg",
-      "lang": "PL",
-      "source": "magazynszum.pl",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "„Ukryte parametry” w Düsseldorfie – procesualność, systemy i biologia w polskiej sztuce",
-      "original_title": "„Ukryte parametry” w Instytucie Polskim w Düsseldorfie",
-      "summary": "Wystawa pod kuratelą Marty Lisok bada punkty styku surowej materii, systemów biologicznych i algorytmicznego rygoru w pracach takich twórców jak Iza Tarasewicz, duet Milczyńska / Bartkowski czy Paweł Szeibel. Prace skupiają się na niewidzialnych siłach, parametrach fizycznych i relacjach symbiotycznych kształtujących strukturę obiektów. Projekt znakomicie rezonuje z tradycją Arte Povera, zjawiskami biologicznymi oraz sztuką opartą na danych.",
-      "tags": [
-        "Iza Tarasewicz",
-        "sztuka procesualna",
-        "materia i technologia"
-      ]
-    },
-    {
-      "id": "648507fb3334e6",
-      "category": "art",
-      "url": "https://we-make-money-not-art.com/rixc-climate-imagination-pests-ugly-ai-and-zones-of-transition/",
-      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/11/5moche8a5deeacf_c.jpg",
-      "lang": "EN",
-      "source": "we-make-money-not-art.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "RIXC: Climate Imagination – strefy przejścia, hybrydy i ekologie krytyczne",
-      "original_title": "RIXC. Climate Imagination: pests, ugly AI and zones of transition",
-      "summary": "Kuratorki przegląd projektów z festiwalu RIXC w Rydze skupia się na morskich strefach granicznych i ekosystemach poddanych presji antropocenu. Artyści zestawiają tam badania terenowe, nieludzkie podmiotowości biotopów oraz narzędzia sztucznej inteligencji, analizując krajobrazy w stanie transformacji. To rzetelny wgląd w zaangażowany bio-art i ekologię mediów, odrzucający powierzchowne wizualizacje na rzecz głębokiej analizy środowiskowej.",
-      "tags": [
-        "RIXC",
-        "bio-art",
-        "ekologia mediów"
-      ]
-    },
-    {
-      "id": "0b9e02a7868314",
-      "category": "art",
-      "url": "https://derivative.ca/community-post/tutorial/organic-creature-touchdesigner-tutorial-37/75941",
-      "image": "https://derivative.ca/sites/default/files/styles/og_image/public/field/image/t37_Organic_Creature.jpg",
-      "lang": "EN",
-      "source": "derivative.ca",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Proceduralna morfologia form organicznych i symulacja cząstek w TouchDesignerze",
-      "original_title": "ORGANIC CREATURE - TOUCHDESIGNER TUTORIAL [37] | Derivative",
-      "summary": "Zaawansowany samouczek skupiony na generowaniu w czasie rzeczywistym autonomicznie dryfujących, organicznych bytów za pomocą operatorów TouchDesignera. Autor rozkłada na czynniki pierwsze dynamikę zniekształceń geometrii, integrację zawieszonych w przestrzeni cząstek pyłu oraz optyczny post-processing tworzący wrażenie gęstej atmosfery. To precyzyjne studium cyfrowej morfogenezy i rygoru proceduralnego w tworzeniu immersyjnych środowisk wizualnych.",
-      "tags": [
-        "TouchDesigner",
-        "sztuka generatywna",
-        "morfogeneza"
-      ]
-    },
-    {
-      "id": "8f7ca53410df13",
-      "category": "music",
-      "url": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026?ui_context=featured_editorial",
-      "image": "https://f4.bcbits.com/img/0049234776_171.jpg",
-      "lang": "EN",
-      "source": "daily.bandcamp.com",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Przegląd współczesnej klasyki: Jürg Frey, Wandelweiser i zjawiska psychoakustyczne",
-      "original_title": "The Best Contemporary Classical Music of 2026 | Bandcamp Daily",
-      "summary": "Zestawienie kluczowych wydawnictw muzyki współczesnej, na czele z kwintetem klarnetowym Jürga Freya wyrosłym z radykalnego redukcjonizmu kolektywu Wandelweiser. Omówiono również mikrotonalne i psychoakustyczne interakcje skrzypiec Marco Fusiego z elektroniką Chiyoko Szlavnics oraz minimalistyczne formy Eda Coopera. Publikacja stanowi precyzyjny przewodnik po nagraniach operujących ciszą, zredukowanym gestem i fizjologią ludzkiej percepcji słuchowej.",
-      "tags": [
-        "Wandelweiser",
-        "muzyka współczesna",
-        "psychoakustyka"
-      ]
-    },
-    {
-      "id": "c868b3de428bdf",
-      "category": "music",
-      "url": "https://thequietus.com/culture/books/lingua-ignota-shaman/",
-      "image": "",
-      "lang": "EN",
-      "source": "thequietus.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Szamańskie korzenie ekstremalnego performansu: przypadek Lingua Ignota",
-      "original_title": "Sounds from the Underground: a Shamanic Journey via the Music of Kristin Hayter",
-      "summary": "Esej i fragment książki Davida Bramwella analizujący archetyp szamana oraz rytuał transgresji w twórczości Kristin Hayter (Lingua Ignota). Autor bada, jak bezkompromisowa ekspresja wokalna, brzmieniowy rygor i soniczny terror stają się przestrzenią współczesnego katharsis oraz transformacji. Tekst dostarcza głębokiego wglądu w antropologiczne i ezoteryczne korzenie radykalnej awangardy dźwiękowej.",
-      "tags": [
-        "awangarda wokalna",
-        "rytuał",
-        "kultura alternatywna"
-      ]
-    },
-    {
-      "id": "2ccfdd8445d820",
-      "category": "music",
-      "url": "https://headphonecommute.com/2026/11/25/conversations-with-arovane/",
-      "image": "https://headphonecommute.com/app/uploads/2023/03/arovane.jpg.l.webp",
-      "lang": "EN",
-      "source": "headphonecommute.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Rozmowy z Arovanem: architektura brzmienia i ewolucja IDM",
-      "original_title": "Conversations with Arovane",
-      "summary": "Pogłębiony wywiad z Uwe Zahnem (Arovane), jedną z najbardziej wpływowych postaci niemieckiej sceny melodyjnego IDM i mikrotonalnego ambientu. Artysta przybliża swój warsztat kompozytorski, filozofię modulacji modularnej oraz dążenie do organicznej głębi w chłodnych, syntetycznych fakturach. To cenna lektura dokumentująca proces twórczy producenta zorientowanego na precyzję detalu akustycznego.",
-      "tags": [
-        "IDM",
-        "ambient",
-        "sound design"
-      ]
-    },
-    {
-      "id": "d3bd91e85af08e",
-      "category": "music",
-      "url": "https://headphonecommute.com/2026/10/04/interview-with-asc/",
-      "image": "https://headphonecommute.com/app/uploads/2026/10/asc-sync-start.webp.l.webp",
-      "lang": "EN",
-      "source": "headphonecommute.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "ASC i estetyka Grey Area: między ambientem a surowym pulsem",
-      "original_title": "Interview with ASC",
-      "summary": "Rozmowa z Jamesem Clementsem (ASC), twórcą i kluczowym przedstawicielem nurtu Grey Area, łączącego zredukowane tempo z głębokimi teksturami dronowymi. Producent omawia proces dekonstrukcji schematów rytmicznych na rzecz mrocznych, przestrzennych pejzaży nasyconych sub-basem. Wywiad stanowi wnikliwe studium kompozycyjne dla słuchaczy poszukujących powolnej, hipnotycznej i wyrafinowanej elektroniki.",
-      "tags": [
-        "grey area",
-        "ambient",
-        "sub-bas"
-      ]
-    },
-    {
-      "id": "ceab8479e8b0f8",
-      "category": "music",
-      "url": "https://igloomag.com/reviews/exm-ceq",
-      "image": "https://igloomag.com/wp/wp-content/uploads/2026/12/exm-ceq-feat.jpg",
-      "lang": "EN",
-      "source": "igloomag.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "exm – ceq: złożone spektrum abstrakcyjnej elektroniki i IDM",
-      "original_title": "exm :: ceq (Self Released)",
-      "summary": "Recenzja albumu projektu exm, eksplorującego zawiłe, mikroskopijne formy cyfrowego sound designu i abstrakcyjnej narracji sonicznej. Płyta łączy rygorystyczne glitchowe dekonstrukcje z przestrzennym, niemal kosmicznym prowadzeniem barwy syntetycznej. Pozycja obowiązkowa dla entuzjastów poszukującej elektroniki spod znaku wczesnego Autechre i katalogu wytwórni Raster czy Editions Mego.",
-      "tags": [
-        "IDM",
-        "sound design",
-        "elektronika eksperymentalna"
       ]
     }
   ]
