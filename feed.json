@@ -1,7 +1,259 @@
 {
-  "updated_at": "2026-12-31 22:40 UTC",
+  "updated_at": "2027-01-01 13:35 UTC",
   "discovered_sources_count": 0,
   "articles": [
+    {
+      "id": "d3d074e1d5f6dd",
+      "category": "art",
+      "url": "https://www.pap-magazine.com/en/article/ryoji-ikeda-jeju-exhibition-house-of-refuge",
+      "image": "https://igcazquhkwxtqsaqpznx.supabase.co/storage/v1/object/public/media/ig-articles/17987724468128984/0.jpg",
+      "lang": "EN",
+      "source": "pap-magazine.com",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Ryoji Ikeda na Jeju: 100 tysięcy genomów przetworzonych w światło i dźwięk",
+      "original_title": "100,000 Genomes, Turned Into Light and Sound | PAP Magazine",
+      "summary": "Japoński artysta multimedialny prezentuje w przestrzeni House of Refuge na wyspie Jeju swoją dotychczas największą monograficzną wystawę w Korei. Centralnym punktem ekspozycji jest nowa praca \"the irreducible\", w której miliony cyfr i sekwencji genomowych ożywają na potężnych ekranach LED odbijanych w lustrzanych posadzkach. Ikeda po raz kolejny z chirurgiczną precyzją łączy matematyczne struktury danych z immersyjną architekturą światła i dźwięku.",
+      "tags": [
+        "Ryoji Ikeda",
+        "sztuka medialna",
+        "instalacja światło-dźwięk"
+      ]
+    },
+    {
+      "id": "0db28d5a6fa049",
+      "category": "art",
+      "url": "https://www.tokyoartsphere.com/zh-hans/article/ann-veronica-janssens-ginza-maison-hermes-2026",
+      "image": "https://assets.studio-site.com/studio-design-asset-files/projects/1Va69YKdq7/s-3840x2482_v-frms_webp_8b1fc136-5e86-4293-ac3c-ec2925f69404.jpg",
+      "lang": "FR",
+      "source": "tokyoartsphere.com",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Ann Veronica Janssens w Ginza Maison Hermès: dematerializacja przestrzeni poprzez światło i mgłę",
+      "original_title": "安·维罗妮卡·扬森斯个展在银座爱马仕之家举办至1月11日 以光与雾撼动感知的日本首次个展，免费入场 | TOKYO ART SPHERE",
+      "summary": "Znana z belgijskiej sceny artystka po raz pierwszy prezentuje w Japonii swoją indywidualną wystawę eksplorującą fizyczne granice ludzkiej percepcji. Za pomocą snopów światła punktowego, sztucznej mgły oraz subtelnych materiałów odbijających tworzy rzeźby, które rozpuszczają architekturę galerii. Ekspozycja doskonale wpisuje się w tradycję nurtu Light and Space, wciągając widza w doświadczenie czystej, efemerycznej materii.",
+      "tags": [
+        "Ann Veronica Janssens",
+        "Light and Space",
+        "dematerializacja przestrzeni"
+      ]
+    },
+    {
+      "id": "c10a253fc727b7",
+      "category": "art",
+      "url": "https://artdaily.com/news/300119/pinault-collection-unveils-ambitious-2027-exhibition-program-in-paris-and-venice",
+      "image": "https://artdaily.com/uploads/format-2/pin-2.jpg",
+      "lang": "EN",
+      "source": "artdaily.com",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Kolekcja Pinault zapowiada monumentalny program wystawienniczy na 2027 rok w Paryżu i Wenecji",
+      "original_title": "Pinault Collection unveils ambitious 2027 exhibition program in Paris and Venice | ArtDaily",
+      "summary": "Kuratorzy Emma Lavigne i Alexandra Bordes przygotowują ambitne zestawienie sztuki powojennej z immersyjnymi instalacjami współczesnymi. Wystawa gromadzi czołowych reprezentantów nurtów ZERO, Spatialism oraz Light and Space, takich jak Lucio Fontana, Ann Veronica Janssens czy Ryoji Ikeda. Projekt bada, w jaki sposób artyści dążą do nadania formy zjawiskom wymykającym się zwykłemu, wizualnemu poznaniu.",
+      "tags": [
+        "sztuka współczesna",
+        "instalacje immersyjne",
+        "Light and Space"
+      ]
+    },
+    {
+      "id": "648507fb3334e6",
+      "category": "art",
+      "url": "https://we-make-money-not-art.com/rixc-climate-imagination-pests-ugly-ai-and-zones-of-transition/",
+      "image": "https://we-make-money-not-art.com/wp-content/uploads/2026/11/5moche8a5deeacf_c.jpg",
+      "lang": "EN",
+      "source": "we-make-money-not-art.com",
+      "origin": "rss_core",
+      "date": "2027-01-01",
+      "title": "RIXC: Wyobraźnia klimatyczna, hybrydowe ekosystemy i strefy transformacji",
+      "original_title": "RIXC. Climate Imagination: pests, ugly AI and zones of transition",
+      "summary": "Centrum RIXC prezentuje wystawę skupioną wokół ekologii wybrzeży poddanych presji zmian klimatycznych oraz technologicznych mutacji środowiskowych. Ekspozycja zderza ze sobą badania nad żywymi biotopami, współczesną bio-sztukę oraz krytyczną refleksję nad transformacją krajobrazu. To głębokie studium relacji między naturą a autonomicznymi systemami obliczeniowymi.",
+      "tags": [
+        "bio-art",
+        "ekologia",
+        "hybrydowe biotopy"
+      ]
+    },
+    {
+      "id": "37809d3aa98bfa",
+      "category": "literature",
+      "url": "https://www.astasa.org/2026/12/30/lacheiropoieticite-dans-linstallation-artistique",
+      "image": "https://www.astasa.org/wp-content/uploads/2019/11/logo_astasa_black.svg",
+      "lang": "FR",
+      "source": "astasa.org",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Acheiropoietyczność w instalacji artystycznej: ślady agencji nieludzkiej",
+      "original_title": "L’achéiropoïéticité dans l’installation artistique - Astasa",
+      "summary": "Artykuł bada pojęcie acheiropoietyczności przeniesione z teologii na grúntek écopoétique, analizując materialne ślady nieludzkiej sprawczości w instalacjach artystycznych. Praca wnika w estetyczne doświadczenie współtworzenia form przez czynniki pozaludzkie, nawiązując bezpośrednio do myśli Tima Mortona i filozofii ekologicznej. Tekst stanowi rzetelne pogłębienie refleksji nad nowym materializmem i autonomią form organicznych.",
+      "tags": [
+        "ekopoetyka",
+        "humanistyka roślinna",
+        "nowy materializm"
+      ]
+    },
+    {
+      "id": "81d5deec73ab14",
+      "category": "literature",
+      "url": "https://kulturaliberalna.pl/2026/12/29/literackie-podsumowanie-2026",
+      "image": "",
+      "lang": "PL",
+      "source": "kulturaliberalna.pl",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Panoramy i szczeliny: literackie podsumowanie roku w prozie przekładowej",
+      "original_title": "GÓRA: Literackie podsumowanie 2026 roku",
+      "summary": "Przegląd najistotniejszych zjawisk prozatorskich minionego roku dotyka kluczowych oficyn niszowych, takich jak ArtRage czy Pauza, które konsekwentnie poszerzają horyzonty polskiego czytelnika. Tekst omawia m.in. monumentalną prozę Mircei Cărtărescu oraz transgresywne głosy literatury światowej. To trafny przewodnik po wymagających terytoriach współczesnej prozy kontemplacyjnej i zaangażowanej.",
+      "tags": [
+        "proza światowa",
+        "krytyka literacka",
+        "oficyny niszowe"
+      ]
+    },
+    {
+      "id": "615e4e1b94d953",
+      "category": "science",
+      "url": "https://quantumzeitgeist.com/kyoto-university-time-like-entanglement-entropy",
+      "image": "https://quantumzeitgeist.com/wp-content/uploads/time-like-entanglement-entropy-measures-causal-1200x630.png",
+      "lang": "EN",
+      "source": "quantumzeitgeist.com",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Czasopodobna entropia splątania a wpływ przyczynowy",
+      "original_title": "Time-like Entanglement Entropy Measures Causal Influence, Study Suggests",
+      "summary": "Artykuł omawia najnowsze badanie teoretyczne wyznaczające precyzyjną granicę wymiany informacji między punktami w czasie w układach kwantowych. Obliczenia na konforemnych teoriach pola rzucają nowe światło na powiązania między splątaniem kwantowym a strukturą przyczynowości. Zjawisko to otwiera drogę do głębszego zrozumienia nielokalności i jawnej dynamiki temporalnej w fizyce fundamentalnej.",
+      "tags": [
+        "splątanie kwantowe",
+        "entropia",
+        "przyczynowość"
+      ]
+    },
+    {
+      "id": "479819e5ccf570",
+      "category": "science",
+      "url": "https://custommapposter.com/article/time-crystals-synchronize-across-distances-breakthrough-in-quantum-physics-explained/15814",
+      "image": "https://i0.wp.com/www.sciencedaily.com/images/1920/time-crystal-oscillations-synchronization.webp",
+      "lang": "EN",
+      "source": "custommapposter.com",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Kryształy czasu synchronizują się na odległość: przełom w fizyce",
+      "original_title": "Time Crystals Synchronize Across Distances: Breakthrough in Quantum Physics Explained! (2026)",
+      "summary": "Tekst przygląda się egzotycznym fazom materii poza stanem równowagi termodynamicznej, które wykazują powtarzalne wzorce w czasie bez zewnętrznego napędzania. Badacze wykazali, że układy te potrafią synchronizować się na odległość dzięki sprzężeniom za pośrednictwem spinów elektronowych. Odkrycie to redefiniuje nasze pojęcie porządku temporalnego i mechanizmów koherencji w skali mikro.",
+      "tags": [
+        "kryształy czasu",
+        "fazy materii",
+        "fizyka kwantowa"
+      ]
+    },
+    {
+      "id": "4ba48887f14edf",
+      "category": "science",
+      "url": "https://www.youtube.com/watch?v=0sfj_HDuEXM",
+      "image": "https://i.ytimg.com/vi/0sfj_HDuEXM/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2027-01-01",
+      "title": "Kryształy czasu w komputerze kwantowym Google",
+      "original_title": "Google's Quantum Computer Made Something So Strange, It Seems to Ignore Time Itself",
+      "summary": "Materiał dokumentuje eksperymentalną realizację kryształów czasu w dwudziestokubitowym procesorze kwantowym Google, gdzie obwody przeciwstawiły się dyssypacji energii i utracie spójności. Układ odpowiedział na impulsy stabilnym rytmem, który opiera się narastającemu chaosowi bez zewnętrznego zegara. To namacalny dowód istnienia faz materii łamiących dyskretną symetrię translacji w czasie.",
+      "tags": [
+        "komputery kwantowe",
+        "kolektywna dynamika",
+        "niespójność"
+      ]
+    },
+    {
+      "id": "95e72052d678d0",
+      "category": "science",
+      "url": "https://news.miami.edu/frost/stories/2019/04/the-music-of-the-plants.html",
+      "image": "",
+      "lang": "EN",
+      "source": "news.miami.edu",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Muzyka roślin i translacja impulsów bioelektrycznych",
+      "original_title": "Music of the Plants | Frost News | University of Miami",
+      "summary": "Artykuł bada metody przekształcania wewnętrznych impulsów elektrycznych roślin w złożone struktury dźwiękowe za pomocą zaawansowanej inżynierii muzycznej. Badania nad neurobiologią roślin pokazują, że rejestrowane sygnały nie są przypadkowym szumem, lecz odzwierciedlają wewnętrzną aktywność poznawczą organizmów. Inicjatywa ta łączy biophysykę z ekologicznym słuchaniem i akustycznym poznaniem flory.",
+      "tags": [
+        "fitoakustyka",
+        "bioelektryczność",
+        "poznanie roślin"
+      ]
+    },
+    {
+      "id": "6c286c9197f7c3",
+      "category": "science",
+      "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-the-color-of.jpg",
+      "lang": "EN",
+      "source": "phys.org",
+      "origin": "rss_core",
+      "date": "2027-01-01",
+      "title": "Zmiana koloru lasera przekierowuje elektrony z pojedynczej cząsteczki",
+      "original_title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+      "summary": "Naukowcy z Uniwersytetu Shizuoka i RIKEN zademonstrowali precyzyjną kontrolę nad trajektorią elektronów opuszczających pojedynczą cząsteczkę poprzez subtelną modyfikację długości fali światła laserowego. Bez poruszania samego wiązką, zmiana barwy fotonów natychmiastowo przekształcała wzorzec detekcji z pierścienia w dwa odrębne płaty. Badanie to otwiera nowe perspektywy w dziedzinie optoelektroniki molekularnej i kontroli kwantowej.",
+      "tags": [
+        "fizyka fali",
+        "spektroskopia",
+        "kontrola kwantowa"
+      ]
+    },
+    {
+      "id": "cb435831ff1d51",
+      "category": "film",
+      "url": "https://www.youtube.com/watch?v=zGmFnDbqBqk",
+      "image": "https://i.ytimg.com/vi/zGmFnDbqBqk/hqdefault.jpg",
+      "lang": "EN",
+      "source": "youtube.com",
+      "origin": "youtube",
+      "date": "2027-01-01",
+      "title": "Under the Skin: Co naprawdę oznacza być człowiekiem? Analiza formy Glazera i partytury Levi",
+      "original_title": "Under the Skin: What Does It Really Mean to Be Human? | Movie Dive",
+      "summary": "Wideo-esej analizujący radykalne metody reżyserskie Jonathana Glazera oraz hipnotyzującą, mikrotonalną partyturę elektroakustyczną Miki Levi w filmie „Under the Skin”. Materiał przygląda się technice ukrytych kamer i eksperymentalnemu budowaniu poczucia obcości poprzez zderzenie surowej rzeczywistości Glasgow z minimalistyczną oprawą wizualno-dźwiękową. To wnikliwe studium dzieła, które przedefiniowało współczesne kino autorskie i akustykę filmową.",
+      "tags": [
+        "Jonathan Glazer",
+        "Mica Levi",
+        "esej filmowy"
+      ]
+    },
+    {
+      "id": "186f3c9a56e849",
+      "category": "film",
+      "url": "https://expcinema.org/site/es/convocatorias",
+      "image": "",
+      "lang": "ES",
+      "source": "expcinema.org",
+      "origin": "web_discovery",
+      "date": "2027-01-01",
+      "title": "Otwarte nabory kina eksperymentalnego: Festiwale, instalacje i poetycki esej filmowy",
+      "original_title": "Convocatorias | Experimental Cinema",
+      "summary": "Zestawienie międzynarodowych naborów na festiwale ruchomego obrazu dedykowane kinu eksperymentalnemu, instalacjom wideo-artu oraz hybrydowym formom dokumentalnym. Przegląd obejmuje m.in. 16. edycję platformy Underneath the Floorboards oraz festiwal Voyage in Time, skupione na badaniu relacji czasu, pamięci i przestrzeni projekcyjnej. To cenne źródło wiedzy o niszowych obiegach twórczości operującej na pograniczu galerii i radykalnego kina autorskiego.",
+      "tags": [
+        "kino eksperymentalne",
+        "video art",
+        "ruchomy obraz"
+      ]
+    },
+    {
+      "id": "0d90979d8bf549",
+      "category": "film",
+      "url": "https://pelnasala.pl/festiwale-2026/",
+      "image": "https://pelnasala.pl/wp-content/uploads/2026/12/Kamienie-szlachetne-Header.jpg",
+      "lang": "PL",
+      "source": "pelnasala.pl",
+      "origin": "rss_core",
+      "date": "2027-01-01",
+      "title": "Podsumowanie festiwalowe: Najciekawsze autorskie zjawiska bez polskiej dystrybucji",
+      "original_title": "Podsumowanie roku 2026: TOP 10 festiwale",
+      "summary": "Redakcyjne zestawienie najważniejszych bezkompromisowych filmów z międzynarodowych festiwali, które pozostają poza szerokim obiegiem kinowym i platformami streamingowymi. W zestawieniu wyróżniono m.in. najnowsze dzieło Marka Jenkina, brytyjskiego reżysera konsekwentnie celebrującego materialność taśmy filmowej oraz surowy montaż dźwiękowy. Przegląd stanowi drogowskaz ku niszowemu kinu poszukującemu, cechującemu się rygorem formalnym i wyrazistym językiem wizualnym.",
+      "tags": [
+        "kino autorskie",
+        "festiwale filmowe",
+        "Mark Jenkin"
+      ]
+    },
     {
       "id": "eb576475aa67b4",
       "category": "art",
@@ -4248,258 +4500,6 @@
         "Ryuichi Sakamoto",
         "syntezatory",
         "awangarda"
-      ]
-    },
-    {
-      "id": "5938a4dfc47f55",
-      "category": "music",
-      "url": "http://www.freejazzblog.org/2026/12/free-jazz-collectives-top-albums-of-2026.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPCGUhgUhltCFRtjLfCXuBFTsPe1n2C7eqkcEcgOHMPznj38MCrmmDlK-hPp-vnc0afqLDXaya_WF0nN-jWEsthIiIF-CJSAiOBYRo-UJZGnJuuNxSPTdrI8LMQ5uuq4HGfKILdzbEttXnT5kLCI6TbNbGo03pg6MHYRlCVG_ViX2KMQC6p5_9W1ue2JkB/s72-w285-h400-c/braxton_rectangular.jpg",
-      "lang": "EN",
-      "source": "freejazzblog.org",
-      "origin": "rss_core",
-      "date": "2026-12-25",
-      "title": "Free Jazz Collective: Podsumowanie roczne i graficzna notacja Anthony'ego Braxtona",
-      "original_title": "Free Jazz Collective's Top Albums of 2026",
-      "summary": "Krytyczne podsumowanie najważniejszych albumów awangardowego jazzu i muzyki improwizowanej minionego roku, z uwzględnieniem partytur graficznych. Zestawienie skupia się na radykalnych poszukiwaniach formalnych, dekonstrukcji tradycyjnej harmonii oraz bezkompromisowej ekspresji instrumentalnej. To niezastąpiony przewodnik po obrzeżach współczesnej, wymagającej eksploracji dźwiękowej.",
-      "tags": [
-        "free jazz",
-        "improwizacja",
-        "partytura graficzna"
-      ]
-    },
-    {
-      "id": "77d96875c4c3b3",
-      "category": "film",
-      "url": "https://www.qub.ac.uk/courses/undergraduate/music-sound-design-ba-w371",
-      "image": "",
-      "lang": "EN",
-      "source": "qub.ac.uk",
-      "origin": "web_discovery",
-      "date": "2026-12-25",
-      "title": "Sonic Laboratory w SARC: Architektura elektroakustyczna i kino dla ucha",
-      "original_title": "Music and Sound Design | Courses | Queen's University Belfast",
-      "summary": "Opis Laboratorium Dźwiękowego w Sonic Arts Research Centre, które funkcjonuje jako doskonale wyspecjalizowane 'kino dla ucha' o parametrach akustycznych IMAX-a. Przestrzeń wykorzystuje system 84 głośników rozmieszczonych w przestrzeni oraz ruchome absorbery akustyczne pozwalające na płynną modyfikację czasu pogłosu. To wzorcowe środowisko do realizacji i badania zaawansowanych partytur elektroakustycznych oraz immersyjnego sound designu.",
-      "tags": [
-        "sound design",
-        "akustyka przestrzeni",
-        "elektroakustyka"
-      ]
-    },
-    {
-      "id": "ec834fe30159bc",
-      "category": "film",
-      "url": "https://expcinema.org/site/es/events/seidel-city-presents-new-exhibition-featuring-stan-brakhage",
-      "image": "",
-      "lang": "EN",
-      "source": "expcinema.org",
-      "origin": "web_discovery",
-      "date": "2026-12-25",
-      "title": "Stan Brakhage w Seidel City: Materiałowość 16mm i poetycki oniryzm",
-      "original_title": "Seidel City Presents a new exhibition featuring Stan Brakhage | Experimental Cinema",
-      "summary": "Wystawa w Seidel City przybliża twórczość Stana Brakhage'a, jednego z najważniejszych pionierów awangardowego kina eksperymentalnego. Ekspozycja skupia się na jego bezkamerawej technice pracy bezpośrednio na taśmie światłoczułej, gdzie za pomocą rytu i malarstwa mikroskopijnych klatek filmowych badał naturę pamięci i widzenia. Artykuł przypomina o bezkompromisowym rygorze formalnym i fizycznej obecności celuloidu w sztuce ruchomego obrazu.",
-      "tags": [
-        "kinematografia eksperymentalna",
-        "Stan Brakhage",
-        "materialność taśmy"
-      ]
-    },
-    {
-      "id": "3d9396012742bd",
-      "category": "film",
-      "url": "https://www.facebook.com/groups/279133576241887/posts/2383223769166180",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/970669870_1215124784511831_6198121189282033298_n.png?stp=dst-jpg_tt6&cstp=mx900x1125&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=Raus6SZQEtsQ7kNvwFEu0MK&_nc_oc=AdpKxvBsjs7iHhhRG6--wYiB05HqKYkN95CfBk59u-QewT5-BVDDsTgZiEhOQKZNal4&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=0p8MK9dzLKRpB64Xkq-Z0Q&_nc_ss=7b30f&oh=00_AQUYPtxx5qUhyy3j4-VOwQbHpNrNTR8e3MgQtbtwi0TSSA&oe=6B343F90",
-      "lang": "EN",
-      "source": "facebook.com",
-      "origin": "web_discovery",
-      "date": "2026-12-25",
-      "title": "Retrospektywa Gaëlle Rouard na Avvistamenti Film Festival: Alchemia taśmy 16mm",
-      "original_title": "Experimental Cinema on Facebook: \"Avvistamenti Film Festival unveils 2026 line-up, honours French filmmaker Gaëlle Rouard. December 26…\"",
-      "summary": "Włoski festiwal Avvistamenti uhonorował francuską artystkę Gaëlle Rouard nagrodą za całokształt twórczości w dziedzinie kina analogowego i poszerzonego. Zaprezentowana retrospektywa w całości z rzutników 16mm ukazuje jej unikalną praktykę chemicznej ręcznej obróbki taśmy i performatywnego aspektu projekcji. To rzadkie świadectwo żywej, materialnej alchemii światła i emulsji w kontrze do cyfrowej unifikacji.",
-      "tags": [
-        "kino analogowe",
-        "16mm",
-        "eksperyment wizualny"
-      ]
-    },
-    {
-      "id": "54591f6ebfe763",
-      "category": "film",
-      "url": "https://mubi.com/en/notebook/posts/soundtrack-mix-38-the-sounds-of-2026",
-      "image": "https://images.mubicdn.net/images/notebook/post_spotlight_images/11720/cache-11720-1797012698/images-w1280.png",
-      "lang": "EN",
-      "source": "mubi.com",
-      "origin": "rss_core",
-      "date": "2026-12-25",
-      "title": "Soundtrack Mix #38: Architektura dźwiękowa współczesnego kina autorskiego",
-      "original_title": "Soundtrack Mix #38 | The Sounds of 2026",
-      "summary": "Zestawienie MUBI eksploruje najbardziej bezkompromisowe i nieszablonowe pejzaże dźwiękowe w kinie współczesnym. Miks łączy rozproszone, niszowe kompozycje z eksperymentalnymi partyturami filmowymi w organiczną, kolażową formę soniczną. Publikacja stanowi doskonały punkt wyjścia do poszukiwań w obszarze radykalnego sound designu i autonomii akustycznej.",
-      "tags": [
-        "soundtrack",
-        "muzyka eksperymentalna",
-        "kino autorskie"
-      ]
-    },
-    {
-      "id": "6f85698f5216a0",
-      "category": "film",
-      "url": "https://ymcinema.com/2026/12/23/dune-part-three-film-formats",
-      "image": "",
-      "lang": "EN",
-      "source": "ymcinema.com",
-      "origin": "web_discovery",
-      "date": "2026-12-25",
-      "title": "Trzy języki filmowe: Różnicowanie formatów taśmy 65mm, IMAX i 16mm",
-      "original_title": "Dune: Part Three: Three Film Formats, Three Cinematic Languages - Y.M.Cinema Magazine",
-      "summary": "Analiza filozofii obrazowania Denisa Villeneuve'a i Linusa Sandgrena ujawnia świadome rozwarstwienie narracji za pomocą fizycznych nośników analogowych. Zderzenie wielkoformatowego Panavision i IMAX z ziarnistą, intymną fakturą 16mm służy budowaniu emocjonalnego i przestrzennego kontrastu pamięci. Tekst rzuca światło na powrót do rygorystycznego zróżnicowania formatów w kinie współczesnym.",
-      "tags": [
-        "formaty taśmy",
-        "kinematografia",
-        "estetyka obrazu"
-      ]
-    },
-    {
-      "id": "9b56206886b9d8",
-      "category": "art",
-      "url": "https://ars.electronica.art/negotiatinghumanity/en/view/synthetic-spirits-39e38ddb450c81178441fe16eb8078e1",
-      "image": "https://ars.electronica.art/negotiatinghumanity/files/2026/08/m_synthetic-spirits-iloveyoucustomerakartsat_02.jpg",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Synthetic Spirits: technologia jako rytuał i cyfrowy animizm w Ars Electronica",
-      "original_title": "Synthetic Spirits | Ars Electronica Festival 2026: Negotiating Humanity",
-      "summary": "Prezentowane w ramach Ars Electronica immersyjne instalacje VR eksplorują moment, w którym maszyny zaczynają przetwarzać ludzkie emocje, zapachy i ślady życia. Prace te zacierają granicę między bezduszną ekstrakcją danych a cyfrowym animizmem, przekształcając technologię w nowoczesne medium rytualne. To fascynujący głos w dyskusji o cyfrowej duchowości i nowych formach czułości wobec systemów sztucznej inteligencji.",
-      "tags": [
-        "sztuka mediów",
-        "VR",
-        "Ars Electronica"
-      ]
-    },
-    {
-      "id": "235c76267b1042",
-      "category": "art",
-      "url": "https://ars.electronica.art/aeblog/en/2026/11/26/das-feld/",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Das Feld: partycypacyjna architektonika pamięci i przestrzeni od Ars Electronica Futurelab",
-      "original_title": "Das Feld",
-      "summary": "Ars Electronica Futurelab zapowiada monumentalną, partycypacyjną instalację architektoniczną w Monachium, która połączy wymiar przeszły z autonomiczną przyszłością miejsca. Projekt bada, w jaki sposób przestrzeń miejska może rezonować z historią dzięki subtelnym interwencjom fali światła i struktury. Jest to znakomity przykład materializacji pamięci za pomocą rygorystycznych środków formalnych i architektonicznych.",
-      "tags": [
-        "architektura",
-        "przestrzeń",
-        "Futurelab"
-      ]
-    },
-    {
-      "id": "02d03f06e03bff",
-      "category": "art",
-      "url": "https://ars.electronica.art/aeblog/en/2026/11/23/cutting-edge-when-machines-step-out-of-line/",
-      "image": "",
-      "lang": "EN",
-      "source": "ars.electronica.art",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Cutting Edge: gdy codzienne maszyny zyskują własną wolicję",
-      "original_title": "Cutting Edge: When Machines Step Out of Line",
-      "summary": "Eksperymentalny esej badawczy z kręgu Ars Electronica stawia pytanie o moment, w którym urządzenia technologiczne zaczynają działać wbrew algorytmicznym oczekiwaniom użytkowników. Autorka analizuje zaskakujące spotkania z autonomicznymi systemami, traktując glitch i błąd jako przejaw technologicznej autonomii. Tekst rezonuje z tradycją archeologii mediów i poszukiwaniem nowego języka dla nieludzkich agencji.",
-      "tags": [
-        "archeologia mediów",
-        "glitch",
-        "autonomia maszyn"
-      ]
-    },
-    {
-      "id": "bf14a975ab6373",
-      "category": "art",
-      "url": "https://www.uni-weimar.de/de/universitaet/fakultaeten/kunst-und-gestaltung/professuren/interface-design/talks-lectures",
-      "image": "",
-      "lang": "DE",
-      "source": "uni-weimar.de",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Wykłady z dziedziny Interface Design: fizyka fali, światło i generatywna architektura",
-      "original_title": "Bauhaus-Universität Weimar: Talks + Lectures",
-      "summary": "Seria wykładów na Uniwersytecie Bauhaus w Weimarze dotyka fundamentów percepcji, fizyki fali oraz powiązań między architekturą generatywną a czasem. Prelegenci, tacy jak twórcy z 1024 Architecture, analizują parametryczne narzędzia modelujące i dynamikę zjawisk optycznych w czasie rzeczywistym. To doskonałe źródło wiedzy o rygorze formalnym na styku przestrzeni, dźwięku i kodu.",
-      "tags": [
-        "architektura generatywna",
-        "światło",
-        "TouchDesigner"
-      ]
-    },
-    {
-      "id": "053276827284d8",
-      "category": "art",
-      "url": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
-      "image": "",
-      "lang": "EN",
-      "source": "dezeen.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Sun Rock MVRDV: fotowoltaiczna skóra i surowa materializacja energii w architekturze",
-      "original_title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
-      "summary": "Holenderskie studio MVRDV zrealizowało w Tajwanie budynek pokryty ponad dwoma tysiącami paneli słonecznych, redefiniując pojęcie samowystarczalnej struktury architektonicznej. Projekt przekształca tradycyjną fasadę w dynamiczny, generujący energię organizm o unikalnej topografii. Praca ta poszerza pole refleksji nad relacją surowej materii budowlanej a ekologicznym rygorem współczesnej formy.",
-      "tags": [
-        "architektura",
-        "ekologia",
-        "materialność"
-      ]
-    },
-    {
-      "id": "0b3a9b9ca07ff1",
-      "category": "music",
-      "url": "https://linkedin.com/in/louis-dufort-6b661b28",
-      "image": "",
-      "lang": "EN",
-      "source": "linkedin.com",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Louis Dufort – cyfrowa muzyka i sztuka wizualna w Montrealu",
-      "original_title": "Louis Dufort",
-      "summary": "Profil artysty elektroakustycznego i dyrektora artystycznego festiwalu Akousma, poświęconego wciągającej muzyce cyfrowej. Dufort od ponad dwóch dekad bada interakcje między dźwiękiem, technologią a percepcją w kompozycjach na fixed-media oraz formach audiowizualnych. Postać kluczowa dla kanadyjskiej sceny akusmatycznej i powiązań z estetyką empreintes DIGITALes.",
-      "tags": [
-        "akusmatyka",
-        "elektroakustyka",
-        "muzyka cyfrowa"
-      ]
-    },
-    {
-      "id": "f7ca4903570b4c",
-      "category": "music",
-      "url": "https://www.wyntonsnotes.com/p/the-expressive-possibilities-of-new",
-      "image": "https://substackcdn.com/image/fetch/$s_!OmM3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd23de16e-3314-44ff-8ca5-435af3a60d26_1586x992.png",
-      "lang": "EN",
-      "source": "wyntonsnotes.com",
-      "origin": "web_discovery",
-      "date": "2026-12-24",
-      "title": "Ekspresyjne możliwości nowej muzyki: spektralizm i awangarda",
-      "original_title": "The Expressive Possibilities of New Music",
-      "summary": "Dogłębna esejowa refleksja nad spuścizną m.in. Gérarda Griseya, Fausto Romitellego oraz Salvatore Sciarrino w kontekście rozwoju spektralizmu. Tekst analizuje, jak właściwości akustyczne dźwięku i szereg harmoniczny otworzyły drzwi do radykalnych badań strukturalnych w muzyce współczesnej. Stanowi to doskonałą mapę pojęciową dla poszukiwaczy rygoru formalnego i surowej materii akustycznej.",
-      "tags": [
-        "spektralizm",
-        "nowa muzyka",
-        "awangarda"
-      ]
-    },
-    {
-      "id": "5e585ede1fcbb4",
-      "category": "music",
-      "url": "https://acloserlisten.com/2026/12/16/acl-2026-top-ten-modern-composition/",
-      "image": "https://i0.wp.com/acloserlisten.com/wp-content/uploads/2026/12/opening.jpg?fit=1200%2C1200&ssl=1",
-      "lang": "EN",
-      "source": "acloserlisten.com",
-      "origin": "rss_core",
-      "date": "2026-12-24",
-      "title": "Najlepsze kompozycje współczesne: podsumowanie roku",
-      "original_title": "ACL 2026 ~ Top Ten Modern Composition",
-      "summary": "Zestawienie wybitnych dokonań w dziedzinie nowoczesnej kompozycji instrumentalnej i elektroakustycznej, celebrujące elegancję fortepianu, smyczków oraz pełnej orkiestry. Prezentowane wydawnictwa budują pomost między historyczną tradycją awangardową a świeżym, kontemplacyjnym podejściem do formy. Selekcja wyróżnia albumy o dużej gęstości emocjonalnej i niezaprzeczalnej trwałości akustycznej.",
-      "tags": [
-        "klasyka współczesna",
-        "kompozycja",
-        "podsumowanie"
       ]
     }
   ]
